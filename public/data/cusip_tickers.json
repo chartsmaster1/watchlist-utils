@@ -27,6 +27,10 @@
 "ticker": "ABM",
 "updatedAt": "2026-11-17T01:07:37Z"
 },
+"001026103": {
+"ticker": "ADIG",
+"updatedAt": "2026-12-01T22:29:27Z"
+},
 "001055102": {
 "ticker": "AFL",
 "updatedAt": "2026-11-17T01:17:58Z"
@@ -727,6 +731,10 @@
 "ticker": "APO",
 "updatedAt": "2026-11-17T01:17:58Z"
 },
+"03770Y107": {
+"ticker": "APMD",
+"updatedAt": "2026-12-01T22:29:27Z"
+},
 "03782L101": {
 "ticker": "APPN",
 "updatedAt": "2026-11-17T01:07:37Z"
@@ -738,6 +746,10 @@
 "03784Y200": {
 "ticker": "APLE",
 "updatedAt": "2026-11-17T01:07:37Z"
+},
+"03815J107": {
+"ticker": "AADX",
+"updatedAt": "2026-12-01T22:29:27Z"
 },
 "038222105": {
 "ticker": "AMAT",
@@ -1131,6 +1143,10 @@
 "ticker": "0HW0",
 "updatedAt": "2026-11-17T01:07:37Z"
 },
+"05601U204": {
+"ticker": "BRCC",
+"updatedAt": "2026-12-01T22:29:27Z"
+},
 "05603E208": {
 "ticker": "BVFL",
 "updatedAt": "2026-11-17T01:07:37Z"
@@ -1403,6 +1419,10 @@
 "ticker": "BKSY",
 "updatedAt": "2026-11-17T01:07:37Z"
 },
+"09264B107": {
+"ticker": "BXDC",
+"updatedAt": "2026-12-01T22:29:27Z"
+},
 "092667104": {
 "ticker": "SRTA",
 "updatedAt": "2026-11-17T01:07:37Z"
@@ -1462,6 +1482,10 @@
 "099406100": {
 "ticker": "BOOT",
 "updatedAt": "2026-11-17T01:07:37Z"
+},
+"09940T100": {
+"ticker": "BRUN",
+"updatedAt": "2026-12-01T22:29:27Z"
 },
 "099502106": {
 "ticker": "BAH",
@@ -2087,6 +2111,10 @@
 "ticker": "IPSC",
 "updatedAt": "2026-11-17T01:07:37Z"
 },
+"15675D103": {
+"ticker": "CBRS",
+"updatedAt": "2026-12-01T22:32:00Z"
+},
 "15678C102": {
 "ticker": "CBLL",
 "updatedAt": "2026-11-17T01:07:37Z"
@@ -2374,6 +2402,10 @@
 "197641103": {
 "ticker": "96611",
 "updatedAt": "2026-11-17T01:07:37Z"
+},
+"197914104": {
+"ticker": "CLBK",
+"updatedAt": "2026-12-01T22:29:27Z"
 },
 "199333105": {
 "ticker": "CMCO",
@@ -2695,6 +2727,10 @@
 "ticker": "CYRX",
 "updatedAt": "2026-11-17T01:07:37Z"
 },
+"22946R101": {
+"ticker": "CSQR",
+"updatedAt": "2026-12-01T22:29:27Z"
+},
 "22948Q101": {
 "ticker": "CTO",
 "updatedAt": "2026-11-17T01:07:37Z"
@@ -2918,6 +2954,10 @@
 "254604101": {
 "ticker": "IRON",
 "updatedAt": "2026-11-17T01:07:37Z"
+},
+"25466C107": {
+"ticker": "DSVSF",
+"updatedAt": "2026-12-01T22:32:14Z"
 },
 "254687106": {
 "ticker": "DIS",
@@ -3367,6 +3407,10 @@
 "ticker": "ERIE",
 "updatedAt": "2026-11-17T01:05:43Z"
 },
+"296013105": {
+"ticker": "EROC",
+"updatedAt": "2026-12-01T22:29:27Z"
+},
 "296056104": {
 "ticker": "ESCA",
 "updatedAt": "2026-11-17T01:07:37Z"
@@ -3674,6 +3718,10 @@
 "31942S104": {
 "ticker": "FCAP",
 "updatedAt": "2026-11-17T01:07:37Z"
+},
+"31943F200": {
+"ticker": "FCBM",
+"updatedAt": "2026-12-01T22:29:27Z"
 },
 "31946M103": {
 "ticker": "FCNCA",
@@ -4199,6 +4247,10 @@
 "ticker": "XRN",
 "updatedAt": "2026-11-17T01:07:37Z"
 },
+"38013D106": {
+"ticker": "GMRS",
+"updatedAt": "2026-12-01T22:29:27Z"
+},
 "38046C109": {
 "ticker": "GOGO",
 "updatedAt": "2026-11-17T01:07:37Z"
@@ -4310,6 +4362,10 @@
 "39813G109": {
 "ticker": "GDYN",
 "updatedAt": "2026-11-17T01:07:37Z"
+},
+"398182303": {
+"ticker": "AHR",
+"updatedAt": "2026-12-01T22:32:10Z"
 },
 "398433102": {
 "ticker": "GFF",
@@ -4447,6 +4503,10 @@
 "ticker": "HE",
 "updatedAt": "2026-11-17T01:07:37Z"
 },
+"420201105": {
+"ticker": "HAWK",
+"updatedAt": "2026-12-01T22:29:27Z"
+},
 "420261109": {
 "ticker": "HWKN",
 "updatedAt": "2026-11-17T01:07:37Z"
@@ -4506,6 +4566,10 @@
 "423452101": {
 "ticker": "HP",
 "updatedAt": "2026-11-17T01:07:37Z"
+},
+"423494103": {
+"ticker": "COAG",
+"updatedAt": "2026-12-01T22:29:27Z"
 },
 "42704L104": {
 "ticker": "HRI",
@@ -4734,6 +4798,10 @@
 "450056106": {
 "ticker": "IRTC",
 "updatedAt": "2026-11-17T01:07:37Z"
+},
+"45047B105": {
+"ticker": "ITG",
+"updatedAt": "2026-12-01T22:29:27Z"
 },
 "45075E104": {
 "ticker": "IAFNF",
@@ -5251,6 +5319,10 @@
 "ticker": "KPTIQ",
 "updatedAt": "2026-11-17T01:07:37Z"
 },
+"485925101": {
+"ticker": "KARD",
+"updatedAt": "2026-12-01T22:29:27Z"
+},
 "48666K109": {
 "ticker": "KBH",
 "updatedAt": "2026-11-17T01:07:37Z"
@@ -5683,6 +5755,10 @@
 "ticker": "LFST",
 "updatedAt": "2026-11-17T01:07:37Z"
 },
+"53229X101": {
+"ticker": "LFTO",
+"updatedAt": "2026-12-01T22:29:27Z"
+},
 "532457108": {
 "ticker": "LLY",
 "updatedAt": "2026-11-17T01:17:58Z"
@@ -5698,6 +5774,10 @@
 "533535100": {
 "ticker": "LINC",
 "updatedAt": "2026-11-17T01:07:37Z"
+},
+"533714101": {
+"ticker": "LCLN",
+"updatedAt": "2026-12-01T22:29:27Z"
 },
 "535219109": {
 "ticker": "LIND",
@@ -6271,6 +6351,10 @@
 "ticker": "MITK",
 "updatedAt": "2026-11-17T01:07:37Z"
 },
+"60705V103": {
+"ticker": "MOBI",
+"updatedAt": "2026-12-01T22:29:27Z"
+},
 "60739N101": {
 "ticker": "BEEP",
 "updatedAt": "2026-11-17T01:07:37Z"
@@ -6574,6 +6658,10 @@
 "64125C109": {
 "ticker": "NBIX",
 "updatedAt": "2026-11-17T01:17:58Z"
+},
+"64125S104": {
+"ticker": "LIME",
+"updatedAt": "2026-12-01T22:29:27Z"
 },
 "641288105": {
 "ticker": "NPCE",
@@ -6886,6 +6974,10 @@
 "67577R102": {
 "ticker": "IRD",
 "updatedAt": "2026-11-17T01:07:37Z"
+},
+"67613T104": {
+"ticker": "ODTX",
+"updatedAt": "2026-12-01T22:29:27Z"
 },
 "677719106": {
 "ticker": "OVBC",
@@ -7271,6 +7363,10 @@
 "ticker": "PARR",
 "updatedAt": "2026-11-17T01:07:37Z"
 },
+"698955101": {
+"ticker": "PBLS",
+"updatedAt": "2026-12-01T22:29:27Z"
+},
 "70014A104": {
 "ticker": "PKE",
 "updatedAt": "2026-11-17T01:07:37Z"
@@ -7639,6 +7735,10 @@
 "ticker": "PRVA",
 "updatedAt": "2026-11-17T01:07:37Z"
 },
+"74277P105": {
+"ticker": "SVIA",
+"updatedAt": "2026-12-01T22:29:27Z"
+},
 "74291D104": {
 "ticker": "PROK",
 "updatedAt": "2026-11-17T01:07:37Z"
@@ -7887,6 +7987,10 @@
 "ticker": "RPD",
 "updatedAt": "2026-11-17T01:07:37Z"
 },
+"75381A108": {
+"ticker": "REA",
+"updatedAt": "2026-12-01T22:29:27Z"
+},
 "75383L102": {
 "ticker": "RAPP",
 "updatedAt": "2026-11-17T01:07:37Z"
@@ -7954,6 +8058,10 @@
 "758075402": {
 "ticker": "RWT",
 "updatedAt": "2026-11-17T01:07:37Z"
+},
+"75867H106": {
+"ticker": "REF",
+"updatedAt": "2026-12-01T22:29:27Z"
 },
 "758849103": {
 "ticker": "REG",
@@ -8063,6 +8171,10 @@
 "ticker": "RZLT",
 "updatedAt": "2026-11-17T01:07:37Z"
 },
+"762093201": {
+"ticker": "RBKB",
+"updatedAt": "2026-12-01T22:29:27Z"
+},
 "76243J105": {
 "ticker": "RYTM",
 "updatedAt": "2026-11-17T01:07:37Z"
@@ -8158,6 +8270,10 @@
 "775711104": {
 "ticker": "ROL",
 "updatedAt": "2026-11-17T01:17:58Z"
+},
+"776105108": {
+"ticker": "REAX",
+"updatedAt": "2026-12-01T22:29:27Z"
 },
 "77664L207": {
 "ticker": "ROOT",
@@ -8391,6 +8507,10 @@
 "ticker": "MATV",
 "updatedAt": "2026-11-17T01:07:37Z"
 },
+"811033109": {
+"ticker": "SCTX",
+"updatedAt": "2026-12-01T22:29:27Z"
+},
 "811054402": {
 "ticker": "SSP",
 "updatedAt": "2026-11-17T01:07:37Z"
@@ -8406,6 +8526,10 @@
 "812215200": {
 "ticker": "SEG",
 "updatedAt": "2026-11-17T01:07:37Z"
+},
+"81221K108": {
+"ticker": "SPTX",
+"updatedAt": "2026-12-01T22:29:27Z"
 },
 "81282V100": {
 "ticker": "PRKS",
@@ -8451,6 +8575,10 @@
 "ticker": "SENS",
 "updatedAt": "2026-11-17T01:07:37Z"
 },
+"81728A207": {
+"ticker": "FTH",
+"updatedAt": "2026-12-01T22:32:23Z"
+},
 "81734D104": {
 "ticker": "SEPN",
 "updatedAt": "2026-11-17T01:07:37Z"
@@ -8462,6 +8590,10 @@
 "81761L102": {
 "ticker": "SVC",
 "updatedAt": "2026-11-17T01:07:37Z"
+},
+"81761L201": {
+"ticker": "SVC",
+"updatedAt": "2026-12-01T22:29:27Z"
 },
 "81762P102": {
 "ticker": "NOW",
@@ -8498,6 +8630,10 @@
 "824348106": {
 "ticker": "SHW",
 "updatedAt": "2026-11-17T01:17:58Z"
+},
+"82455M109": {
+"ticker": "SHIM",
+"updatedAt": "2026-12-01T22:29:27Z"
 },
 "824889109": {
 "ticker": "SHOE",
@@ -8915,6 +9051,10 @@
 "ticker": "RGR",
 "updatedAt": "2026-11-17T01:07:37Z"
 },
+"86508F102": {
+"ticker": "SUJA",
+"updatedAt": "2026-12-01T22:29:27Z"
+},
 "866082100": {
 "ticker": "INN",
 "updatedAt": "2026-11-17T01:07:37Z"
@@ -8950,6 +9090,10 @@
 "86771W105": {
 "ticker": "RUN",
 "updatedAt": "2026-11-17T01:07:37Z"
+},
+"867866105": {
+"ticker": "SSMR",
+"updatedAt": "2026-12-01T22:29:27Z"
 },
 "867892101": {
 "ticker": "SHO",
@@ -9122,6 +9266,10 @@
 "87874R308": {
 "ticker": "TTGT",
 "updatedAt": "2026-11-17T01:07:37Z"
+},
+"87877F103": {
+"ticker": "TGLS",
+"updatedAt": "2026-12-01T22:29:27Z"
 },
 "878972108": {
 "ticker": "TECX",
@@ -9771,6 +9919,10 @@
 "ticker": "VLTO",
 "updatedAt": "2026-11-17T01:17:58Z"
 },
+"92339J107": {
+"ticker": "VUECF",
+"updatedAt": "2026-12-01T22:29:27Z"
+},
 "92343E102": {
 "ticker": "VRSN",
 "updatedAt": "2026-11-17T01:17:58Z"
@@ -10019,6 +10171,10 @@
 "ticker": "WSO",
 "updatedAt": "2026-11-17T01:05:43Z"
 },
+"94352A104": {
+"ticker": "WVE",
+"updatedAt": "2026-12-01T22:29:27Z"
+},
 "946760105": {
 "ticker": "CLMB",
 "updatedAt": "2026-11-17T01:07:37Z"
@@ -10130,6 +10286,10 @@
 "96467A200": {
 "ticker": "WCPRF",
 "updatedAt": "2026-11-17T01:17:58Z"
+},
+"96524T101": {
+"ticker": "WHK",
+"updatedAt": "2026-12-01T22:29:27Z"
 },
 "966084204": {
 "ticker": "WSR1",
@@ -11046,6 +11206,10 @@
 "ISIN:BMG5320C1082": {
 "ticker": "KUNUF",
 "updatedAt": "2026-11-17T01:17:58Z"
+},
+"ISIN:BMG5T40M1045": {
+"ticker": "MRX",
+"updatedAt": "2026-12-01T22:29:27Z"
 },
 "ISIN:BMG6331P1041": {
 "ticker": "AOSL",
@@ -15763,6 +15927,10 @@
 "ticker": "CBIO",
 "updatedAt": "2026-11-17T01:07:37Z"
 },
+"ISIN:KYG2646Y1044": {
+"ticker": "DMRA",
+"updatedAt": "2026-12-01T22:29:27Z"
+},
 "ISIN:KYG290181018": {
 "ticker": "DLO",
 "updatedAt": "2026-11-17T01:07:37Z"
@@ -15774,6 +15942,10 @@
 "ISIN:KYG3066L1014": {
 "ticker": "XNGSF",
 "updatedAt": "2026-11-17T01:17:58Z"
+},
+"ISIN:KYG3314M1096": {
+"ticker": "XPRO",
+"updatedAt": "2026-12-01T22:29:27Z"
 },
 "ISIN:KYG367381053": {
 "ticker": "DMC",
@@ -17434,6 +17606,10 @@
 "N3140A107": {
 "ticker": "EXXRF",
 "updatedAt": "2026-11-17T01:17:58Z"
+},
+"N3168P101": {
+"ticker": "FER",
+"updatedAt": "2026-12-01T22:29:24Z"
 },
 "N4732M103": {
 "ticker": "JBS",

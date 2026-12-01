@@ -1,31 +1,32 @@
 ﻿Rank,Name,Ticker,MarketCap,Sector,Weight
-1,"Micron Technology, Inc.",MU,672642433024,Information Technology,8.54
-2,"Advanced Micro Devices, Inc.",AMD,702393286656,Information Technology,8.09
-3,NVIDIA Corp.,NVDA,3031172907008,Information Technology,6.81
-4,Intel Corp.,INTC,272553181184,Information Technology,6.33
-5,"Broadcom, Inc.",AVGO,1453140738048,Information Technology,6.08
-6,"Applied Materials, Inc.",AMAT,240166404096,Information Technology,5.77
-7,KLA Corp.,KLAC,165306843136,Information Technology,5.64
-8,"Marvell Technology, Inc.",MRVL,110023368704,Information Technology,5.22
-9,Lam Research Corp.,LRCX,228935565312,Information Technology,4.89
-10,Taiwan Semiconductor Manufacturing Co. Ltd.,TSM,1652980711424,,4.26
-11,"Texas Instruments, Inc.",TXN,241006919680,Information Technology,3.50
-12,"Analog Devices, Inc.",ADI,167620886528,Information Technology,3.45
-13,"Teradyne, Inc.",TER,31970445312,Information Technology,3.36
-14,NXP Semiconductors NV,NXPI,59270258688,Information Technology,3.14
-15,"Astera Labs, Inc.",ALAB,31521949696,Information Technology,3.02
-16,"Monolithic Power Systems, Inc.",MPWR,55695495168,Information Technology,2.93
-17,"QUALCOMM, Inc.",QCOM,160435798016,Information Technology,2.65
-18,ASML Holding NV,ASML,488023621632,Information Technology,2.30
-19,"Microchip Technology, Inc.",MCHP,30171756544,Information Technology,2.17
-20,Credo Technology Group Holding Ltd.,CRDO,18768879616,Information Technology,2.01
-21,ON Semiconductor Corp.,ON,23684067328,Information Technology,1.65
-22,"Entegris, Inc.",ENTG,19028183040,Information Technology,1.22
-23,ASE Technology Holding Co. Ltd.,ASX,57992962048,,1.22
-24,"MACOM Technology Solutions Holdings, Inc.",MTSI,14966663168,Information Technology,1.17
-25,United Microelectronics Corp.,UMC,30193838080,,1.02
-26,STMicroelectronics NV,STM,34922135552,,0.79
-27,ARM Holdings plc,ARM,162853994496,Information Technology,0.79
-28,Nova Ltd.,NVMI,8933078016,,0.77
-29,"Rambus, Inc.",RMBS,7105818624,Information Technology,0.64
-30,"Skyworks Solutions, Inc.",SWKS,17358106624,Information Technology,0.45
+1,Intel Corp.,INTC,272553181184,Information Technology,9.59
+2,"Advanced Micro Devices, Inc.",AMD,702393286656,Information Technology,9.28
+3,"Micron Technology, Inc.",MU,672642433024,Information Technology,7.93
+4,NVIDIA Corp.,NVDA,3031172907008,Information Technology,7.39
+5,"Broadcom, Inc.",AVGO,1453140738048,Information Technology,6.77
+6,"Marvell Technology, Inc.",MRVL,110023368704,Information Technology,4.46
+7,"Applied Materials, Inc.",AMAT,240166404096,Information Technology,3.98
+8,KLA Corp.,KLAC,165306843136,Information Technology,3.97
+9,"Analog Devices, Inc.",ADI,167620886528,Information Technology,3.91
+10,Lam Research Corp.,LRCX,228935565312,Information Technology,3.89
+11,"QUALCOMM, Inc.",QCOM,160435798016,Information Technology,3.85
+12,"Texas Instruments, Inc.",TXN,241006919680,Information Technology,3.83
+13,"Monolithic Power Systems, Inc.",MPWR,55695495168,Information Technology,3.15
+14,"Teradyne, Inc.",TER,31970445312,Information Technology,3.07
+15,"SK hynix, Inc.",SKHY,,,3.06
+16,Taiwan Semiconductor Manufacturing Co. Ltd.,TSM,1652980711424,,3.00
+17,NXP Semiconductors NV,NXPI,59270258688,Information Technology,2.95
+18,"Astera Labs, Inc.",ALAB,31521949696,Information Technology,2.50
+19,"Microchip Technology, Inc.",MCHP,30171756544,Information Technology,2.05
+20,Credo Technology Group Holding Ltd.,CRDO,18768879616,Information Technology,1.62
+21,ON Semiconductor Corp.,ON,23684067328,Information Technology,1.47
+22,ASML Holding NV,ASML,488023621632,Information Technology,1.46
+23,Tower Semiconductor Ltd.,TSEM,13118100480,,1.18
+24,"Entegris, Inc.",ENTG,19028183040,Information Technology,1.16
+25,"MACOM Technology Solutions Holdings, Inc.",MTSI,14966663168,Information Technology,1.00
+26,ASE Technology Holding Co. Ltd.,ASX,57992962048,,0.89
+27,"Cerebras Systems, Inc.",CBRS,20089088000,,0.84
+28,United Microelectronics Corp.,UMC,30193838080,,0.68
+29,ARM Holdings plc,ARM,162853994496,Information Technology,0.50
+30,STMicroelectronics NV,STM,34922135552,,0.42
+31,Nova Ltd.,NVMI,8933078016,,0.00
