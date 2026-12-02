@@ -3,33 +3,33 @@
 Base membership: Wikipedia 'List of Russell 1000 companies' via
 common/wiki.py, sorted by market cap from stocks.json (existing behaviour).
 
-Weights: iShares Russell 1000 ETF (IWB) holdings published by
-companiesmarketcap.com — the same site family as the stocks.json scrape.
-The page is a single server-rendered table (Weight %, Name, Ticker,
-Shares Held); a plain scripted fetch returns it, no login or JS needed.
+Weights: iShares Russell 1000 ETF (IWB) common-stock holdings from its
+SEC Form N-PORT filing (iShares Trust, CIK 0001100663), read through
+common/nport.py — the same primary-source machinery used for Russell
+2000 (IWM). Public N-PORT filings lag by quarter, so the weights are
+only as fresh as the newest public filing; the report date is printed
+on every run.
 
-IWB rows that are not index constituents (cash, futures, rights,
-collateral) are excluded by ticker shape + name keywords and reported;
-genuine new constituents are added, with Sector enriched from the other
-local datasets when available. Wikipedia rows absent from IWB keep
-Weight null and are reported, never dropped.
+IWB rows that are not index constituents are excluded by ticker shape +
+name keywords and reported; genuine new constituents are added, with
+Sector enriched from the other local datasets when available. Wikipedia
+rows absent from IWB keep Weight null and are reported, never dropped.
 """
 
-import io
 import json
 import re
-import requests
 import pandas as pd
 import numpy as np
 import logging
 from pathlib import Path
+from common import nport
 from common.wiki import fetch_by_schema
 from common.tickers import normalize_tickers, report_missing_market_caps
 
 logging.basicConfig(filename='error.log', filemode='w', format='%(levelname)s - %(message)s')
 
-IWB_URL = 'https://companiesmarketcap.com/ishares-russell-1000-etf/holdings/'
-UA = {'User-Agent': 'watchlist-utils/1.0 (research; contact watchlist-static-files)'}
+EDGAR_CIK = '0001100663'
+SERIES_NAME = 'iShares Russell 1000 ETF'
 
 # Plain US stock tickers: 1-5 letters, optional .class (e.g. BRK.B).
 # Kills futures (ESZ6), cash balances (ETD_USD), rights (UWMC-R-W).
@@ -55,33 +55,54 @@ def _is_stock_row(name, ticker):
     return not any(word in upper_name for word in _JUNK_NAME_WORDS)
 
 
-def fetch_iwb_weights():
-    """Fetch the IWB holdings table; return {ticker_key: (ticker, weight)}."""
-    r = requests.get(IWB_URL, headers=UA, timeout=30)
-    r.raise_for_status()
-    tables = pd.read_html(io.StringIO(r.text))
-    if len(tables) != 1:
-        raise ValueError(f'IWB page: expected 1 table, found {len(tables)}')
-    df = tables[0]
-    expected = ['Weight %', 'Name', 'Ticker', 'Shares Held']
-    if list(df.columns) != expected:
-        raise ValueError(f'IWB page: columns changed: {list(df.columns)}')
-    if len(df) < 900:
-        raise ValueError(f'IWB page: only {len(df)} rows, expected ~1000')
-    df = df.dropna(subset=['Ticker'])
-    df['Weight'] = (
-        df['Weight %'].astype(str).str.rstrip('%').astype(float).round(2)
-    )
-    total = float(df['Weight'].sum())
-    if not 95.0 <= total <= 105.0:
-        raise ValueError(f'IWB weights sum to {total}, expected ~100')
+def fetch_iwb_weights(data_dir):
+    """Fetch IWB weights from SEC N-PORT.
+
+    Returns {ticker_key: (ticker, weight, name)} for common-stock
+    holdings whose CUSIP/ISIN resolves to a ticker. A small number of
+    unresolved identifiers is tolerated (as in Russell 2000) so one
+    lagging OpenFIGI mapping cannot block the whole dataset; unresolved
+    holdings simply contribute no weight.
+    """
+    accession, primary_doc, report_date = nport.find_filing(
+        EDGAR_CIK, SERIES_NAME)
+    holdings = nport.fetch_stock_holdings(EDGAR_CIK, accession, primary_doc)
+    print(f'IWB N-PORT filing {accession}, report date {report_date}: '
+          f'{len(holdings)} common-stock holdings')
+    if len(holdings) < 900:
+        raise ValueError(
+            f'IWB N-PORT: only {len(holdings)} holdings, expected ~1000')
+    raw_total = sum(h['Weight'] for h in holdings)
+    if not 95.0 <= raw_total <= 105.0:
+        raise ValueError(f'IWB N-PORT weights sum to {raw_total}, expected ~100')
+
+    tickers, unresolved = nport.resolve_tickers(
+        holdings, data_dir, allow_unresolved=25)
+    if unresolved:
+        names = [h['Name'] for h in unresolved[:10]]
+        print(f'Warning: {len(unresolved)} IWB holdings unresolved by '
+              f'OpenFIGI (no weight contributed): {names}')
+
     weights = {}
-    for _, row in df.iterrows():
-        key = _ticker_key(row['Ticker'])
+    for holding, ticker in zip(holdings, tickers):
+        if not ticker:
+            continue
+        key = _ticker_key(ticker)
+        weight = float(holding['Weight'])
         if key in weights:
-            raise ValueError(f'IWB page: duplicate ticker {row["Ticker"]}')
-        weights[key] = (str(row['Ticker']).strip(), float(row['Weight']),
-                        str(row['Name']).strip(), float(row['Shares Held']))
+            kept = weights[key]
+            print(f'Warning: duplicate IWB ticker {ticker} '
+                  f'({holding["Name"]}, {weight}%) — kept the larger holding')
+            if weight <= kept[1]:
+                continue
+        weights[key] = (ticker, weight, str(holding['Name']).strip())
+
+    if len(weights) < 900:
+        raise ValueError(
+            f'IWB N-PORT: only {len(weights)} resolved tickers, expected ~1000')
+    total = sum(v[1] for v in weights.values())
+    if not 95.0 <= total <= 105.0:
+        raise ValueError(f'IWB resolved weights sum to {total}, expected ~100')
     return weights
 
 
@@ -146,8 +167,8 @@ def read_prep_russell():
 
         report_missing_market_caps(comps_sorted)
 
-        # Weights from the IWB holdings page (validated before any write).
-        iwb = fetch_iwb_weights()
+        # Weights from the IWB N-PORT filing (validated before any write).
+        iwb = fetch_iwb_weights(data_dir)
 
         res_list = []
         missing_weight = []
@@ -172,10 +193,10 @@ def read_prep_russell():
         # keep real stocks, report the excluded fund rows.
         sectors = _sector_map(data_dir)
         added, excluded = [], []
-        for key, (ticker, weight, name, shares) in iwb.items():
+        for key, (ticker, weight, name) in iwb.items():
             if key in seen_keys:
                 continue
-            if shares <= 0 or not _is_stock_row(name, ticker):
+            if not _is_stock_row(name, ticker):
                 excluded.append(ticker)
                 continue
             res_list.append({
