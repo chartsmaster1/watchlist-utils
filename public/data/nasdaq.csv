@@ -1,102 +1,102 @@
 ﻿Name,Ticker,Exchange,Sector
 Apple Inc.,AAPL,NASDAQ,Information Technology
-Microsoft,MSFT,NASDAQ,Information Technology
+Nvidia,NVDA,NASDAQ,Information Technology
 Alphabet Inc. (Class C),GOOG,NASDAQ,Information Technology
 Alphabet Inc. (Class A),GOOGL,NASDAQ,Information Technology
-Nvidia,NVDA,NASDAQ,Information Technology
+Microsoft,MSFT,NASDAQ,Information Technology
 Amazon,AMZN,NASDAQ,Consumer Discretionary
 SpaceX,SPCX,NASDAQ,Communication Services
-Broadcom,AVGO,NASDAQ,Information Technology
-Meta Platforms,META,NASDAQ,Information Technology
 "Tesla, Inc.",TSLA,NASDAQ,Consumer Discretionary
+Meta Platforms,META,NASDAQ,Information Technology
+Broadcom,AVGO,NASDAQ,Information Technology
 Walmart,WMT,NASDAQ,Consumer Discretionary
-Advanced Micro Devices,AMD,NASDAQ,Information Technology
 Micron Technology,MU,NASDAQ,Information Technology
-Costco,COST,NASDAQ,Consumer Discretionary
+Advanced Micro Devices,AMD,NASDAQ,Information Technology
 ASML Holding,ASML,NASDAQ,Information Technology
-Cisco,CSCO,NASDAQ,Communication Services
+Costco,COST,NASDAQ,Consumer Discretionary
 Palantir Technologies,PLTR,NASDAQ,Information Technology
-Palo Alto Networks,PANW,NASDAQ,Information Technology
+Cisco,CSCO,NASDAQ,Communication Services
 Intel,INTC,NASDAQ,Information Technology
-Texas Instruments,TXN,NASDAQ,Information Technology
+Palo Alto Networks,PANW,NASDAQ,Information Technology
 Applied Materials,AMAT,NASDAQ,Information Technology
+Texas Instruments,TXN,NASDAQ,Information Technology
+Lam Research,LRCX,NASDAQ,Information Technology
 Amgen,AMGN,NASDAQ,Health Care
-CrowdStrike,CRWD,NASDAQ,Information Technology
 "Netflix, Inc.",NFLX,NASDAQ,Consumer Discretionary
 Linde plc,LIN,NASDAQ,Materials
-Lam Research,LRCX,NASDAQ,Information Technology
+CrowdStrike,CRWD,NASDAQ,Information Technology
 Gilead Sciences,GILD,NASDAQ,Health Care
-PepsiCo,PEP,NASDAQ,Consumer Staples
-T-Mobile US,TMUS,NASDAQ,Communication Services
-Analog Devices,ADI,NASDAQ,Information Technology
 KLA Corporation,KLAC,NASDAQ,Information Technology
+PepsiCo,PEP,NASDAQ,Consumer Staples
 Arm Holdings,ARM,NASDAQ,Information Technology
 Qualcomm,QCOM,NASDAQ,Information Technology
 Shopify,SHOP,NASDAQ,Information Technology
+T-Mobile US,TMUS,NASDAQ,Communication Services
+Analog Devices,ADI,NASDAQ,Information Technology
 Intuitive Surgical,ISRG,NASDAQ,Health Care
-Vertex Pharmaceuticals,VRTX,NASDAQ,Health Care
-PDD Holdings,PDD,NASDAQ,Information Technology
-Automatic Data Processing,ADP,NASDAQ,Industrials
-Starbucks,SBUX,NASDAQ,Consumer Discretionary
 AppLovin,APP,NASDAQ,Information Technology
 Marvell Technology,MRVL,NASDAQ,Information Technology
-Booking Holdings,BKNG,NASDAQ,Consumer Discretionary
 Seagate Technology,STX,NASDAQ,Information Technology
-Marriott International,MAR,NASDAQ,Consumer Discretionary
-Airbnb,ABNB,NASDAQ,Consumer Discretionary
+Vertex Pharmaceuticals,VRTX,NASDAQ,Health Care
+PDD Holdings,PDD,NASDAQ,Information Technology
 Western Digital,WDC,NASDAQ,Information Technology
-Regeneron Pharmaceuticals,REGN,NASDAQ,Health Care
+Starbucks,SBUX,NASDAQ,Consumer Discretionary
+Automatic Data Processing,ADP,NASDAQ,Industrials
+Booking Holdings,BKNG,NASDAQ,Consumer Discretionary
+Airbnb,ABNB,NASDAQ,Consumer Discretionary
+Marriott International,MAR,NASDAQ,Consumer Discretionary
 Fortinet,FTNT,NASDAQ,Information Technology
-CSX Corporation,CSX,NASDAQ,Industrials
 Sandisk,SNDK,NASDAQ,Information Technology
-Comcast,CMCSA,NASDAQ,Communication Services
-Cintas,CTAS,NASDAQ,Industrials
-Monster Beverage,MNST,NASDAQ,Consumer Staples
-Adobe Inc.,ADBE,NASDAQ,Information Technology
-Mondelez International,MDLZ,NASDAQ,Consumer Staples
-Constellation Energy,CEG,NASDAQ,Utilities
+Regeneron Pharmaceuticals,REGN,NASDAQ,Health Care
 Moderna,MRNA,NASDAQ,Health Care
+CSX Corporation,CSX,NASDAQ,Industrials
+Comcast,CMCSA,NASDAQ,Communication Services
+Constellation Energy,CEG,NASDAQ,Utilities
+Cintas,CTAS,NASDAQ,Industrials
+Adobe Inc.,ADBE,NASDAQ,Information Technology
 Cadence Design Systems,CDNS,NASDAQ,Information Technology
+Mondelez International,MDLZ,NASDAQ,Consumer Staples
 Synopsys,SNPS,NASDAQ,Information Technology
-O'Reilly Automotive,ORLY,NASDAQ,Consumer Discretionary
-Intuit,INTU,NASDAQ,Information Technology
+Monster Beverage,MNST,NASDAQ,Consumer Staples
 Mercado Libre,MELI,NASDAQ,Consumer Discretionary
-Ross Stores,ROST,NASDAQ,Consumer Discretionary
-American Electric Power,AEP,NASDAQ,Utilities
+O'Reilly Automotive,ORLY,NASDAQ,Consumer Discretionary
 Honeywell Technologies,HON,NASDAQ,Industrials
 DoorDash,DASH,NASDAQ,Information Technology
-NXP Semiconductors,NXPI,NASDAQ,Information Technology
-Fastenal,FAST,NASDAQ,Industrials
-Datadog,DDOG,NASDAQ,Information Technology
+Intuit,INTU,NASDAQ,Information Technology
+American Electric Power,AEP,NASDAQ,Utilities
 Monolithic Power Systems,MPWR,NASDAQ,Information Technology
+Ross Stores,ROST,NASDAQ,Consumer Discretionary
+NXP Semiconductors,NXPI,NASDAQ,Information Technology
+Datadog,DDOG,NASDAQ,Information Technology
+Fastenal,FAST,NASDAQ,Industrials
 Paccar,PCAR,NASDAQ,Consumer Discretionary
 Idexx Laboratories,IDXX,NASDAQ,Health Care
-Autodesk,ADSK,NASDAQ,Information Technology
-Xcel Energy,XEL,NASDAQ,Utilities
-Coca-Cola Europacific Partners,CCEP,NASDAQ,Consumer Staples
-Keurig Dr Pepper,KDP,NASDAQ,Consumer Staples
-Diamondback Energy,FANG,NASDAQ,Energy
 Honeywell Aerospace,HONA,NASDAQ,Industrials
-Exelon,EXC,NASDAQ,Utilities
-Roper Technologies,ROP,NASDAQ,Information Technology
-Baker Hughes,BKR,NASDAQ,Energy
-PayPal,PYPL,NASDAQ,Industrials
-Thomson Reuters,TRI,NASDAQ,Information Technology
-"Workday, Inc.",WDAY,NASDAQ,Information Technology
 Lumentum,LITE,NASDAQ,Information Technology
-Paychex,PAYX,NASDAQ,Industrials
+Diamondback Energy,FANG,NASDAQ,Energy
+Xcel Energy,XEL,NASDAQ,Utilities
+Autodesk,ADSK,NASDAQ,Information Technology
+Coca-Cola Europacific Partners,CCEP,NASDAQ,Consumer Staples
+PayPal,PYPL,NASDAQ,Industrials
+Baker Hughes,BKR,NASDAQ,Energy
+Keurig Dr Pepper,KDP,NASDAQ,Consumer Staples
+Roper Technologies,ROP,NASDAQ,Information Technology
+Exelon,EXC,NASDAQ,Utilities
+Thomson Reuters,TRI,NASDAQ,Information Technology
 Take-Two Interactive,TTWO,NASDAQ,Consumer Discretionary
+"Workday, Inc.",WDAY,NASDAQ,Information Technology
+Paychex,PAYX,NASDAQ,Industrials
+Astera Labs,ALAB,NASDAQ,Information Technology
+Rocket Lab,RKLB,NASDAQ,Industrials
+Teradyne,TER,NASDAQ,Information Technology
 GE HealthCare,GEHC,NASDAQ,Health Care
 Old Dominion Freight Line,ODFL,NASDAQ,Industrials
 MicroStrategy,MSTR,NASDAQ,Information Technology
-Teradyne,TER,NASDAQ,Information Technology
-Astera Labs,ALAB,NASDAQ,Information Technology
-Rocket Lab,RKLB,NASDAQ,Industrials
 Microchip Technology,MCHP,NASDAQ,Information Technology
 DexCom,DXCM,NASDAQ,Health Care
-Copart,CPRT,NASDAQ,Consumer Discretionary
 Nebius Group,NBIS,NASDAQ,Information Technology
 Axon Enterprise,AXON,NASDAQ,Industrials
 CoreWeave,CRWV,NASDAQ,Information Technology
+Copart,CPRT,NASDAQ,Consumer Discretionary
 Alnylam Pharmaceuticals,ALNY,NASDAQ,Health Care
 Ferrovial,FER,NASDAQ,Industrials

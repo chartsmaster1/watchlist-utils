@@ -1,70 +1,70 @@
 ﻿Rank,Name,Ticker,Sector,MarketCap
-1,Walmart Inc.,WMT,Consumer Staples,1015122821120.0
-2,Exxon Mobil Corp,XOM,Energy,652634816512.0
-3,Johnson & Johnson,JNJ,Health Care,651105206272.0
-4,AbbVie,ABBV,Health Care,505891782656.0
-5,Coca-Cola Co,KO,Consumer Staples,417241497600.0
-6,Chevron Corp,CVX,Energy,406582722560.0
-7,Procter & Gamble,PG,Consumer Staples,392562900992.0
-8,Caterpillar Inc,CAT,Industrials,233578954752.0
-9,Linde plc,LIN,Materials,230841090048.0
-10,IBM,IBM,Information Technology,212122927104.0
-11,McDonald's Corp,MCD,Consumer Discretionary,192848625664.0
-12,PepsiCo,PEP,Consumer Staples,191519621120.0
-13,Abbott Laboratories,ABT,Health Care,178389991424.0
-14,NextEra Energy,NEE,Utilities,175020195840.0
-15,Chubb Limited,CB,Financials,141992099840.0
-16,Medtronic plc,MDT,Health Care,127837044736.0
-17,S&P Global Inc,SPGI,Financials,127431344128.0
-18,Lowe's,LOW,Consumer Discretionary,123903164416.0
-19,Automatic Data Processing,ADP,Information Technology,119102865408.0
-20,General Dynamics,GD,Industrials,92281397248.0
-21,Cintas Corp,CTAS,Industrials,87360487424.0
-22,Emerson Electric,EMR,Industrials,82800197632.0
-23,Ecolab Inc,ECL,Materials,82653855744.0
-24,Sherwin-Williams,SHW,Materials,82077122560.0
-25,Colgate-Palmolive,CL,Consumer Staples,78466605056.0
-26,Illinois Tool Works,ITW,Industrials,77748592640.0
-27,Target Corp,TGT,Consumer Discretionary,75076984832.0
-28,Air Products & Chemicals,APD,Materials,66157645824.0
-29,Kimberly-Clark,KMB,Consumer Staples,65282781184.0
-30,W. W. Grainger,GWW,Industrials,63543181312.0
-31,Cardinal Health Inc,CAH,Health Care,63056392192.0
-32,AFLAC,AFL,Financials,61489549312.0
-33,Fastenal,FAST,Industrials,58064928768.0
-34,Becton Dickinson & Co,BDX,Health Care,57958465536.0
-35,Realty Income,O,Real Estate,55341981696.0
-36,Nucor Corp,NUE,Materials,53901123584.0
-37,Roper Technologies,ROP,Industrials,45539921920.0
-38,Consolidated Edison Inc,ED,Utilities,44304523264.0
-39,Sysco Corp,SYY,Consumer Staples,38480801792.0
+1,Walmart Inc.,WMT,Consumer Staples,1013461352448.0
+2,Exxon Mobil Corp,XOM,Energy,661282750464.0
+3,Johnson & Johnson,JNJ,Health Care,639887147008.0
+4,AbbVie,ABBV,Health Care,503470129152.0
+5,Chevron Corp,CVX,Energy,416807288832.0
+6,Coca-Cola Co,KO,Consumer Staples,404292796416.0
+7,Procter & Gamble,PG,Consumer Staples,398705033216.0
+8,Caterpillar Inc,CAT,Industrials,269985136640.0
+9,Linde plc,LIN,Materials,240445128704.0
+10,IBM,IBM,Information Technology,233010085888.0
+11,PepsiCo,PEP,Consumer Staples,192528056320.0
+12,McDonald's Corp,MCD,Consumer Discretionary,191846416384.0
+13,Abbott Laboratories,ABT,Health Care,181594079232.0
+14,NextEra Energy,NEE,Utilities,179802062848.0
+15,Chubb Limited,CB,Financials,142771552256.0
+16,S&P Global Inc,SPGI,Financials,133487353856.0
+17,Lowe's,LOW,Consumer Discretionary,132800045056.0
+18,Automatic Data Processing,ADP,Information Technology,123330748416.0
+19,Medtronic plc,MDT,Health Care,119100530688.0
+20,General Dynamics,GD,Industrials,99509878784.0
+21,Emerson Electric,EMR,Industrials,93371719680.0
+22,Cintas Corp,CTAS,Industrials,89004384256.0
+23,Ecolab Inc,ECL,Materials,86305546240.0
+24,Sherwin-Williams,SHW,Materials,85964275712.0
+25,Illinois Tool Works,ITW,Industrials,81198776320.0
+26,Target Corp,TGT,Consumer Discretionary,77545676800.0
+27,Colgate-Palmolive,CL,Consumer Staples,77202685952.0
+28,Air Products & Chemicals,APD,Materials,70097199104.0
+29,W. W. Grainger,GWW,Industrials,67396456448.0
+30,Kimberly-Clark,KMB,Consumer Staples,65933279232.0
+31,AFLAC,AFL,Financials,61632987136.0
+32,Fastenal,FAST,Industrials,61369159680.0
+33,Cardinal Health Inc,CAH,Health Care,61313617920.0
+34,Nucor Corp,NUE,Materials,60471738368.0
+35,Becton Dickinson & Co,BDX,Health Care,57861480448.0
+36,Realty Income,O,Real Estate,56057241600.0
+37,Roper Technologies,ROP,Industrials,47816769536.0
+38,Consolidated Edison Inc,ED,Utilities,43781152768.0
+39,Sysco Corp,SYY,Consumer Staples,39721328640.0
 40,"Kenvue, Inc.",KVUE,Consumer Staples,37109346304.0
-41,Archer-Daniels-Midland Co,ADM,Consumer Staples,31862788096.0
-42,Atmos Energy Corp,ATO,Utilities,28643053568.0
-43,Cincinnati Financial Corp,CINF,Financials,28635813888.0
-44,West Pharmaceutical Services,WST,Health Care,27188703232.0
-45,Eversource Energy,ES,Utilities,26758975488.0
-46,Church & Dwight,CHD,Consumer Staples,26161790976.0
-47,PPG Industries,PPG,Materials,25871808512.0
-48,Dover Corp,DOV,Industrials,25842063360.0
-49,Expeditors International of Washington,EXPD,Industrials,24861550592.0
-50,Brown & Brown Inc.,BRO,Financials,24236722176.0
-51,T Rowe Price Group Inc,TROW,Financials,21543786496.0
-52,Amcor,AMCR,Materials,19559163904.0
-53,Essex Property Trust,ESS,Real Estate,18606379008.0
-54,Nordson Corp,NDSN,Industrials,17111959552.0
-55,Franklin Resources Inc,BEN,Financials,16420500480.0
-56,Genuine Parts Company,GPC,Consumer Discretionary,16338344960.0
-57,Stanley Black & Decker,SWK,Industrials,15853991936.0
-58,C.H. Robinson,CHRW,Industrials,15536179200.0
-59,The J. M. Smucker Company,SJM,Consumer Staples,14280122368.0
-60,Erie Indemnity,ERIE,Financials,14245327872.0
-61,Hormel Foods Corp,HRL,Consumer Staples,12955257856.0
-62,McCormick & Company,MKC,Consumer Staples,12753656832.0
-63,Clorox,CLX,Consumer Staples,12687766528.0
-64,FactSet Research Systems,FDS,Financials,10997298176.0
-65,Pentair,PNR,Industrials,10957101056.0
-66,Federal Realty Investment Trust,FRT,Real Estate,9543644160.0
-67,Albemarle Corporation,ALB,Materials,9405384704.0
-68,A.O. Smith,AOS,Industrials,8494963712.0
+41,Archer-Daniels-Midland Co,ADM,Consumer Staples,32295876608.0
+42,Atmos Energy Corp,ATO,Utilities,29208154112.0
+43,Cincinnati Financial Corp,CINF,Financials,28864544768.0
+44,Dover Corp,DOV,Industrials,28116494336.0
+45,PPG Industries,PPG,Materials,27442407424.0
+46,Eversource Energy,ES,Utilities,27022645248.0
+47,Expeditors International of Washington,EXPD,Industrials,26267566080.0
+48,Church & Dwight,CHD,Consumer Staples,26183034880.0
+49,West Pharmaceutical Services,WST,Health Care,25753688064.0
+50,Brown & Brown Inc.,BRO,Financials,24462272512.0
+51,T Rowe Price Group Inc,TROW,Financials,22350157824.0
+52,Amcor,AMCR,Materials,20736872448.0
+53,Essex Property Trust,ESS,Real Estate,18883768320.0
+54,Nordson Corp,NDSN,Industrials,18658729984.0
+55,Franklin Resources Inc,BEN,Financials,17947750400.0
+56,Genuine Parts Company,GPC,Consumer Discretionary,17092464640.0
+57,C.H. Robinson,CHRW,Industrials,16867187712.0
+58,Stanley Black & Decker,SWK,Industrials,16585577472.0
+59,Erie Indemnity,ERIE,Financials,14246375424.0
+60,The J. M. Smucker Company,SJM,Consumer Staples,13803141120.0
+61,Clorox,CLX,Consumer Staples,13194163200.0
+62,McCormick & Company,MKC,Consumer Staples,13098058752.0
+63,Hormel Foods Corp,HRL,Consumer Staples,12217787392.0
+64,FactSet Research Systems,FDS,Financials,11379821568.0
+65,Pentair,PNR,Industrials,11262042112.0
+66,Albemarle Corporation,ALB,Materials,9812518912.0
+67,Federal Realty Investment Trust,FRT,Real Estate,9744435200.0
+68,A.O. Smith,AOS,Industrials,8748845056.0
 69,Brown–Forman (class B),BF.B,Consumer Staples,

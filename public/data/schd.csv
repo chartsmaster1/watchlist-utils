@@ -1,100 +1,100 @@
 ﻿Rank,Name,Ticker,MarketCap,Sector,Weight
-1,Merck & Co Inc,MRK,329652666368,Health Care,4.76
-2,Amgen Inc,AMGN,235642683392,Health Care,4.70
-3,Abbott Laboratories,ABT,178389991424,Health Care,4.68
-4,Coca-Cola Co/The,KO,417241497600,Consumer Staples,4.16
-5,Chevron Corp,CVX,406582722560,Energy,4.01
-6,Verizon Communications Inc,VZ,192640925696,Communication Services,3.96
-7,ConocoPhillips,COP,160939442176,Energy,3.93
-8,Home Depot Inc/The,HD,338256691200,Consumer Discretionary,3.87
-9,Procter & Gamble Co/The,PG,392562900992,Consumer Staples,3.82
-10,UnitedHealth Group Inc,UNH,304513286144,Health Care,3.82
-11,PepsiCo Inc,PEP,191519621120,Consumer Staples,3.64
-12,Bristol-Myers Squibb Co,BMY,120192245760,Health Care,3.32
-13,Texas Instruments Inc,TXN,241006919680,Information Technology,3.12
-14,Accenture PLC,ACN,130653405184,Information Technology,2.84
-15,Altria Group Inc,MO,124541526016,Consumer Staples,2.78
-16,Automatic Data Processing Inc,ADP,119102865408,Industrials,2.78
-17,Lockheed Martin Corp,LMT,130633121792,Industrials,2.77
-18,Blackstone Inc,BX,136768585728,Financials,2.59
-19,QUALCOMM Inc,QCOM,160435798016,Information Technology,2.52
-20,Comcast Corp,CMCSA,88420057088,Communication Services,2.31
-21,SLB Ltd,SLB,67734994944,Energy,2.19
-22,United Parcel Service Inc,UPS,90443079680,Industrials,1.89
-23,EOG Resources Inc,EOG,77046759424,Energy,1.88
-24,Target Corp,TGT,75076984832,Consumer Staples,1.78
-25,ONEOK Inc,OKE,53191106560,Energy,1.47
-26,Fastenal Co,FAST,58064928768,Industrials,1.38
-27,Devon Energy Corp,DVN,47343734784,Energy,1.36
-28,Ford Motor Co,F,44604239872,Consumer Discretionary,1.33
-29,Fifth Third Bancorp,FITB,44631064576,Financials,1.19
-30,Paychex Inc,PAYX,40094081024,Industrials,1.00
-31,Archer-Daniels-Midland Co,ADM,31862788096,Consumer Staples,0.95
-32,Kimberly-Clark Corp,KMB,65282781184,Consumer Staples,0.87
-33,Ares Management Corp,ARES,40930201600,Financials,0.74
-34,Cincinnati Financial Corp,CINF,28635813888,Financials,0.64
-35,Hershey Co/The,HSY,35268038656,Consumer Staples,0.64
-36,Regions Financial Corp,RF,22579339264,Financials,0.62
-37,Darden Restaurants Inc,DRI,25540952064,Consumer Discretionary,0.60
-38,T Rowe Price Group Inc,TROW,21543786496,Financials,0.58
-39,General Mills Inc,GIS,19109720064,Consumer Staples,0.54
-40,Principal Financial Group Inc,PFG,22210330624,Financials,0.53
-41,Broadridge Financial Solutions Inc,BR,20518602752,Industrials,0.51
-42,Snap-on Inc,SNA,17995661312,Industrials,0.49
-43,East West Bancorp Inc,EWBC,16655516672,Financials,0.42
-44,Best Buy Co Inc,BBY,20542826496,Consumer Discretionary,0.38
-45,HF Sinclair Corp,DINO,14792607744,Energy,0.38
-46,APA Corp,APA,15119092736,Energy,0.37
-47,Fidelity National Financial Inc,FNF,11669069824,Financials,0.29
-48,Watsco Inc,WSO,12074225664,Industrials,0.26
-49,Skyworks Solutions Inc,SWKS,17358106624,Information Technology,0.25
-50,American Financial Group Inc/OH,AFG,13074872320,Financials,0.24
-51,Old Republic International Corp,ORI,9570740224,Financials,0.23
-52,Booz Allen Hamilton Holding Corp,BAH,9609185280,Industrials,0.22
-53,Columbia Banking System Inc,COLB,8119295488,Financials,0.21
-54,Autoliv Inc,ALV,8267088384,,0.20
-55,Erie Indemnity Co,ERIE,14245327872,Financials,0.16
-56,Macy's Inc,M,6051462656,Consumer Discretionary,0.14
-57,MSC Industrial Direct Co Inc,MSM,5760662016,Industrials,0.13
-58,Nexstar Media Group Inc,NXST,6044928512,Communication Services,0.13
-59,Bank OZK,OZK,5165805056,Financials,0.12
-60,Moelis & Co,MC,3792280064,,0.12
-61,Murphy Oil Corp,MUR,4608688640,,0.12
-62,Vail Resorts Inc,MTN,5324772864,Consumer Discretionary,0.12
-63,Federated Hermes Inc,FHI,4277629184,,0.11
-64,Korn Ferry,KFY,3995890176,,0.11
-65,Robert Half Inc,RHI,3831996160,Industrials,0.11
-66,Penske Automotive Group Inc,PAG,13936701440,Consumer Discretionary,0.10
-67,CVB Financial Corp,CVBF,3754085888,,0.09
-68,Clearway Energy Inc,CWEN,3457121792,Utilities,0.09
-69,Artisan Partners Asset Management Inc,APAM,2364936192,,0.07
-70,Banner Corp,BANR,2470407424,,0.06
-71,Marzetti Company/The,MZTI,2857685760,,0.06
-72,City Holding Co,CHCO,1926877312,,0.05
-73,Cohen & Steers Inc,CNS,3288106496,,0.05
-74,Federal Agricultural Mortgage Corp,AGM,1760077696,,0.05
-75,German American Bancorp Inc,GABC,1797775744,,0.05
-76,Insperity Inc,NSP,1843089536,,0.05
-77,Interparfums Inc,IPAR,4401229824,,0.05
-78,National Bank Holdings Corp,NBHC,1580766336,,0.05
-79,OFG Bancorp,OFG,2003010944,,0.05
-80,Western Union Co/The,WU,1847369856,Information Technology,0.05
-81,1st Source Corp,SRCE,2049867520,,0.04
-82,Flowers Foods Inc,FLO,1041319808,,0.04
-83,Lakeland Financial Corp,LKFN,1471200512,,0.04
-84,S&T Bancorp Inc,STBA,1728766976,,0.04
-85,Buckle Inc/The,BKE,2274274048,,0.03
-86,CNA Financial Corp,CNA,12994904064,Financials,0.03
-87,Preferred Bank/Los Angeles CA,PFBC,1166035840,,0.03
-88,Virtus Investment Partners Inc,VRTS,662622080,,0.03
-89,Wendy's Co/The,WEN,1644689024,,0.03
-90,Capital City Bank Group Inc,CCBG,842604544,,0.02
-91,Central Pacific Financial Corp,CPF,934801088,,0.02
-92,First Financial Corp,THFF,856454336,,0.02
-93,Hanmi Financial Corp,HAFC,898448640,,0.02
-94,Independent Bank Corp/MI,IBCP,769656192,,0.02
-95,Orrstown Financial Services Inc,ORRF,809246848,,0.02
-96,AMERISAFE Inc,AMSF,349718112,,0.01
+1,Merck & Co Inc,MRK,347846180864,Health Care,4.76
+2,Amgen Inc,AMGN,252405530624,Health Care,4.70
+3,Abbott Laboratories,ABT,181594079232,Health Care,4.68
+4,Coca-Cola Co/The,KO,404292796416,Consumer Staples,4.16
+5,Chevron Corp,CVX,416807288832,Energy,4.01
+6,Verizon Communications Inc,VZ,193967194112,Communication Services,3.96
+7,ConocoPhillips,COP,165526913024,Energy,3.93
+8,Home Depot Inc/The,HD,354516926464,Consumer Discretionary,3.87
+9,Procter & Gamble Co/The,PG,398705033216,Consumer Staples,3.82
+10,UnitedHealth Group Inc,UNH,314145538048,Health Care,3.82
+11,PepsiCo Inc,PEP,192528056320,Consumer Staples,3.64
+12,Bristol-Myers Squibb Co,BMY,126058774528,Health Care,3.32
+13,Texas Instruments Inc,TXN,269562232832,Information Technology,3.12
+14,Accenture PLC,ACN,134487293952,Information Technology,2.84
+15,Altria Group Inc,MO,125822369792,Consumer Staples,2.78
+16,Automatic Data Processing Inc,ADP,123330748416,Industrials,2.78
+17,Lockheed Martin Corp,LMT,138429530112,Industrials,2.77
+18,Blackstone Inc,BX,149112324096,Financials,2.59
+19,QUALCOMM Inc,QCOM,182616899584,Information Technology,2.52
+20,Comcast Corp,CMCSA,90018004992,Communication Services,2.31
+21,SLB Ltd,SLB,73181552640,Energy,2.19
+22,United Parcel Service Inc,UPS,98174418944,Industrials,1.89
+23,EOG Resources Inc,EOG,79146614784,Energy,1.88
+24,Target Corp,TGT,77545676800,Consumer Staples,1.78
+25,ONEOK Inc,OKE,56690102272,Energy,1.47
+26,Fastenal Co,FAST,61369159680,Industrials,1.38
+27,Devon Energy Corp,DVN,50705891328,Energy,1.36
+28,Ford Motor Co,F,49196437504,Consumer Discretionary,1.33
+29,Fifth Third Bancorp,FITB,45778694144,Financials,1.19
+30,Paychex Inc,PAYX,40692129792,Industrials,1.00
+31,Archer-Daniels-Midland Co,ADM,32295876608,Consumer Staples,0.95
+32,Kimberly-Clark Corp,KMB,65933279232,Consumer Staples,0.87
+33,Ares Management Corp,ARES,45491277824,Financials,0.74
+34,Cincinnati Financial Corp,CINF,28864544768,Financials,0.64
+35,Hershey Co/The,HSY,35308232704,Consumer Staples,0.64
+36,Regions Financial Corp,RF,22969808896,Financials,0.62
+37,Darden Restaurants Inc,DRI,27523219456,Consumer Discretionary,0.60
+38,T Rowe Price Group Inc,TROW,22350157824,Financials,0.58
+39,General Mills Inc,GIS,17965486080,Consumer Staples,0.54
+40,Principal Financial Group Inc,PFG,23340173312,Financials,0.53
+41,Broadridge Financial Solutions Inc,BR,20433774592,Industrials,0.51
+42,Snap-on Inc,SNA,18562021376,Industrials,0.49
+43,East West Bancorp Inc,EWBC,17095406592,Financials,0.42
+44,Best Buy Co Inc,BBY,21725691904,Consumer Discretionary,0.38
+45,HF Sinclair Corp,DINO,15601723392,Energy,0.38
+46,APA Corp,APA,15981984768,Energy,0.37
+47,Fidelity National Financial Inc,FNF,12119633920,Financials,0.29
+48,Watsco Inc,WSO,12479043584,Industrials,0.26
+49,Skyworks Solutions Inc,SWKS,19809986560,Information Technology,0.25
+50,American Financial Group Inc/OH,AFG,13070734336,Financials,0.24
+51,Old Republic International Corp,ORI,9573138432,Financials,0.23
+52,Booz Allen Hamilton Holding Corp,BAH,10325545984,Industrials,0.22
+53,Columbia Banking System Inc,COLB,8062714880,Financials,0.21
+54,Autoliv Inc,ALV,8514071552,,0.20
+55,Erie Indemnity Co,ERIE,14246375424,Financials,0.16
+56,Macy's Inc,M,6471957504,Consumer Discretionary,0.14
+57,MSC Industrial Direct Co Inc,MSM,6623672320,Industrials,0.13
+58,Nexstar Media Group Inc,NXST,6741791744,Communication Services,0.13
+59,Bank OZK,OZK,5090360320,Financials,0.12
+60,Moelis & Co,MC,3898626560,,0.12
+61,Murphy Oil Corp,MUR,4795043328,,0.12
+62,Vail Resorts Inc,MTN,4829012992,Consumer Discretionary,0.12
+63,Federated Hermes Inc,FHI,4507553792,,0.11
+64,Korn Ferry,KFY,3875315200,,0.11
+65,Robert Half Inc,RHI,3685635072,Industrials,0.11
+66,Penske Automotive Group Inc,PAG,14012212224,Consumer Discretionary,0.10
+67,CVB Financial Corp,CVBF,3696492032,,0.09
+68,Clearway Energy Inc,CWEN,3847304960,Utilities,0.09
+69,Artisan Partners Asset Management Inc,APAM,2518337280,,0.07
+70,Banner Corp,BANR,2511951360,,0.06
+71,Marzetti Company/The,MZTI,3088697856,,0.06
+72,City Holding Co,CHCO,1934619264,,0.05
+73,Cohen & Steers Inc,CNS,3517497344,,0.05
+74,Federal Agricultural Mortgage Corp,AGM,1871582336,,0.05
+75,German American Bancorp Inc,GABC,1783495680,,0.05
+76,Insperity Inc,NSP,1841565696,,0.05
+77,Interparfums Inc,IPAR,4463683584,,0.05
+78,National Bank Holdings Corp,NBHC,1554729216,,0.05
+79,OFG Bancorp,OFG,1972452992,,0.05
+80,Western Union Co/The,WU,1962830464,Information Technology,0.05
+81,1st Source Corp,SRCE,2079251200,,0.04
+82,Flowers Foods Inc,FLO,1003145216,,0.04
+83,Lakeland Financial Corp,LKFN,1476387712,,0.04
+84,S&T Bancorp Inc,STBA,1738994304,,0.04
+85,Buckle Inc/The,BKE,2212455168,,0.03
+86,CNA Financial Corp,CNA,12854183936,Financials,0.03
+87,Preferred Bank/Los Angeles CA,PFBC,1169591808,,0.03
+88,Virtus Investment Partners Inc,VRTS,722580160,,0.03
+89,Wendy's Co/The,WEN,1757522176,,0.03
+90,Capital City Bank Group Inc,CCBG,845685376,,0.02
+91,Central Pacific Financial Corp,CPF,933274432,,0.02
+92,First Financial Corp,THFF,874292160,,0.02
+93,Hanmi Financial Corp,HAFC,909358592,,0.02
+94,Independent Bank Corp/MI,IBCP,771422400,,0.02
+95,Orrstown Financial Services Inc,ORRF,808853376,,0.02
+96,AMERISAFE Inc,AMSF,335262336,,0.01
 97,Ennis Inc,EBF,,,0.01
-98,Ethan Allen Interiors Inc,ETD,380586688,,0.01
-99,Oxford Industries Inc,OXM,379699264,,0.01
+98,Ethan Allen Interiors Inc,ETD,384115296,,0.01
+99,Oxford Industries Inc,OXM,382095776,,0.01

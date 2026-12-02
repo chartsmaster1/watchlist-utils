@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T22:33:20Z",
+  "generatedAt": "2026-12-02T11:18:12Z",
   "datasets": [
     {
       "file": "acwi.json",
@@ -91,7 +91,7 @@
     },
     {
       "file": "russell_1000.json",
-      "rows": 1029
+      "rows": 1027
     },
     {
       "file": "russell_2000.json",
@@ -123,7 +123,7 @@
     },
     {
       "file": "stocks.json",
-      "rows": 11373
+      "rows": 11377
     },
     {
       "file": "top100_us.json",
