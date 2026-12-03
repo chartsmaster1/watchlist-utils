@@ -151,7 +151,11 @@ def _pick_ticker(data):
             if PLAIN_TICKER_RE.match(stripped):
                 plain.append(stripped)
     if plain:
-        return min(plain, key=len)
+        # Foreign listings often carry numeric tickers (Kenvue is J4D in
+        # Frankfurt) that are shorter than the US ticker (KVUE), so a
+        # plain shortest-wins rule picks the foreign one. Prefer
+        # letter-only tickers, then shortest.
+        return min(plain, key=lambda t: (any(c.isdigit() for c in t), len(t), t))
     for ticker, exch in raw_candidates:
         if exch == 'US':
             return ticker
@@ -205,6 +209,12 @@ def resolve_tickers(holdings, data_dir, allow_unresolved=0):
         return value if isinstance(value, str) else None
 
     def cache_entry_is_stale(value, now):
+        ticker = cached_ticker(value)
+        if ticker and any(c.isdigit() for c in ticker):
+            # Digit-bearing tickers are foreign listings the picker once
+            # chose over the US ticker (J4D for Kenvue); re-resolve them
+            # instead of trusting the cache for 90 days.
+            return True
         if not isinstance(value, dict) or not value.get('updatedAt'):
             return True
         try:
