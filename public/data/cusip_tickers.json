@@ -1941,7 +1941,7 @@
 },
 "124805102": {
 "ticker": "XC4",
-"updatedAt": "2026-11-17T01:07:37Z"
+"updatedAt": "2026-12-08T02:05:23Z"
 },
 "124830878": {
 "ticker": "CBL",
@@ -6080,8 +6080,8 @@
 "updatedAt": "2026-11-17T01:07:37Z"
 },
 "49177J102": {
-"ticker": "J4D",
-"updatedAt": "2026-11-17T01:17:58Z"
+"ticker": "KVUE",
+"updatedAt": "2026-12-08T02:04:36Z"
 },
 "492327101": {
 "ticker": "KROS",
@@ -6477,7 +6477,7 @@
 },
 "529043408": {
 "ticker": "LXN0",
-"updatedAt": "2026-11-17T01:07:37Z"
+"updatedAt": "2026-12-08T02:05:23Z"
 },
 "530909100": {
 "ticker": "LLYVA",
@@ -9924,8 +9924,8 @@
 "updatedAt": "2026-12-02T11:11:39Z"
 },
 "829214105": {
-"ticker": "SD3",
-"updatedAt": "2026-11-17T01:07:37Z"
+"ticker": "SLP",
+"updatedAt": "2026-12-08T02:05:23Z"
 },
 "829242106": {
 "ticker": "SBGI",
@@ -10377,7 +10377,7 @@
 },
 "868459108": {
 "ticker": "S49",
-"updatedAt": "2026-11-17T01:07:37Z"
+"updatedAt": "2026-12-08T02:05:23Z"
 },
 "86881A100": {
 "ticker": "SGRY",
@@ -12001,7 +12001,7 @@
 },
 "E100003S9": {
 "ticker": "688396",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "E3R99S100": {
 "ticker": "ANE",
@@ -12193,7 +12193,7 @@
 },
 "G48833118": {
 "ticker": "0WE",
-"updatedAt": "2026-12-02T11:11:39Z"
+"updatedAt": "2026-12-08T02:04:36Z"
 },
 "G491BT108": {
 "ticker": "IVZ",
@@ -12225,7 +12225,7 @@
 },
 "G5223Y108": {
 "ticker": "KE8",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "G53263102": {
 "ticker": "KUASF",
@@ -12385,7 +12385,7 @@
 },
 "G9808A105": {
 "ticker": "L74",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "G98239109": {
 "ticker": "XP",
@@ -12861,27 +12861,27 @@
 },
 "ISIN:BRABEVACNOR1": {
 "ticker": "ABEV3",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:BRAXIAACNOR0": {
-"ticker": "L3X",
-"updatedAt": "2026-11-17T01:17:58Z"
+"ticker": "XAXIA",
+"updatedAt": "2026-12-08T02:06:58Z"
 },
 "ISIN:BRAXIAACNPC9": {
-"ticker": "L3X1",
-"updatedAt": "2026-11-17T01:17:58Z"
+"ticker": "XAXIC",
+"updatedAt": "2026-12-08T02:06:58Z"
 },
 "ISIN:BRB3SAACNOR6": {
-"ticker": "B3SA3",
-"updatedAt": "2026-11-17T01:17:58Z"
+"ticker": "BOLSF",
+"updatedAt": "2026-12-08T02:06:58Z"
 },
 "ISIN:BRBBASACNOR3": {
 "ticker": "BBAS3",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:BRBBDCACNOR1": {
 "ticker": "BBDC3",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:BRBBDCACNPR8": {
 "ticker": "BRE",
@@ -12889,7 +12889,7 @@
 },
 "ISIN:BRBBSEACNOR5": {
 "ticker": "BBSE3",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:BRCMIGACNPR3": {
 "ticker": "CIDA",
@@ -12897,23 +12897,23 @@
 },
 "ISIN:BRCPFEACNOR0": {
 "ticker": "CPFE3",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:15:36Z"
 },
 "ISIN:BREGIEACNOR9": {
 "ticker": "EGIE3",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:15:36Z"
 },
 "ISIN:BREMBJACNOR1": {
 "ticker": "EMBJ3",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:BRENEVACNOR8": {
 "ticker": "ENEV3",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:BREQTLACNOR0": {
 "ticker": "EQTL3",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:15:36Z"
 },
 "ISIN:BRGGBRACNPR8": {
 "ticker": "XGGB",
@@ -12921,19 +12921,19 @@
 },
 "ISIN:BRITUBACNOR4": {
 "ticker": "ITUB3",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:BRITUBACNPR1": {
 "ticker": "ITUB4",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:BRMBRFACNOR1": {
 "ticker": "MBRF3",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:BRMOTVACNOR7": {
 "ticker": "MOTV3",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:BRPETRACNOR9": {
 "ticker": "XPBR",
@@ -12945,15 +12945,15 @@
 },
 "ISIN:BRPRIOACNOR1": {
 "ticker": "PRIO3",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:BRPSSAACNOR7": {
-"ticker": "PSSA3",
-"updatedAt": "2026-11-17T01:29:15Z"
+"ticker": "PSGUF",
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:BRRADLACNOR0": {
-"ticker": "RADL3",
-"updatedAt": "2026-11-17T01:17:58Z"
+"ticker": "RAIAF",
+"updatedAt": "2026-12-08T02:06:58Z"
 },
 "ISIN:BRRAILACNOR9": {
 "ticker": "RUMOF",
@@ -12961,23 +12961,23 @@
 },
 "ISIN:BRRENTACNOR4": {
 "ticker": "RENT3",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:BRSBSPACNOR5": {
 "ticker": "SBSP3",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:BRSUZBACNOR0": {
 "ticker": "SUZB3",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:BRTIMSACNOR5": {
 "ticker": "TIMS3",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:BRUGPAACNOR8": {
 "ticker": "UGPA3",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:BRVALEACNOR0": {
 "ticker": "CVLC",
@@ -12985,11 +12985,11 @@
 },
 "ISIN:BRVIVTACNOR0": {
 "ticker": "VIVT3",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:BRWEGEACNOR0": {
 "ticker": "WEGE3",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:BSP736841136": {
 "ticker": "OSW",
@@ -13095,6 +13095,10 @@
 "ticker": "NSRGF",
 "updatedAt": "2026-11-17T01:17:58Z"
 },
+"ISIN:CH0044328745": {
+"ticker": "CB",
+"updatedAt": "2026-12-08T02:05:06Z"
+},
 "ISIN:CH0048265513": {
 "ticker": "RIG",
 "updatedAt": "2026-11-17T01:07:37Z"
@@ -13192,8 +13196,8 @@
 "updatedAt": "2026-11-17T01:29:15Z"
 },
 "ISIN:CLP0939W1081": {
-"ticker": "G4RD",
-"updatedAt": "2026-11-17T01:17:58Z"
+"ticker": "CHILE",
+"updatedAt": "2026-12-08T02:06:58Z"
 },
 "ISIN:CLP1506A1070": {
 "ticker": "BSAN",
@@ -13221,63 +13225,63 @@
 },
 "ISIN:CNE000000040": {
 "ticker": "000001",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE0000000K1": {
 "ticker": "000591",
-"updatedAt": "2026-11-17T01:36:26Z"
+"updatedAt": "2026-12-08T02:15:36Z"
 },
 "ISIN:CNE0000001D4": {
 "ticker": "000651",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000000230": {
 "ticker": "600660",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000000271": {
 "ticker": "000537",
-"updatedAt": "2026-11-17T01:36:26Z"
+"updatedAt": "2026-12-08T02:15:36Z"
 },
 "ISIN:CNE0000003H1": {
 "ticker": "600821",
-"updatedAt": "2026-11-17T01:36:26Z"
+"updatedAt": "2026-12-08T02:15:36Z"
 },
 "ISIN:CNE0000003W0": {
 "ticker": "000564",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000000529": {
 "ticker": "000630",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE0000005Q7": {
 "ticker": "600642",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE0000008J6": {
 "ticker": "000708",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE0000008X7": {
 "ticker": "000538",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000000BL1": {
 "ticker": "600673",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000000BQ0": {
 "ticker": "600674",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:15:36Z"
 },
 "ISIN:CNE000000C66": {
 "ticker": "600845",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000000C82": {
 "ticker": "601607",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000000CG9": {
 "ticker": "HAI",
@@ -13285,383 +13289,383 @@
 },
 "ISIN:CNE000000DH5": {
 "ticker": "600809",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000000FB3": {
 "ticker": "000559",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000000FH0": {
 "ticker": "000425",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000000GF2": {
 "ticker": "000568",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000000JM2": {
 "ticker": "600886",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000000JP5": {
 "ticker": "600887",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000000JW1": {
 "ticker": "600893",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000000JX9": {
 "ticker": "600895",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000000KB3": {
 "ticker": "600703",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000000LP1": {
 "ticker": "600733",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000000M15": {
 "ticker": "600741",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000000PC0": {
 "ticker": "600795",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000000PY4": {
 "ticker": "600066",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000000QS4": {
 "ticker": "000786",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000000QZ9": {
 "ticker": "000728",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000000R36": {
 "ticker": "000625",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000000R69": {
 "ticker": "600085",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:06:58Z"
 },
 "ISIN:CNE000000RB8": {
 "ticker": "600089",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000000RL7": {
 "ticker": "000066",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000000SH3": {
 "ticker": "000783",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000000SN1": {
 "ticker": "600116",
-"updatedAt": "2026-11-17T01:36:26Z"
+"updatedAt": "2026-12-08T02:15:36Z"
 },
 "ISIN:CNE000000T18": {
 "ticker": "600111",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000000T83": {
 "ticker": "600105",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000000TY6": {
 "ticker": "600104",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000000V89": {
 "ticker": "600009",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000000VB0": {
 "ticker": "000876",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000000VG9": {
 "ticker": "000807",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000000VQ8": {
 "ticker": "000858",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000000WQ6": {
 "ticker": "600160",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000000WV6": {
 "ticker": "600188",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000000X38": {
 "ticker": "600196",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000000XL5": {
 "ticker": "600183",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000000XM3": {
 "ticker": "000895",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000000YM1": {
 "ticker": "600176",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000001006": {
 "ticker": "000932",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000001097": {
 "ticker": "000933",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE0000010T1": {
 "ticker": "000938",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000001139": {
 "ticker": "600219",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE0000011B7": {
 "ticker": "600000",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE0000011D3": {
 "ticker": "000960",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE0000011K8": {
 "ticker": "000999",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE0000011S1": {
 "ticker": "000963",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE0000012K6": {
 "ticker": "000301",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE0000012L4": {
 "ticker": "000975",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE0000012M2": {
 "ticker": "000977",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000001303": {
 "ticker": "000988",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE0000013Y5": {
 "ticker": "000983",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE0000014G0": {
 "ticker": "600298",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE0000014W7": {
 "ticker": "600276",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE0000015R4": {
 "ticker": "600019",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE0000016J9": {
 "ticker": "600309",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE0000016L5": {
 "ticker": "000725",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE0000017H1": {
 "ticker": "600010",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE0000018G1": {
 "ticker": "600028",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE0000018P2": {
 "ticker": "600498",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE0000018R8": {
 "ticker": "600519",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE0000018V0": {
 "ticker": "600346",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE0000019V8": {
 "ticker": "600585",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000001B33": {
 "ticker": "600036",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000001BM7": {
 "ticker": "600426",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000001CS2": {
 "ticker": "600050",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000001CW4": {
 "ticker": "600522",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000001D15": {
 "ticker": "600549",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000001DN1": {
 "ticker": "600460",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000001F70": {
 "ticker": "60003",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000001FJ4": {
 "ticker": "600352",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000001FM8": {
 "ticker": "600489",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000001FQ9": {
 "ticker": "600487",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000001FW7": {
 "ticker": "600015",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000001G38": {
 "ticker": "600406",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000001G53": {
 "ticker": "600021",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000001GD5": {
 "ticker": "600570",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000001GL8": {
 "ticker": "000100",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000001GS3": {
 "ticker": "600438",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000001J84": {
 "ticker": "002001",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000001KK2": {
 "ticker": "002027",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000001M14": {
 "ticker": "002049",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000001M22": {
 "ticker": "002050",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000001N05": {
 "ticker": "601988",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000001ND1": {
 "ticker": "600048",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000001NG4": {
 "ticker": "601006",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000001NK6": {
 "ticker": "002064",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000001NT7": {
 "ticker": "601699",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000001NY7": {
 "ticker": "002074",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000001P37": {
 "ticker": "601398",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000001P52": {
 "ticker": "002078",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000001P78": {
 "ticker": "002080",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000001QQ6": {
 "ticker": "300803",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000001QZ7": {
 "ticker": "601166",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE000001R84": {
 "ticker": "601318",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100000098": {
 "ticker": "002128",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE1000000B8": {
 "ticker": "002129",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:15:36Z"
 },
 "ISIN:CNE1000000F9": {
 "ticker": "002131",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE1000000R4": {
 "ticker": "601998",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE1000000S2": {
 "ticker": "601328",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100000114": {
 "ticker": "CMCLF",
@@ -13777,27 +13781,27 @@
 },
 "ISIN:CNE1000005P7": {
 "ticker": "002142",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100000627": {
 "ticker": "601009",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE1000006C3": {
 "ticker": "002156",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100000734": {
 "ticker": "601169",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100000742": {
 "ticker": "601939",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100000767": {
 "ticker": "601088",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE1000007Z2": {
 "ticker": "CRWOF",
@@ -13805,15 +13809,15 @@
 },
 "ISIN:CNE100000825": {
 "ticker": "002185",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100000866": {
 "ticker": "601390",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE1000008K2": {
 "ticker": "002195",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE1000009Q7": {
 "ticker": "CHPXF",
@@ -13821,35 +13825,35 @@
 },
 "ISIN:CNE1000009Y1": {
 "ticker": "601958",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100000B81": {
 "ticker": "002230",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100000BG0": {
 "ticker": "C2L",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100000BJ4": {
 "ticker": "002236",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100000BP1": {
 "ticker": "002241",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100000C31": {
 "ticker": "002252",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100000CP9": {
 "ticker": "601766",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100000F87": {
 "ticker": "002281",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100000FN7": {
 "ticker": "SHTDF",
@@ -13857,27 +13861,27 @@
 },
 "ISIN:CNE100000FW8": {
 "ticker": "002294",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100000FX6": {
 "ticker": "601618",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100000G29": {
 "ticker": "601888",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100000GR6": {
 "ticker": "300015",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100000GS4": {
 "ticker": "300014",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100000HB8": {
 "ticker": "002304",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100000HD4": {
 "ticker": "CLPXF",
@@ -13889,39 +13893,39 @@
 },
 "ISIN:CNE100000HP8": {
 "ticker": "002311",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100000KD8": {
 "ticker": "601877",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100000KT4": {
 "ticker": "002340",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100000L55": {
 "ticker": "002353",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100000L63": {
 "ticker": "002352",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100000LQ8": {
 "ticker": "601688",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100000LV8": {
 "ticker": "300058",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100000MD4": {
 "ticker": "300059",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100000N79": {
 "ticker": "002384",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100000PP1": {
 "ticker": "XJNGF",
@@ -13929,7 +13933,7 @@
 },
 "ISIN:CNE100000PW7": {
 "ticker": "002422",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100000Q43": {
 "ticker": "ACGBF",
@@ -13937,67 +13941,67 @@
 },
 "ISIN:CNE100000RJ0": {
 "ticker": "601288",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100000RK8": {
 "ticker": "002414",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100000SL4": {
 "ticker": "601818",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100000SP5": {
 "ticker": "002463",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100000T24": {
 "ticker": "002465",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100000T32": {
 "ticker": "002466",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100000T40": {
 "ticker": "300115",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100000T73": {
 "ticker": "300118",
-"updatedAt": "2026-11-17T01:36:26Z"
+"updatedAt": "2026-12-08T02:15:36Z"
 },
 "ISIN:CNE100000TP3": {
 "ticker": "002475",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100000V20": {
 "ticker": "300122",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100000V46": {
 "ticker": "300124",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100000V95": {
 "ticker": "601377",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100000VV7": {
 "ticker": "002487",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:15:36Z"
 },
 "ISIN:CNE100000W60": {
 "ticker": "002493",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100000W94": {
 "ticker": "300136",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100000WW3": {
 "ticker": "002506",
-"updatedAt": "2026-11-17T01:36:26Z"
+"updatedAt": "2026-12-08T02:15:36Z"
 },
 "ISIN:CNE100000X44": {
 "ticker": "COGQF",
@@ -14005,63 +14009,63 @@
 },
 "ISIN:CNE100000X69": {
 "ticker": "DT7",
-"updatedAt": "2026-11-17T01:36:26Z"
+"updatedAt": "2026-12-08T02:15:36Z"
 },
 "ISIN:CNE100000XX9": {
 "ticker": "601933",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100000YH0": {
 "ticker": "002531",
-"updatedAt": "2026-11-17T01:36:26Z"
+"updatedAt": "2026-12-08T02:15:36Z"
 },
 "ISIN:CNE1000010F8": {
 "ticker": "601216",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE1000010N2": {
 "ticker": "002555",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE1000010R3": {
 "ticker": "002558",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100001260": {
 "ticker": "300207",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE1000014X3": {
 "ticker": "002595",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100001567": {
 "ticker": "601567",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE1000015F7": {
 "ticker": "601058",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE1000015L5": {
 "ticker": "002600",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE1000015M3": {
 "ticker": "002601",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE1000015R2": {
 "ticker": "002602",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE1000015Y8": {
 "ticker": "601901",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100001617": {
 "ticker": "300251",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE1000016V2": {
 "ticker": "CIIHF",
@@ -14069,15 +14073,15 @@
 },
 "ISIN:CNE1000017G1": {
 "ticker": "601669",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE1000018M7": {
 "ticker": "300274",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE1000018P0": {
 "ticker": "002625",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100001922": {
 "ticker": "NWWCF",
@@ -14085,43 +14089,43 @@
 },
 "ISIN:CNE1000019P8": {
 "ticker": "601555",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE1000019R4": {
 "ticker": "601100",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE1000019Y0": {
 "ticker": "601336",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100001B07": {
 "ticker": "002648",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100001BC7": {
 "ticker": "002653",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100001BZ8": {
 "ticker": "601231",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100001CY9": {
 "ticker": "300308",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100001DJ8": {
 "ticker": "300316",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100001FR6": {
 "ticker": "601012",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:15:36Z"
 },
 "ISIN:CNE100001KV8": {
 "ticker": "300347",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100001MK7": {
 "ticker": "PINXF",
@@ -14133,31 +14137,31 @@
 },
 "ISIN:CNE100001QQ5": {
 "ticker": "000333",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100001RG4": {
 "ticker": "002709",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100001RQ3": {
 "ticker": "002714",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100001SL2": {
 "ticker": "603288",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100001T15": {
 "ticker": "601016",
-"updatedAt": "2026-11-17T01:36:26Z"
+"updatedAt": "2026-12-08T02:15:36Z"
 },
 "ISIN:CNE100001T23": {
 "ticker": "603606",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100001T64": {
 "ticker": "601225",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100001T72": {
 "ticker": "YZOFF",
@@ -14177,23 +14181,23 @@
 },
 "ISIN:CNE100001V45": {
 "ticker": "601021",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100001VW3": {
 "ticker": "603799",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100001Y42": {
 "ticker": "300408",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100001Y83": {
 "ticker": "300413",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100001YF2": {
 "ticker": "300418",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100001YQ9": {
 "ticker": "HUATF",
@@ -14201,15 +14205,15 @@
 },
 "ISIN:CNE100001YW7": {
 "ticker": "300433",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE1000020V4": {
 "ticker": "300476",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE1000022N7": {
 "ticker": "601985",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100002359": {
 "ticker": "CNICF",
@@ -14217,15 +14221,15 @@
 },
 "ISIN:CNE1000023J3": {
 "ticker": "601689",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE1000023N5": {
 "ticker": "603568",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100002508": {
 "ticker": "300498",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE1000029W3": {
 "ticker": "PSBKF",
@@ -14233,11 +14237,11 @@
 },
 "ISIN:CNE100002BR3": {
 "ticker": "002812",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100002FC6": {
 "ticker": "001979",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100002FK9": {
 "ticker": "GUOSF",
@@ -14245,55 +14249,55 @@
 },
 "ISIN:CNE100002FM5": {
 "ticker": "601229",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100002FZ7": {
 "ticker": "603228",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100002G76": {
 "ticker": "600919",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100002GQ4": {
 "ticker": "600926",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100002JV8": {
 "ticker": "002851",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100002PC5": {
 "ticker": "300628",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100002R65": {
 "ticker": "601878",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100002SN6": {
 "ticker": "601838",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100002V44": {
 "ticker": "601108",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100002WN8": {
 "ticker": "601619",
-"updatedAt": "2026-11-17T01:36:26Z"
+"updatedAt": "2026-12-08T02:15:36Z"
 },
 "ISIN:CNE1000031T5": {
 "ticker": "601066",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE1000033C7": {
 "ticker": "002920",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100003662": {
 "ticker": "30075",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE1000036N7": {
 "ticker": "SDGMF",
@@ -14301,35 +14305,35 @@
 },
 "ISIN:CNE100003F50": {
 "ticker": "601577",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100003G67": {
 "ticker": "300760",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100003GD0": {
 "ticker": "002939",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100003GF5": {
 "ticker": "002938",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100003HQ0": {
 "ticker": "60161",
-"updatedAt": "2026-11-17T01:36:26Z"
+"updatedAt": "2026-12-08T02:15:36Z"
 },
 "ISIN:CNE100003PZ4": {
 "ticker": "601658",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100004017": {
 "ticker": "688516",
-"updatedAt": "2026-11-17T01:36:26Z"
+"updatedAt": "2026-12-08T02:15:36Z"
 },
 "ISIN:CNE100004363": {
 "ticker": "688390",
-"updatedAt": "2026-11-17T01:36:26Z"
+"updatedAt": "2026-12-08T02:15:36Z"
 },
 "ISIN:CNE1000048G6": {
 "ticker": "REGMF",
@@ -14341,63 +14345,63 @@
 },
 "ISIN:CNE100004YQ3": {
 "ticker": "301155",
-"updatedAt": "2026-11-17T01:36:26Z"
+"updatedAt": "2026-12-08T02:15:36Z"
 },
 "ISIN:CNE100004ZD8": {
 "ticker": "688082",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE1000051S5": {
 "ticker": "600032",
-"updatedAt": "2026-11-17T01:36:26Z"
+"updatedAt": "2026-12-08T02:15:36Z"
 },
 "ISIN:CNE100005428": {
 "ticker": "688183",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100005576": {
 "ticker": "605499",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100005584": {
 "ticker": "688568",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE1000055R8": {
 "ticker": "688032",
-"updatedAt": "2026-11-17T01:36:26Z"
+"updatedAt": "2026-12-08T02:15:36Z"
 },
 "ISIN:CNE1000055X6": {
 "ticker": "688110",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE1000058S0": {
 "ticker": "301236",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100005998": {
 "ticker": "688072",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100005B03": {
 "ticker": "688331",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100005D92": {
 "ticker": "688777",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100005GP9": {
 "ticker": "001309",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100005GY1": {
 "ticker": "301269",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100005K10": {
 "ticker": "301308",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100005K77": {
 "ticker": "ZJLMF",
@@ -14405,79 +14409,79 @@
 },
 "ISIN:CNE100005P31": {
 "ticker": "688387",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100005PN5": {
 "ticker": "688271",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100005PT2": {
 "ticker": "688041",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100005Q55": {
 "ticker": "688375",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100005QH5": {
 "ticker": "688047",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100005QJ1": {
 "ticker": "688349",
-"updatedAt": "2026-11-17T01:36:26Z"
+"updatedAt": "2026-12-08T02:15:36Z"
 },
 "ISIN:CNE100005QL7": {
 "ticker": "688120",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100005R96": {
 "ticker": "688223",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:15:36Z"
 },
 "ISIN:CNE100005VF9": {
 "ticker": "688498",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100005VN3": {
 "ticker": "688525",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100005XJ7": {
 "ticker": "688578",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100005YS6": {
 "ticker": "301358",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100005ZH6": {
 "ticker": "688048",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE1000060L1": {
 "ticker": "688249",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100006DD0": {
 "ticker": "688702",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100006FN4": {
 "ticker": "688506",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100006HM2": {
 "ticker": "001389",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100006KH6": {
 "ticker": "688472",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:15:36Z"
 },
 "ISIN:CNE100006KM6": {
 "ticker": "688629",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100006M58": {
 "ticker": "MGCOF",
@@ -14485,11 +14489,11 @@
 },
 "ISIN:CNE100006M82": {
 "ticker": "603296",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100006M90": {
 "ticker": "688347",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:CNE100006V65": {
 "ticker": "CHWRF",
@@ -14893,7 +14897,7 @@
 },
 "ISIN:FI0009005987": {
 "ticker": "1UPMM",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:21Z"
 },
 "ISIN:FI0009007132": {
 "ticker": "FOJCF",
@@ -15663,6 +15667,10 @@
 "ticker": "KGSPF",
 "updatedAt": "2026-11-17T01:17:58Z"
 },
+"ISIN:IE000S9YS762": {
+"ticker": "LIN",
+"updatedAt": "2026-12-08T02:05:06Z"
+},
 "ISIN:IE00B4BNMY34": {
 "ticker": "ACN",
 "updatedAt": "2026-11-17T01:05:43Z"
@@ -15694,6 +15702,14 @@
 "ISIN:IE00BKYC3F77": {
 "ticker": "CMPR",
 "updatedAt": "2026-11-17T01:07:37Z"
+},
+"ISIN:IE00BLS09M33": {
+"ticker": "PNR",
+"updatedAt": "2026-12-08T02:05:06Z"
+},
+"ISIN:IE00BTN1Y115": {
+"ticker": "MDT",
+"updatedAt": "2026-12-08T02:05:06Z"
 },
 "ISIN:IL0002810146": {
 "ticker": "ICL",
@@ -16471,6 +16487,10 @@
 "ticker": "CVCCF",
 "updatedAt": "2026-11-17T01:17:58Z"
 },
+"ISIN:JE00BV7DQ550": {
+"ticker": "AMCR",
+"updatedAt": "2026-12-08T02:05:06Z"
+},
 "ISIN:JE00BWK75100": {
 "ticker": "VGNT",
 "updatedAt": "2026-11-17T01:07:37Z"
@@ -17149,7 +17169,7 @@
 },
 "ISIN:KR7000150003": {
 "ticker": "000150",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:KR7000270009": {
 "ticker": "KIMTF",
@@ -17157,31 +17177,31 @@
 },
 "ISIN:KR7000660001": {
 "ticker": "00066",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:KR7000720003": {
 "ticker": "000720",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:KR7000810002": {
 "ticker": "000810",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:KR7003230000": {
 "ticker": "003230",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:KR7003490000": {
 "ticker": "003490",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:KR7003550001": {
 "ticker": "003550",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:KR7003670007": {
 "ticker": "003670",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:KR7005380001": {
 "ticker": "HYMLF",
@@ -17189,11 +17209,11 @@
 },
 "ISIN:KR7005490008": {
 "ticker": "005490",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:KR7005830005": {
 "ticker": "005830",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:KR7005930003": {
 "ticker": "SSNLF",
@@ -17201,55 +17221,55 @@
 },
 "ISIN:KR7005931001": {
 "ticker": "005935",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:KR7005940002": {
 "ticker": "005940",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:KR7006400006": {
 "ticker": "006400",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:KR7006800007": {
 "ticker": "006800",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:KR7009150004": {
 "ticker": "009150",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:KR7009540006": {
 "ticker": "009540",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:KR7010120004": {
 "ticker": "010120",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:KR7010140002": {
 "ticker": "010140",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:KR7010950004": {
 "ticker": "010950",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:KR7011200003": {
 "ticker": "011200",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:KR7012450003": {
 "ticker": "012450",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:KR70126Z0002": {
 "ticker": "0126Z0",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:KR7015760002": {
 "ticker": "015760",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:KR7017670001": {
 "ticker": "SKMTF",
@@ -17257,15 +17277,15 @@
 },
 "ISIN:KR7018260000": {
 "ticker": "018260",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:KR7024110009": {
 "ticker": "024110",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:KR7028300002": {
 "ticker": "028300",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:KR7032640005": {
 "ticker": "LGUPF",
@@ -17285,11 +17305,11 @@
 },
 "ISIN:KR7034220004": {
 "ticker": "034220",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:KR7034730002": {
 "ticker": "034730",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:KR7035420009": {
 "ticker": "NHNCF",
@@ -17297,19 +17317,19 @@
 },
 "ISIN:KR7035720002": {
 "ticker": "035720",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:KR7042700005": {
 "ticker": "042700",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:KR7047050000": {
 "ticker": "047050",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:KR7047810007": {
 "ticker": "047810",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:KR7051910008": {
 "ticker": "LGCLF",
@@ -17317,91 +17337,91 @@
 },
 "ISIN:KR7055550008": {
 "ticker": "055550",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:KR7064350002": {
 "ticker": "064350",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:KR7066570003": {
 "ticker": "066570",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:KR7068270008": {
 "ticker": "068270",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:KR7071050009": {
 "ticker": "071050",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:KR7079550000": {
 "ticker": "079550",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:KR7086280005": {
 "ticker": "086280",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:KR7086520004": {
 "ticker": "086520",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:KR7086790003": {
 "ticker": "086790",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:KR7090430000": {
 "ticker": "090430",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:KR7096770003": {
 "ticker": "096770",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:KR7105560007": {
 "ticker": "105560",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:KR7112610001": {
 "ticker": "112610",
-"updatedAt": "2026-11-17T01:36:26Z"
+"updatedAt": "2026-12-08T02:15:36Z"
 },
 "ISIN:KR7138040001": {
 "ticker": "138040",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:KR7161390000": {
 "ticker": "161390",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:KR7196170005": {
 "ticker": "196170",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:KR7207940008": {
 "ticker": "207940",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:KR7247540008": {
 "ticker": "247540",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:KR7267250009": {
 "ticker": "267250",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:KR7267260008": {
 "ticker": "267260",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:KR7298040007": {
 "ticker": "298040",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:KR7316140003": {
 "ticker": "316140",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:KW0EQ0100010": {
 "ticker": "NBK",
@@ -17436,8 +17456,8 @@
 "updatedAt": "2026-11-17T01:07:37Z"
 },
 "ISIN:KYG014081064": {
-"ticker": "1590",
-"updatedAt": "2026-11-17T01:17:58Z"
+"ticker": "ATCXF",
+"updatedAt": "2026-12-08T02:06:58Z"
 },
 "ISIN:KYG037AX1015": {
 "ticker": "AMBA",
@@ -17457,7 +17477,7 @@
 },
 "ISIN:KYG114741062": {
 "ticker": "3665",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:KYG126521064": {
 "ticker": "BSDGF",
@@ -17465,7 +17485,7 @@
 },
 "ISIN:KYG202881093": {
 "ticker": "5871",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:KYG2108Y1052": {
 "ticker": "CRBJF",
@@ -17725,7 +17745,7 @@
 },
 "ISIN:KYG989221000": {
 "ticker": "4958",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:KYG9897K1058": {
 "ticker": "ZTOEF",
@@ -18316,8 +18336,8 @@
 "updatedAt": "2026-11-17T01:17:58Z"
 },
 "ISIN:RU000A1025V3": {
-"ticker": "486",
-"updatedAt": "2026-11-17T01:29:15Z"
+"ticker": "RUAL",
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:SA0007879048": {
 "ticker": "RIBL",
@@ -18624,8 +18644,8 @@
 "updatedAt": "2026-11-17T01:17:58Z"
 },
 "ISIN:TRAAKBNK91N6": {
-"ticker": "AKB1",
-"updatedAt": "2026-11-17T01:17:58Z"
+"ticker": "AKBNF",
+"updatedAt": "2026-12-08T02:06:58Z"
 },
 "ISIN:TRAASELS91H2": {
 "ticker": "ASELS",
@@ -18673,39 +18693,39 @@
 },
 "ISIN:TW0001216000": {
 "ticker": "1216",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:TW0001301000": {
 "ticker": "1301",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:TW0001303006": {
 "ticker": "1303",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:TW0001326007": {
 "ticker": "1326",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:TW0001519007": {
 "ticker": "1519",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:TW0002002003": {
-"ticker": "2002",
-"updatedAt": "2026-11-17T01:17:58Z"
+"ticker": "CISEF",
+"updatedAt": "2026-12-08T02:06:58Z"
 },
 "ISIN:TW0002301009": {
-"ticker": "2301",
-"updatedAt": "2026-11-17T01:17:58Z"
+"ticker": "LOTZF",
+"updatedAt": "2026-12-08T02:06:58Z"
 },
 "ISIN:TW0002303005": {
 "ticker": "2303",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:TW0002308004": {
 "ticker": "2308",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:TW0002317005": {
 "ticker": "HNHAF",
@@ -18713,91 +18733,91 @@
 },
 "ISIN:TW0002327004": {
 "ticker": "2327",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:TW0002330008": {
 "ticker": "TSMWF",
 "updatedAt": "2026-11-17T01:17:58Z"
 },
 "ISIN:TW0002345006": {
-"ticker": "2345",
-"updatedAt": "2026-11-17T01:17:58Z"
+"ticker": "ACTZF",
+"updatedAt": "2026-12-08T02:06:58Z"
 },
 "ISIN:TW0002356003": {
 "ticker": "2356",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:TW0002357001": {
-"ticker": "2357",
-"updatedAt": "2026-11-17T01:17:58Z"
+"ticker": "AKCPF",
+"updatedAt": "2026-12-08T02:06:58Z"
 },
 "ISIN:TW0002360005": {
 "ticker": "2360",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:TW0002368008": {
 "ticker": "2368",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:TW0002376001": {
 "ticker": "2376",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:TW0002379005": {
 "ticker": "2379",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:TW0002382009": {
 "ticker": "2382",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:TW0002383007": {
 "ticker": "2383",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:TW0002395001": {
 "ticker": "2395",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:TW0002412004": {
 "ticker": "2412",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:TW0002449006": {
 "ticker": "2449",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:TW0002454006": {
 "ticker": "2454",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:TW0002603008": {
 "ticker": "2603",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:TW0002609005": {
 "ticker": "2609",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:TW0002615002": {
 "ticker": "2615",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:TW0002618006": {
 "ticker": "2618",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:TW0002801008": {
 "ticker": "2801",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:TW0002834009": {
 "ticker": "2834",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:TW0002880002": {
 "ticker": "2880",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:TW0002881000": {
 "ticker": "FUISF",
@@ -18805,43 +18825,43 @@
 },
 "ISIN:TW0002882008": {
 "ticker": "2882",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:TW0002883006": {
 "ticker": "2883",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:TW0002884004": {
 "ticker": "2884",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:TW0002885001": {
 "ticker": "2885",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:TW0002886009": {
 "ticker": "2886",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:TW0002887007": {
 "ticker": "2887",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:TW0002890001": {
 "ticker": "2890",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:TW0002891009": {
-"ticker": "2891",
-"updatedAt": "2026-11-17T01:17:58Z"
+"ticker": "CTFHF",
+"updatedAt": "2026-12-08T02:06:58Z"
 },
 "ISIN:TW0002892007": {
 "ticker": "2892",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:TW0002912003": {
 "ticker": "2912",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:TW0003017000": {
 "ticker": "AVMPF",
@@ -18849,15 +18869,15 @@
 },
 "ISIN:TW0003034005": {
 "ticker": "3034",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:TW0003037008": {
 "ticker": "3037",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:TW0003045001": {
 "ticker": "3045",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:TW0003231007": {
 "ticker": "WICOF",
@@ -18865,39 +18885,39 @@
 },
 "ISIN:TW0003293007": {
 "ticker": "3293",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:TW0003443008": {
 "ticker": "3443",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:TW0003481008": {
 "ticker": "3481",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:TW0003529004": {
 "ticker": "3529",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:TW0003533006": {
 "ticker": "3533",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:TW0003576005": {
 "ticker": "3576",
-"updatedAt": "2026-11-17T01:36:26Z"
+"updatedAt": "2026-12-08T02:15:36Z"
 },
 "ISIN:TW0003653002": {
 "ticker": "3653",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:TW0003711008": {
 "ticker": "3711",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:TW0004904008": {
 "ticker": "4904",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:TW0004938006": {
 "ticker": "PGTRF",
@@ -18905,35 +18925,35 @@
 },
 "ISIN:TW0005274005": {
 "ticker": "5274",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:TW0005347009": {
 "ticker": "5347",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:TW0005876007": {
 "ticker": "5876",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:TW0005880009": {
 "ticker": "5880",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:TW0006223001": {
 "ticker": "6223",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:TW0006443005": {
 "ticker": "6443",
-"updatedAt": "2026-11-17T01:36:26Z"
+"updatedAt": "2026-12-08T02:15:36Z"
 },
 "ISIN:TW0006488000": {
 "ticker": "6488",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:TW0008069006": {
 "ticker": "8069",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "ISIN:USN070592100": {
 "ticker": "ASML",
@@ -19241,15 +19261,15 @@
 },
 "P0R8D0102": {
 "ticker": "AURE3",
-"updatedAt": "2026-11-17T01:36:26Z"
+"updatedAt": "2026-12-08T02:15:36Z"
 },
 "P1S73N102": {
 "ticker": "CXSE3",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "P30557105": {
-"ticker": "CPLE3",
-"updatedAt": "2026-11-17T01:17:58Z"
+"ticker": "CPLEE",
+"updatedAt": "2026-12-08T02:06:58Z"
 },
 "P61894104": {
 "ticker": "LTM",
@@ -19257,11 +19277,11 @@
 },
 "P79942101": {
 "ticker": "RDOR3",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "P9785J111": {
 "ticker": "VBBR3",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Q4982L109": {
 "ticker": "IREN",
@@ -19280,12 +19300,12 @@
 "updatedAt": "2026-11-17T01:17:58Z"
 },
 "X1755J107": {
-"ticker": "NW0",
-"updatedAt": "2026-11-17T01:17:58Z"
+"ticker": "CSG",
+"updatedAt": "2026-12-08T02:06:58Z"
 },
 "X3232T104": {
-"ticker": "GF8",
-"updatedAt": "2026-11-17T01:17:58Z"
+"ticker": "OPAP",
+"updatedAt": "2026-12-08T02:06:58Z"
 },
 "X5053G103": {
 "ticker": "LPGDF",
@@ -19325,7 +19345,7 @@
 },
 "Y0004F121": {
 "ticker": "000063",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y000XZ109": {
 "ticker": "POWERIND",
@@ -19337,15 +19357,15 @@
 },
 "Y001B2104": {
 "ticker": "300620",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y001DM108": {
 "ticker": "688012",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y002A6138": {
 "ticker": "601111",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y0094N125": {
 "ticker": "AOCB",
@@ -19353,31 +19373,31 @@
 },
 "Y009AJ101": {
 "ticker": "688099",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y0137M118": {
 "ticker": "000596",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y013B9104": {
 "ticker": "300475",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y013D8104": {
 "ticker": "688019",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y0141C106": {
 "ticker": "600418",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y01425100": {
 "ticker": "300866",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y014A5101": {
 "ticker": "688617",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y0548X125": {
 "ticker": "BJFIN",
@@ -19385,27 +19405,27 @@
 },
 "Y0772M100": {
 "ticker": "002371",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y077CK103": {
 "ticker": "603392",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y0929C104": {
 "ticker": "259960",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y092BZ100": {
 "ticker": "601696",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y0978B106": {
 "ticker": "300548",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y0R9AT100": {
 "ticker": "002966",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y0R9BJ101": {
 "ticker": "BSE",
@@ -19413,47 +19433,47 @@
 },
 "Y0R9CJ118": {
 "ticker": "278470",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y0R9YP102": {
 "ticker": "688111",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y0S031107": {
 "ticker": "601816",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y0S0UG104": {
 "ticker": "352820",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y1023R120": {
 "ticker": "002594",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y10823105": {
 "ticker": "688256",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y1248T109": {
 "ticker": "9958",
-"updatedAt": "2026-11-17T01:36:26Z"
+"updatedAt": "2026-12-08T02:15:36Z"
 },
 "Y1293Q109": {
 "ticker": "000661",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y1293Y102": {
 "ticker": "000157",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y1297L106": {
 "ticker": "601799",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y13689107": {
 "ticker": "000426",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y13982106": {
 "ticker": "CNFMF",
@@ -19461,15 +19481,15 @@
 },
 "Y1407D101": {
 "ticker": "600115",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y1414Q103": {
 "ticker": "600150",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y1475W114": {
 "ticker": "601868",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y1477R204": {
 "ticker": "CILJF",
@@ -19477,71 +19497,71 @@
 },
 "Y1477R220": {
 "ticker": "601628",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y14904109": {
 "ticker": "600999",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y1495M104": {
 "ticker": "600016",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y15039129": {
 "ticker": "601872",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y1503P107": {
 "ticker": "600536",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y1503Z113": {
 "ticker": "603993",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y1504G106": {
 "ticker": "601117",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y1504Y107": {
 "ticker": "001965",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y1505Z111": {
 "ticker": "601601",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y1516Q142": {
 "ticker": "600900",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:15:36Z"
 },
 "Y1521G105": {
 "ticker": "000831",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y1521K106": {
 "ticker": "600905",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:15:36Z"
 },
 "Y1565A105": {
 "ticker": "601179",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y1586E102": {
 "ticker": "601127",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y1594G115": {
 "ticker": "601077",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y1639N109": {
 "ticker": "600030",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y1765K119": {
 "ticker": "600026",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y1788L144": {
 "ticker": "CGPOWER",
@@ -19549,19 +19569,19 @@
 },
 "Y1825N103": {
 "ticker": "300765",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y1839M117": {
 "ticker": "601919",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y1916Y117": {
 "ticker": "042660",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y1963V107": {
 "ticker": "600233",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y1R0BL103": {
 "ticker": "SWIGGY",
@@ -19569,11 +19589,11 @@
 },
 "Y1R16E111": {
 "ticker": "600029",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y1R16Z106": {
 "ticker": "601668",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y1R48E113": {
 "ticker": "CTATF",
@@ -19581,31 +19601,31 @@
 },
 "Y1R658114": {
 "ticker": "601916",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y1R6PC105": {
 "ticker": "300919",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y1R86A106": {
 "ticker": "6919",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y1R92J117": {
 "ticker": "601881",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y1R99Y117": {
 "ticker": "601995",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y20020122": {
 "ticker": "601991",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y20958115": {
 "ticker": "600875",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y2103X102": {
 "ticker": "DOOSF",
@@ -19613,15 +19633,15 @@
 },
 "Y2234K102": {
 "ticker": "603486",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y2303H105": {
 "ticker": "300502",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y2357S106": {
 "ticker": "601788",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y2573F102": {
 "ticker": "FLEX",
@@ -19629,19 +19649,19 @@
 },
 "Y2620T105": {
 "ticker": "600601",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y2620V100": {
 "ticker": "601138",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y2666C107": {
 "ticker": "000688",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y267F4103": {
 "ticker": "603893",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y2690M105": {
 "ticker": "GNENF",
@@ -19649,11 +19669,11 @@
 },
 "Y270AF107": {
 "ticker": "000776",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y270BL103": {
 "ticker": "603986",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y2732C107": {
 "ticker": "GTOFF",
@@ -19661,43 +19681,43 @@
 },
 "Y2931K108": {
 "ticker": "600988",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y2931R103": {
 "ticker": "600236",
-"updatedAt": "2026-11-17T01:36:26Z"
+"updatedAt": "2026-12-08T02:15:36Z"
 },
 "Y295A2103": {
 "ticker": "002736",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y2960K110": {
 "ticker": "601456",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y2981E119": {
 "ticker": "600221",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y2982H103": {
 "ticker": "600515",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y2982R101": {
 "ticker": "000657",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y29846105": {
 "ticker": "603806",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y2985P102": {
 "ticker": "002865",
-"updatedAt": "2026-11-17T01:36:26Z"
+"updatedAt": "2026-12-08T02:15:36Z"
 },
 "Y2R318105": {
 "ticker": "601238",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y2R5BZ117": {
 "ticker": "NYKAA",
@@ -19705,7 +19725,7 @@
 },
 "Y2R614107": {
 "ticker": "601211",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y2R8Y5112": {
 "ticker": "DIXON",
@@ -19713,35 +19733,35 @@
 },
 "Y3032N108": {
 "ticker": "300604",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y3119Q107": {
 "ticker": "600803",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y31202107": {
 "ticker": "300255",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y3125P101": {
 "ticker": "603260",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y3181P102": {
 "ticker": "300033",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y3699E102": {
 "ticker": "7769",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y37225102": {
 "ticker": "2207",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y3738Y119": {
 "ticker": "600027",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y3744A105": {
 "ticker": "HUNGF",
@@ -19749,43 +19769,43 @@
 },
 "Y3744A113": {
 "ticker": "600011",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y374C6105": {
 "ticker": "300395",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y374FQ108": {
 "ticker": "272210",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y3838M122": {
 "ticker": "329180",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y3849A109": {
 "ticker": "012330",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y385KL109": {
 "ticker": "300896",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y3R2R5103": {
 "ticker": "688313",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y3R3DJ106": {
 "ticker": "600025",
-"updatedAt": "2026-11-17T01:36:26Z"
+"updatedAt": "2026-12-08T02:15:36Z"
 },
 "Y40848106": {
 "ticker": "900948",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y4088K105": {
 "ticker": "300223",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y408DE103": {
 "ticker": "INXW",
@@ -19793,55 +19813,55 @@
 },
 "Y4444L102": {
 "ticker": "000617",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y4446C118": {
 "ticker": "600362",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y4447T102": {
 "ticker": "600584",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y444B3104": {
 "ticker": "00246",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y444T7106": {
 "ticker": "601360",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y4450G104": {
 "ticker": "300748",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y4455H107": {
 "ticker": "600143",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y451AA104": {
 "ticker": "323410",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y4771C113": {
 "ticker": "2059",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y4R83D107": {
 "ticker": "001203",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y4S4C9104": {
 "ticker": "300393",
-"updatedAt": "2026-11-17T01:36:26Z"
+"updatedAt": "2026-12-08T02:15:36Z"
 },
 "Y52144105": {
 "ticker": "3008",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y52761106": {
 "ticker": "601777",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y5311S112": {
 "ticker": "LODHA",
@@ -19853,7 +19873,7 @@
 },
 "Y5840E105": {
 "ticker": "300782",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y5S464109": {
 "ticker": "MAXHEALT",
@@ -19861,15 +19881,15 @@
 },
 "Y5S5CG102": {
 "ticker": "373220",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y5S72L108": {
 "ticker": "LPUGF",
 "updatedAt": "2026-11-17T01:17:58Z"
 },
 "Y61397108": {
-"ticker": "6244",
-"updatedAt": "2026-11-17T01:36:26Z"
+"ticker": "MOEIF",
+"updatedAt": "2026-12-08T02:15:36Z"
 },
 "Y6268T145": {
 "ticker": "NEST",
@@ -19877,7 +19897,7 @@
 },
 "Y6367E106": {
 "ticker": "300763",
-"updatedAt": "2026-11-17T01:36:26Z"
+"updatedAt": "2026-12-08T02:15:36Z"
 },
 "Y6367W106": {
 "ticker": "NNFSF",
@@ -19885,7 +19905,7 @@
 },
 "Y6368K101": {
 "ticker": "605117",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y6425F111": {
 "ticker": "PAYTM",
@@ -19897,27 +19917,27 @@
 },
 "Y6800A117": {
 "ticker": "601319",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y6883Q138": {
 "ticker": "601857",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y6S057109": {
 "ticker": "600989",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y6S28C101": {
 "ticker": "6446",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y6S3M5108": {
 "ticker": "688008",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y6S79P100": {
 "ticker": "600958",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y6S83Q102": {
 "ticker": "POLYCAB",
@@ -19929,7 +19949,7 @@
 },
 "Y6S9KH101": {
 "ticker": "688126",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y708PC107": {
 "ticker": "PREMIERE",
@@ -19941,15 +19961,15 @@
 },
 "Y7163W100": {
 "ticker": "002459",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:15:36Z"
 },
 "Y716DS108": {
 "ticker": "688027",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y7170U105": {
 "ticker": "000792",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y73033105": {
 "ticker": "VMM",
@@ -19957,79 +19977,79 @@
 },
 "Y7496N108": {
 "ticker": "300454",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y7679C101": {
 "ticker": "300661",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y76824112": {
 "ticker": "601727",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y76831109": {
 "ticker": "600547",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y7683V103": {
 "ticker": "002379",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y76892101": {
 "ticker": "600732",
-"updatedAt": "2026-11-17T01:36:26Z"
+"updatedAt": "2026-12-08T02:15:36Z"
 },
 "Y768A2109": {
 "ticker": "300443",
-"updatedAt": "2026-11-17T01:36:26Z"
+"updatedAt": "2026-12-08T02:15:36Z"
 },
 "Y768A5102": {
 "ticker": "300442",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y7690Q113": {
 "ticker": "601825",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y77421116": {
 "ticker": "000002",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y774B4102": {
 "ticker": "000166",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y774C5108": {
 "ticker": "002850",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y774D3102": {
 "ticker": "002916",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y774E4109": {
 "ticker": "300724",
-"updatedAt": "2026-11-17T01:36:26Z"
+"updatedAt": "2026-12-08T02:15:36Z"
 },
 "Y774FC100": {
 "ticker": "688036",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y774FY102": {
 "ticker": "300832",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y7931Y107": {
 "ticker": "600839",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y7932N100": {
 "ticker": "600039",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y7932Q103": {
 "ticker": "000155",
-"updatedAt": "2026-11-17T01:36:26Z"
+"updatedAt": "2026-12-08T02:15:36Z"
 },
 "Y793HA102": {
 "ticker": "SKBHF",
@@ -20037,7 +20057,7 @@
 },
 "Y7S059103": {
 "ticker": "300757",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y7S377109": {
 "ticker": "JIOFIN",
@@ -20045,11 +20065,11 @@
 },
 "Y7S9BW106": {
 "ticker": "688002",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y7T0JR107": {
 "ticker": "300857",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y7T35P100": {
 "ticker": "SBICARD",
@@ -20057,39 +20077,39 @@
 },
 "Y7T41E107": {
 "ticker": "002837",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y7T71K106": {
 "ticker": "028260",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y7T7U2104": {
 "ticker": "688469",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y7T83N106": {
 "ticker": "688188",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y7T892106": {
 "ticker": "603659",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y80027108": {
 "ticker": "002738",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y8045P107": {
 "ticker": "600061",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y806WC101": {
 "ticker": "688361",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y8077W103": {
 "ticker": "601212",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y8315Y119": {
 "ticker": "SUEL",
@@ -20097,27 +20117,27 @@
 },
 "Y831BX106": {
 "ticker": "300390",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y831BY104": {
 "ticker": "300394",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y831GX101": {
 "ticker": "300751",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:15:36Z"
 },
 "Y8421B102": {
 "ticker": "002517",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y8817L102": {
 "ticker": "601162",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y897BJ108": {
 "ticker": "688599",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:15:36Z"
 },
 "Y8997D102": {
 "ticker": "TSGTF",
@@ -20125,11 +20145,11 @@
 },
 "Y8997D110": {
 "ticker": "600600",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y8T6X4107": {
 "ticker": "402340",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y901ER107": {
 "ticker": "UBTRF",
@@ -20137,7 +20157,7 @@
 },
 "Y9042R104": {
 "ticker": "600588",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y90885115": {
 "ticker": "UNBK",
@@ -20145,7 +20165,7 @@
 },
 "Y92782104": {
 "ticker": "688521",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y93804105": {
 "ticker": "WAAREEEN",
@@ -20153,27 +20173,27 @@
 },
 "Y9531A117": {
 "ticker": "000338",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y9535G102": {
 "ticker": "601168",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y9584K103": {
 "ticker": "603501",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y9649L104": {
 "ticker": "600157",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y9673D101": {
 "ticker": "6669",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y971B1100": {
 "ticker": "603259",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y971B1118": {
 "ticker": "WUXIF",
@@ -20181,59 +20201,59 @@
 },
 "Y9722H103": {
 "ticker": "600711",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y97237104": {
 "ticker": "002202",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y9725T104": {
 "ticker": "300140",
-"updatedAt": "2026-11-17T01:36:26Z"
+"updatedAt": "2026-12-08T02:15:36Z"
 },
 "Y972S2108": {
 "ticker": "688303",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y9737F118": {
 "ticker": "601869",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y9882C100": {
 "ticker": "600096",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y9882G101": {
 "ticker": "600995",
-"updatedAt": "2026-11-17T01:36:26Z"
+"updatedAt": "2026-12-08T02:15:36Z"
 },
 "Y9885K117": {
 "ticker": "000408",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y9890Q109": {
 "ticker": "600436",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y98916102": {
 "ticker": "600415",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y9891E105": {
 "ticker": "600580",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y9892H115": {
 "ticker": "601899",
-"updatedAt": "2026-11-17T01:17:58Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y9894M104": {
 "ticker": "002532",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y9897X107": {
 "ticker": "600023",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y9899X105": {
 "ticker": "ETERNAL",
@@ -20241,18 +20261,18 @@
 },
 "Y989B4106": {
 "ticker": "600918",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y989K6101": {
 "ticker": "300759",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 },
 "Y989KH107": {
 "ticker": "300772",
-"updatedAt": "2026-11-17T01:36:26Z"
+"updatedAt": "2026-12-08T02:15:36Z"
 },
 "Y9T35V103": {
 "ticker": "688122",
-"updatedAt": "2026-11-17T01:29:15Z"
+"updatedAt": "2026-12-08T02:10:34Z"
 }
 }

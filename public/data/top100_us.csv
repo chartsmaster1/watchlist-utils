@@ -1,101 +1,101 @@
 ﻿Rank,Name,Ticker,MarketCap,Country
-1,Apple,AAPL,5103557279744,United States
-2,NVIDIA,NVDA,3783110426624,United States
-3,Alphabet (Google),GOOG,3646400233472,United States
-4,Microsoft,MSFT,3530858430464,United States
-5,Amazon,AMZN,2838232563712,United States
-6,SpaceX,SPCX,1867396284416,United States
-7,Tesla,TSLA,1677787660288,United States
-8,Meta Platforms (Facebook),META,1656367480832,United States
-9,Broadcom,AVGO,1631913115648,United States
-10,Anthropic,ANT,1480489435136,United States
-11,Eli Lilly,LLY,1226502438912,United States
-12,Berkshire Hathaway,BRK-B,1218879160320,United States
-13,Walmart,WMT,1013461352448,United States
-14,JPMorgan Chase,JPM,860709584896,United States
-15,Micron Technology,MU,830295244800,United States
-16,Visa,V,792909053952,United States
-17,AMD,AMD,767453954048,United States
-18,Exxon Mobil,XOM,661282750464,United States
-19,Johnson & Johnson,JNJ,639887147008,United States
-20,Mastercard,MA,576213286912,United States
-21,AbbVie,ABBV,503470129152,United States
-22,Costco,COST,477276930048,United States
-23,Palantir,PLTR,435034783744,United States
-24,Chevron,CVX,416807288832,United States
-25,Coca-Cola,KO,404292796416,United States
-26,Cisco,CSCO,400868114432,United States
-27,Procter & Gamble,PG,398705033216,United States
-28,Home Depot,HD,354516926464,United States
-29,General Electric,GE,348249948160,United States
-30,Merck,MRK,347846180864,United States
-31,Oracle,ORCL,340547272704,United States
-32,Bank of America,BAC,336040198144,United States
-33,Intel,INTC,332400099328,United States
-34,Palo Alto Networks,PANW,326404964352,United States
-35,UnitedHealth,UNH,314145538048,United States
-36,Philip Morris International,PM,280152768512,United States
-37,Applied Materials,AMAT,274235523072,United States
-38,Morgan Stanley,MS,273251336192,United States
-39,RTX,RTX,270171488256,United States
-40,Caterpillar,CAT,269985136640,United States
-41,Texas Instruments,TXN,269562232832,United States
-42,Lam Research,LRCX,258753265664,United States
-43,Amgen,AMGN,252405530624,United States
-44,Thermo Fisher Scientific,TMO,250824425472,United States
-45,Netflix,NFLX,250568015872,United States
-46,Arista Networks,ANET,247260479488,United States
-47,Goldman Sachs,GS,244886749184,United States
-48,Wells Fargo,WFC,244620787712,United States
-49,CrowdStrike,CRWD,240098082816,United States
-50,IBM,IBM,233010085888,United States
-51,Dell,DELL,224448266240,United States
-52,Walt Disney,DIS,223717720064,United States
-53,Gilead Sciences,GILD,216265424896,United States
-54,GE Vernova,GEV,212461568000,United States
-55,American Express,AXP,210895323136,United States
-56,Amphenol,APH,206948777984,United States
-57,KLA,KLAC,198910246912,United States
-58,Citigroup,C,197118296064,United States
-59,Verizon,VZ,193967194112,United States
-60,Pepsico,PEP,192528056320,United States
-61,McDonald,MCD,191846416384,United States
-62,QUALCOMM,QCOM,182616899584,United States
-63,Abbott Laboratories,ABT,181594079232,United States
-64,T-Mobile US,TMUS,180404715520,United States
-65,BlackRock,BLK,180127203328,United States
-66,Union Pacific Corporation,UNP,179861782528,United States
-67,Nextera Energy,NEE,179802062848,United States
-68,Analog Devices,ADI,178199314432,United States
-69,Welltower,WELL,177526259712,United States
-70,Deere &amp; Company (John Deere),DE,176103145472,United States
-71,ConocoPhillips,COP,165526913024,United States
-72,Charles Schwab,SCHW,161381711872,United States
-73,Pfizer,PFE,161134870528,United States
-74,Salesforce,CRM,160065273856,United States
-75,Danaher,DHR,158146691072,United States
-76,AT&T,T,153389514752,United States
-77,TJX Companies,TJX,149959458816,United States
-78,Blackstone Group,BX,149112324096,United States
-79,Intuitive Surgical,ISRG,144373628928,United States
-80,AppLovin,APP,141746208768,United States
-81,Lockheed Martin,LMT,138429530112,United States
-82,Marvell Technology,MRVL,138267017216,United States
-83,Boeing,BA,137545531392,United States
-84,Uber,UBER,134683598848,United States
-85,S&P Global,SPGI,133487353856,United States
-86,Lowe's Companies,LOW,132800045056,United States
-87,Vertex Pharmaceuticals,VRTX,131771129856,United States
-88,Progressive,PGR,130889482240,United States
-89,Interactive Brokers,IBKR,129491927040,United States
-90,Southern Copper,SCCO,126952980480,United States
-91,Western Digital,WDC,126229291008,United States
-92,Bristol-Myers Squibb,BMY,126058774528,United States
-93,Altria Group,MO,125822369792,United States
-94,Starbucks,SBUX,124806742016,United States
-95,Prologis,PLD,124547915776,United States
-96,Automatic Data Processing,ADP,123330748416,United States
-97,Parker-Hannifin,PH,120899084288,United States
-98,McKesson,MCK,120615272448,United States
-99,Stryker Corporation,SYK,120142274560,United States
-100,Cloudflare,NET,119165427712,United States
+1,Apple,AAPL,5078416097280,United States
+2,Alphabet (Google),GOOG,3491250044928,United States
+3,Microsoft,MSFT,3405430128640,United States
+4,NVIDIA,NVDA,3160117608448,United States
+5,Amazon,AMZN,2760161624064,United States
+6,SpaceX,SPCX,1741092421632,United States
+7,Meta Platforms (Facebook),META,1663090425856,United States
+8,Anthropic,ANT,1546253238272,United States
+9,Broadcom,AVGO,1480875442176,United States
+10,Tesla,TSLA,1455089254400,United States
+11,Eli Lilly,LLY,1272464932864,United States
+12,Berkshire Hathaway,BRK-B,1224317992960,United States
+13,Walmart,WMT,995510059008,United States
+14,JPMorgan Chase,JPM,835932782592,United States
+15,Visa,V,808936275968,United States
+16,Micron Technology,MU,769621622784,United States
+17,AMD,AMD,709510103040,United States
+18,Exxon Mobil,XOM,661445935104,United States
+19,Johnson & Johnson,JNJ,644942528512,United States
+20,Mastercard,MA,587651874816,United States
+21,AbbVie,ABBV,511495110656,United States
+22,Costco,COST,485993250816,United States
+23,Cisco,CSCO,436192444416,United States
+24,Palantir,PLTR,427830378496,United States
+25,Coca-Cola,KO,414445240320,United States
+26,Chevron,CVX,413704814592,United States
+27,Procter & Gamble,PG,409714524160,United States
+28,Palo Alto Networks,PANW,373669953536,United States
+29,Merck,MRK,352653410304,United States
+30,Home Depot,HD,351443550208,United States
+31,General Electric,GE,343703158784,United States
+32,UnitedHealth,UNH,321313701888,United States
+33,Bank of America,BAC,321135738880,United States
+34,Intel,INTC,295726579712,United States
+35,Oracle,ORCL,295558742016,United States
+36,Philip Morris International,PM,294492405760,United States
+37,RTX,RTX,274152341504,United States
+38,Thermo Fisher Scientific,TMO,262821740544,United States
+39,Morgan Stanley,MS,261481594880,United States
+40,Amgen,AMGN,260319068160,United States
+41,Caterpillar,CAT,257941258240,United States
+42,IBM,IBM,253367975936,United States
+43,CrowdStrike,CRWD,252980527104,United States
+44,Texas Instruments,TXN,250656325632,United States
+45,Applied Materials,AMAT,247650009088,United States
+46,Netflix,NFLX,242191106048,United States
+47,Arista Networks,ANET,241562533888,United States
+48,Wells Fargo,WFC,239697739776,United States
+49,Lam Research,LRCX,237867122688,United States
+50,Goldman Sachs,GS,231180320768,United States
+51,Walt Disney,DIS,227065479168,United States
+52,Gilead Sciences,GILD,215012704256,United States
+53,Dell,DELL,212450476032,United States
+54,American Express,AXP,206818344960,United States
+55,Verizon,VZ,201924837376,United States
+56,McDonald,MCD,200492285952,United States
+57,GE Vernova,GEV,193590099968,United States
+58,Citigroup,C,190745755648,United States
+59,Amphenol,APH,188034252800,United States
+60,Pepsico,PEP,187581300736,United States
+61,Welltower,WELL,186696368128,United States
+62,Abbott Laboratories,ABT,184399822848,United States
+63,KLA,KLAC,182649257984,United States
+64,Nextera Energy,NEE,182528540672,United States
+65,T-Mobile US,TMUS,178879348736,United States
+66,Deere &amp; Company (John Deere),DE,178281709568,United States
+67,Union Pacific Corporation,UNP,177829445632,United States
+68,BlackRock,BLK,175120793600,United States
+69,QUALCOMM,QCOM,166845087744,United States
+70,Pfizer,PFE,164839768064,United States
+71,Danaher,DHR,164133748736,United States
+72,Analog Devices,ADI,163752804352,United States
+73,ConocoPhillips,COP,160809385984,United States
+74,Charles Schwab,SCHW,157411901440,United States
+75,AT&T,T,154804158464,United States
+76,TJX Companies,TJX,150193029120,United States
+77,Blackstone Group,BX,147569360896,United States
+78,Intuitive Surgical,ISRG,145358110720,United States
+79,Salesforce,CRM,143447162880,United States
+80,Lockheed Martin,LMT,142816313344,United States
+81,Vertex Pharmaceuticals,VRTX,138444242944,United States
+82,S&P Global,SPGI,137798156288,United States
+83,Progressive,PGR,132443488256,United States
+84,Bristol-Myers Squibb,BMY,132231921664,United States
+85,Marvell Technology,MRVL,132035772416,United States
+86,Altria Group,MO,131777478656,United States
+87,Lowe's Companies,LOW,130920538112,United States
+88,Boeing,BA,130746318848,United States
+89,Uber,UBER,130395611136,United States
+90,Cloudflare,NET,129845510144,United States
+91,Interactive Brokers,IBKR,129083006976,United States
+92,AppLovin,APP,128897548288,United States
+93,Southern Copper,SCCO,126876188672,United States
+94,Automatic Data Processing,ADP,126544076800,United States
+95,McKesson,MCK,124704743424,United States
+96,Starbucks,SBUX,124544516096,United States
+97,Prologis,PLD,124052054016,United States
+98,Fortinet,FTNT,123717779456,United States
+99,Parker-Hannifin,PH,119547322368,United States
+100,Stryker Corporation,SYK,119487488000,United States

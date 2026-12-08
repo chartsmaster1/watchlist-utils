@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T11:18:12Z",
+  "generatedAt": "2026-12-08T02:15:41Z",
   "datasets": [
     {
       "file": "acwi.json",
@@ -15,11 +15,11 @@
     },
     {
       "file": "arkk.json",
-      "rows": 39
+      "rows": 38
     },
     {
       "file": "arkq.json",
-      "rows": 36
+      "rows": 35
     },
     {
       "file": "arkw.json",
@@ -123,7 +123,7 @@
     },
     {
       "file": "stocks.json",
-      "rows": 11377
+      "rows": 11079
     },
     {
       "file": "top100_us.json",
@@ -151,7 +151,7 @@
     },
     {
       "file": "xlf.json",
-      "rows": 76
+      "rows": 77
     },
     {
       "file": "xli.json",
@@ -171,15 +171,15 @@
     },
     {
       "file": "xlu.json",
-      "rows": 31
+      "rows": 30
     },
     {
       "file": "xlv.json",
-      "rows": 60
+      "rows": 59
     },
     {
       "file": "xly.json",
-      "rows": 47
+      "rows": 48
     }
   ]
 }
