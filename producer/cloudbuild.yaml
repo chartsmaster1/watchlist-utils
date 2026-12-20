@@ -1,0 +1,43 @@
+# Cloud Build: rebuild the producer image and point the Cloud Run Job
+# at it. Intended trigger (created in Google Cloud, not in GitHub):
+#   - repository: chartsmaster1/watchlist-utils (Cloud Build GitHub app)
+#   - event: push to branch ^main$
+#   - included files filter: producer/**
+#   - build service account: dedicated, least privilege (see README)
+# No GitHub Actions, no secrets in the repo; the trigger lives in GCP.
+substitutions:
+  _REGION: us-central1
+  _AR_REPO: watchlist101-producer
+  _IMAGE: charts-data-producer
+  _JOB: charts-data-producer
+
+steps:
+  - name: gcr.io/cloud-builders/docker
+    args:
+      - build
+      - -t
+      - ${_REGION}-docker.pkg.dev/$PROJECT_ID/${_AR_REPO}/${_IMAGE}:$SHORT_SHA
+      - -t
+      - ${_REGION}-docker.pkg.dev/$PROJECT_ID/${_AR_REPO}/${_IMAGE}:latest
+      - producer
+  - name: gcr.io/cloud-builders/docker
+    args:
+      - push
+      - --all-tags
+      - ${_REGION}-docker.pkg.dev/$PROJECT_ID/${_AR_REPO}/${_IMAGE}
+  - name: gcr.io/google.com/cloudsdktool/cloud-sdk
+    entrypoint: gcloud
+    args:
+      - run
+      - jobs
+      - update
+      - ${_JOB}
+      - --region=${_REGION}
+      - --image=${_REGION}-docker.pkg.dev/$PROJECT_ID/${_AR_REPO}/${_IMAGE}:$SHORT_SHA
+
+images:
+  - ${_REGION}-docker.pkg.dev/$PROJECT_ID/${_AR_REPO}/${_IMAGE}:$SHORT_SHA
+  - ${_REGION}-docker.pkg.dev/$PROJECT_ID/${_AR_REPO}/${_IMAGE}:latest
+
+options:
+  logging: GCS_ONLY

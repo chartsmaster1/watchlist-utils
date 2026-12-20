@@ -1,0 +1,12 @@
+# Manual additions to the chart-data universe, one symbol per line.
+# The universe normally comes entirely from the data.watchlist101.com
+# datasets listed in scripts/sync_symbols.py. Add a symbol here only
+# when Watchlist101 shows it on a chart page but no dataset covers it,
+# and note why next to it.
+#
+# Origin note (2026-12-20 port from watchlist-charts): the old
+# producer unioned in app/markets.js priceSymbols. That added 34
+# symbols beyond the datasets (000660.KS, 005930.KS, NESN.SW, TM, ...),
+# all of them Top-100-World listings, so sync_symbols.py now reads the
+# top100_world dataset instead and this file starts empty. Universe
+# measured identical either way: 3,802 symbols.
