@@ -36,6 +36,9 @@ Run steps (`scripts/run_producer.py`, the job entrypoint):
    unioned the dismantled charts app's `app/markets.js`; that added
    34 Top-100-World symbols, so `top100_world` is now a dataset here
    and the universe is unchanged: 3,802 symbols measured 2026-12-20.)
+   If data.watchlist101.com is unreachable, the previous run's
+   `symbols.txt`/`tiers.json` from the meta prefix are used instead;
+   that run deletes nothing and exits nonzero so it is noticed.
 2. Download the previous snapshot from the bucket (merge input:
    intraday archives are merged forward, Yahoo failures carry forward
    their last good file). Tier-filtered runs download only their
@@ -46,16 +49,23 @@ Run steps (`scripts/run_producer.py`, the job entrypoint):
 3. Per tier, in priority order: `fetch_snapshot.py --retry-failed`
    (batched `yf.download`, daily 10y / 5m 60d / 1h 730d, 100
    symbols/chunk, sequential fallback), then the tier's fresh-fetch
-   gate, validation of the tier's files, per-tier count-drop check
-   (and SPY/AAPL freshness for sp500). Pass → merge into the
-   snapshot, fold into the meta index, publish the tier's changed
-   files + regenerated `quotes.json`, then meta (`manifest.json`,
-   combined `fetch-report.json`, `symbols.txt`, `tiers.json`).
-   Fail → publish nothing for that tier, previous files stay, later
-   tiers still run, job exits nonzero at the end.
-4. Full-universe runs only: final global count-drop check, then
-   delete bucket objects no longer in the universe and republish
-   meta. Tier-filtered/limited runs delete nothing.
+   gate, validation of the tier's files (and SPY/AAPL freshness for
+   sp500). Pass → move the tier's files into the snapshot (moved,
+   not copied, so `/tmp` holds ~2 snapshots, not 3), fold into the
+   meta index, publish the tier's changed files + regenerated
+   `quotes.json`, then meta (`manifest.json`, combined
+   `fetch-report.json`, `symbols.txt`, `tiers.json`).
+   Fail (gate, validation, or upload error) → publish nothing more
+   for that tier, previous files stay, later tiers still run, job
+   exits nonzero at the end.
+4. Full-universe runs only: final global count-drop check (guards
+   deletions), then delete bucket objects no longer in the universe
+   and republish meta. Tier-filtered/limited runs delete nothing.
+
+One run at a time: the job creates `<META_PREFIX>/producer.lock`
+only if it does not exist, so a manual execution cannot overlap a
+scheduled one. A lock older than `LOCK_STALE_HOURS` (a run that
+crashed before releasing it) is taken over.
 
 Meta is maintained incrementally (per-tier validation only), never
 by rescanning the whole ~4.6 GB snapshot per tier — the old
@@ -116,7 +126,8 @@ from one image if overrides prove awkward.
 | `DAILY_ONLY` | `false` | full intraday refresh nightly, as scheduled Actions runs do today |
 | `SYMBOL_LIMIT` | — | pilot only, caps selected tiers in priority order; blocked from prod prefix |
 | `MIN_SUCCESS_RATE` | — | legacy: if set, overrides every tier gate |
-| `MAX_COUNT_DROP_PCT` | `10` | per-tier + global count-drop gate |
+| `MAX_COUNT_DROP_PCT` | `10` | full runs: skip deletions if the final file count would drop more than this |
+| `LOCK_STALE_HOURS` | `3` | take over a run lock older than this (task timeout is 2 h) |
 | `MAX_STALE_DAYS` | `5` | sanity gate (calendar days) |
 | `SANITY_SYMBOLS` | `SPY,AAPL` | sanity gate |
 | `WORK_DIR` | `/tmp/producer-work` | ephemeral; previous+new ≈ 9 GB |
@@ -125,7 +136,8 @@ from one image if overrides prove awkward.
 Job sizing: 4 vCPU, 16 GiB memory — Cloud Run requires 4 CPU for 16 GiB (2 CPU caps at 8 GiB), and `/tmp` is
 memory-backed unless an ephemeral disk volume is attached; previous
 snapshot ~4.6 GB + new snapshot ~4.6 GB + pandas; task timeout 2 h,
-max retries 0 (a failed night alerts; retrying doubles Yahoo load),
+max retries 0 (a failed night should alert — the alert policy is not
+set up yet, see ../docs/github-and-gcp-settings.md; retrying doubles Yahoo load),
 parallelism 1. Schedulers: `17 3 * * 1-5` UTC `TIERS=all` plus
 `17 3 * * 0,6` UTC `TIERS=crypto`.
 
@@ -211,7 +223,8 @@ Actions today. If runtime is ~20 minutes, ≈ $0.10/month.
   weekly full run, or fall back to Actions+WIF in this repo.
 - **Merge-to-main = code execution with bucket write** on the next
   scheduled run, in any design. Branch protection + CODEOWNERS review
-  for `producer/` is load-bearing (see ../NOTES.md).
+  for `producer/` is load-bearing — and not yet enforced; see
+  [../docs/github-and-gcp-settings.md](../docs/github-and-gcp-settings.md).
 - **Snapshot size growth**: intraday archives only grow; revisit job
   memory/ephemeral disk when the bucket passes ~6 GB.
 - **Tier gate calibration** rests on one production run plus the

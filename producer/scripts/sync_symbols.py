@@ -156,9 +156,10 @@ def build_tiers(symbols, spy_ordered, coins_ordered, extra):
     tiers = {"sp500": sp500, "equities_rest": equities_rest,
              "crypto_top100": crypto_top100, "crypto_rest": crypto_rest}
     flat = [s for name in TIER_ORDER for s in tiers[name]]
-    assert len(flat) == len(set(flat)) == len(symbols), (
-        f"tier partition broken: {len(flat)} tiered, "
-        f"{len(set(flat))} unique, universe {len(symbols)}")
+    if not len(flat) == len(set(flat)) == len(symbols):
+        raise ValueError(
+            f"tier partition broken: {len(flat)} tiered, "
+            f"{len(set(flat))} unique, universe {len(symbols)}")
     return tiers
 
 

@@ -13,10 +13,21 @@ data (user direction 2026-12-20):
 Each tier fetches independently, must pass its own fresh-fetch
 success gate, and only then merges into the snapshot and publishes
 (its changed files + regenerated quotes/manifest/meta). A tier that
-fails its gate publishes nothing — its previous files stay in the
-bucket — later tiers still run, and the job exits nonzero at the end
-if any tier failed. Deletions of unmatched objects happen only on a
-full-universe run, as a final global cleanup.
+fails its gate, or whose upload fails, publishes nothing more — its
+previous files stay in the bucket — later tiers still run, and the
+job exits nonzero at the end if any tier failed. Deletions of
+unmatched objects happen only on a full-universe run, as a final
+global cleanup guarded by the global count-drop gate.
+
+Universe: sync_symbols.py reads the lists from data.watchlist101.com.
+If that fails, the previous run's symbols.txt/tiers.json from the
+meta prefix are used instead (no deletions that run, job exits
+nonzero so the fallback is noticed).
+
+One run at a time: a lock object (<META_PREFIX>/producer.lock,
+created only if absent) stops a manual execution from overlapping a
+scheduled one. A lock older than LOCK_STALE_HOURS (a crashed run that
+never released it) is taken over.
 
 Meta consistency: build/data is seeded from the previous snapshot
 (hardlinks), and a manifest/quotes index is maintained incrementally
@@ -40,8 +51,10 @@ Environment:
   GATE_SP500 etc.      per-tier fresh-fetch success gates
                        (defaults calibrated 2026-12-20, see README)
   MIN_SUCCESS_RATE     legacy: if set, overrides every tier gate
-  WORK_DIR             default /tmp/producer-work (ephemeral; size the
-                       job's memory/disk for ~2x the snapshot, ~9 GB)
+  WORK_DIR             default /tmp/producer-work (ephemeral; holds the
+                       previous snapshot + the new one, ~2x the
+                       snapshot, ~9 GB — tier files are moved, not
+                       copied, into build/data)
   DAILY_ONLY           "true" preserves intraday archives (default
                        false = full refresh, matching the scheduled
                        Actions runs today)
@@ -49,8 +62,11 @@ Environment:
                        priority order; publishing a limited run to
                        the production prefix is refused unless
                        ALLOW_LIMITED_PUBLISH=true
-  MAX_COUNT_DROP_PCT   per-tier (and global, full runs) file-count
-                       drop limit vs previous (default 10)
+  MAX_COUNT_DROP_PCT   full runs: skip deletions if the final file
+                       count would drop more than this percent vs
+                       previous (default 10)
+  LOCK_STALE_HOURS     take over a lock older than this (default 3;
+                       the job's task timeout is 2 h)
   MAX_STALE_DAYS       sp500 freshness: SPY/AAPL last daily bar age
                        limit in calendar days (default 5)
   SANITY_SYMBOLS       default "SPY,AAPL"
@@ -65,7 +81,7 @@ import shutil
 import subprocess
 import sys
 from concurrent.futures import ThreadPoolExecutor
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 SCRIPTS = Path(__file__).resolve().parent
@@ -111,6 +127,64 @@ def run_script(name, *args, cwd):
 def bucket_client(bucket_name):
     from google.cloud import storage
     return storage.Client().bucket(bucket_name)
+
+
+def error_named(exc, name):
+    # google.api_core exception classes, matched by name so this module
+    # stays importable without the client library.
+    return type(exc).__name__ == name
+
+
+class RunLock:
+    """<meta_prefix>/producer.lock, created only if absent."""
+
+    def __init__(self, bucket, meta_prefix):
+        self.bucket = bucket
+        self.name = f"{meta_prefix}/producer.lock"
+        self.stale = timedelta(hours=float(os.getenv("LOCK_STALE_HOURS", "3")))
+        self.generation = None
+
+    def acquire(self):
+        now = datetime.now(timezone.utc)
+        body = json.dumps({
+            "started": now.isoformat(timespec="seconds"),
+            "execution": os.getenv("CLOUD_RUN_EXECUTION", "local"),
+        })
+        blob = self.bucket.blob(self.name)
+        try:
+            blob.upload_from_string(body, content_type="application/json",
+                                    if_generation_match=0)
+        except Exception as exc:
+            if not error_named(exc, "PreconditionFailed"):
+                raise
+            held = self.bucket.get_blob(self.name)
+            if held is None:
+                raise SystemExit(
+                    f"lock {self.name} changed while acquiring; another "
+                    f"run is starting — refusing to run concurrently")
+            age = now - held.time_created
+            if age < self.stale:
+                raise SystemExit(
+                    f"another producer run holds {self.name} (created "
+                    f"{held.time_created:%Y-%m-%d %H:%M} UTC, {age} ago); "
+                    f"refusing to run concurrently")
+            print(f"lock {self.name} is {age} old (stale > {self.stale}); "
+                  f"taking it over", flush=True)
+            blob.upload_from_string(body, content_type="application/json",
+                                    if_generation_match=held.generation)
+        self.generation = blob.generation
+        print(f"lock acquired: {self.name}")
+
+    def release(self):
+        if self.generation is None:
+            return
+        try:
+            self.bucket.blob(self.name).delete(
+                if_generation_match=self.generation)
+            print(f"lock released: {self.name}")
+        except Exception as exc:  # noqa: BLE001 - a stale lock expires
+            print(f"lock release failed ({exc}); it expires after "
+                  f"{self.stale}")
 
 
 def select_tiers(raw):
@@ -326,7 +400,13 @@ class Publisher:
                                           else "text/plain"))
 
     def delete(self, name):
-        self.bucket.blob(f"{self.prefix}/{name}").delete()
+        # The client retries transient errors itself; an object that is
+        # already gone is fine.
+        try:
+            self.bucket.blob(f"{self.prefix}/{name}").delete()
+        except Exception as exc:
+            if not error_named(exc, "NotFound"):
+                raise
         self.existing_md5.pop(name, None)
 
 
@@ -351,6 +431,32 @@ def freshness_check(tier_data_dir, build_data_dir, requested):
         if age > max_stale:
             return f"{symbol} last bar {last} is {age} days old"
     return None
+
+
+def load_universe(script_runner, work, bucket, meta_prefix):
+    """Build symbols.txt + tiers.json; fall back to the previous run's.
+
+    Returns None normally, or a note when the previous run's universe
+    (from the meta prefix) was used because sync_symbols.py failed.
+    """
+    try:
+        script_runner("sync_symbols.py", "--output", "build/symbols.txt",
+                      cwd=work)
+        return None
+    except Exception as exc:  # noqa: BLE001 - fall back below
+        if bucket is None:
+            raise
+        print(f"universe sync failed ({exc}); falling back to the previous "
+              f"run's symbols.txt/tiers.json in {meta_prefix}/", flush=True)
+        for name in ("symbols.txt", "tiers.json"):
+            try:
+                bucket.blob(f"{meta_prefix}/{name}").download_to_filename(
+                    str(work / "build" / name))
+            except Exception as meta_exc:  # noqa: BLE001
+                raise SystemExit(
+                    f"universe sync failed ({exc}) and there is no previous "
+                    f"{meta_prefix}/{name} to fall back to ({meta_exc})")
+        return f"universe sync failed ({exc}); used the previous run's universe"
 
 
 def main(bucket=None, script_runner=None):
@@ -378,8 +484,22 @@ def main(bucket=None, script_runner=None):
             shutil.rmtree(path)
         path.mkdir(parents=True, exist_ok=True)
 
-    script_runner("sync_symbols.py", "--output", "build/symbols.txt",
-                  cwd=work)
+    lock = None
+    if not dry_run:
+        bucket = bucket or bucket_client(bucket_name)
+        lock = RunLock(bucket, meta_prefix)
+        lock.acquire()
+    try:
+        return refresh(bucket, script_runner, work, prefix, meta_prefix,
+                       dry_run, limit, selected)
+    finally:
+        if lock is not None:
+            lock.release()
+
+
+def refresh(bucket, script_runner, work, prefix, meta_prefix, dry_run,
+            limit, selected):
+    universe_note = load_universe(script_runner, work, bucket, meta_prefix)
     universe = [line.strip() for line in
                 (work / "build" / "symbols.txt").read_text().splitlines()
                 if line.strip()]
@@ -392,7 +512,6 @@ def main(bucket=None, script_runner=None):
     if dry_run:
         print("dry run: skipping previous-snapshot download")
     else:
-        bucket = bucket or bucket_client(bucket_name)
         # All-tiers runs download the full previous snapshot even when
         # SYMBOL_LIMIT caps fetching, so meta can be rebuilt by scan.
         wanted = None if selected == TIER_ORDER else {
@@ -415,6 +534,8 @@ def main(bucket=None, script_runner=None):
         "requested": 0, "succeeded": 0, "fresh_succeeded": 0,
         "failed": [], "carried": [], "tiers": {},
     }
+    if universe_note:
+        combined["universe_fallback"] = universe_note
 
     def write_combined():
         combined["failed"] = sorted(combined["failed"])
@@ -488,55 +609,59 @@ def main(bucket=None, script_runner=None):
                     validated[path.stem] = (path, entry, quote)
             except Exception as exc:  # noqa: BLE001 - tier fails
                 error = f"validation failed: {exc}"
-        if error is None and not limit:
-            previous_tier = {s for s in symbols if s in seeded}
-            merged_tier = previous_tier | set(validated)
-            if previous_tier:
-                drop = 100.0 * (len(previous_tier) - len(merged_tier)) \
-                    / len(previous_tier)
-                print(f"tier file count: previous={len(previous_tier)} "
-                      f"merged={len(merged_tier)} drop={drop:.1f}% "
-                      f"(limit {max_drop}%)")
-                if drop > max_drop:
-                    error = f"tier file count dropped {drop:.1f}%"
         combined["requested"] += report["requested"]
         combined["succeeded"] += report["succeeded"]
         combined["fresh_succeeded"] += report.get("fresh_succeeded", 0)
         combined["failed"] += report["failed"]
         combined["carried"] += report["carried"]
+        combined["tiers"][name] = tier_result
         if error is not None:
             tier_result["error"] = error
-            combined["tiers"][name] = tier_result
             write_combined()
             failed_tiers.append(name)
+            # Free the tier's files: /tmp is memory-backed on Cloud Run.
+            shutil.rmtree(tier_data, ignore_errors=True)
             print(f"TIER {name} FAILED GATE: {error} — publishing "
                   f"nothing for this tier; previous files stay. "
                   f"Continuing with later tiers.", flush=True)
             continue
-        # Merge tier files into build/data, fold into meta index.
+        # Merge tier files into build/data (moved, not copied: /tmp is
+        # memory-backed on Cloud Run and a copy would hold a third
+        # snapshot-sized set of files), fold into the meta index.
         merged_files = []
         for symbol, (path, entry, quote) in sorted(validated.items()):
             target = work / "build" / "data" / path.name
-            tmp = target.with_suffix(".json.tmp")
-            shutil.copyfile(path, tmp)
-            tmp.replace(target)
+            os.replace(path, target)
             index.update(symbol, entry, quote)
             merged_files.append(target)
+        shutil.rmtree(tier_data, ignore_errors=True)
         index.write(work)
         tier_result["status"] = "dry-run" if dry_run else "published"
-        combined["tiers"][name] = tier_result
         write_combined()
         if dry_run:
             print(f"tier {name}: dry run, {len(merged_files)} files "
                   f"merged locally, publish skipped")
         else:
-            publisher.publish_tier(work, merged_files)
+            try:
+                publisher.publish_tier(work, merged_files)
+            except Exception as exc:  # noqa: BLE001 - tier fails, others run
+                # Files already uploaded stay; the next run re-uploads
+                # anything whose md5 differs from the bucket copy.
+                tier_result["status"] = "failed"
+                tier_result["error"] = f"publish failed: {exc}"
+                write_combined()
+                failed_tiers.append(name)
+                print(f"TIER {name} PUBLISH FAILED: {exc} — continuing "
+                      f"with later tiers.", flush=True)
+                continue
         print(f"tier {name} {tier_result['status']}: fresh {fresh_rate:.1%} "
               f"(gate {gate:.0%}), {len(report['failed'])} failed, "
               f"{len(report['carried'])} carried")
 
     cleanup_failed = False
-    if full_run and not dry_run:
+    if full_run and not dry_run and universe_note:
+        print("\ncleanup: skipped (universe came from the previous run)")
+    elif full_run and not dry_run:
         stale = sorted(bucket_symbols - set(universe))
         final_count = len(index.entries) - len(
             [s for s in stale if s in index.entries])
@@ -569,9 +694,10 @@ def main(bucket=None, script_runner=None):
             print(f"  {name}: {r['status']} fresh "
                   f"{r['fresh_succeeded']}/{r['requested']} "
                   f"({r['fresh_success_rate']:.1%}, gate {r['gate']:.0%})")
-    if failed_tiers or cleanup_failed:
+    if failed_tiers or cleanup_failed or universe_note:
         print(f"producer run finished WITH FAILURES: "
-              f"tiers={failed_tiers} cleanup_failed={cleanup_failed}")
+              f"tiers={failed_tiers} cleanup_failed={cleanup_failed} "
+              f"universe_fallback={bool(universe_note)}")
         return 1
     print("producer run complete")
     return 0
