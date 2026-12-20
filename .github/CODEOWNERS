@@ -2,5 +2,6 @@
 # Dataset files under public/data are intentionally not owned here, so
 # the monthly data-bot PR can auto-merge after validation checks.
 /producer/ @chartsmaster1
+/lists/ @chartsmaster1
 /.github/workflows/ @chartsmaster1
 /.github/CODEOWNERS @chartsmaster1
