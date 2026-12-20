@@ -11,5 +11,5 @@
 #### ETFs: financedatabase python library
 
 ### manual downloads
-#### companies market cap: Manually download, rename, and move "nasdaq_screener.csv" file from [https://companiesmarketcap.com/] to current directory and fix issues
+#### companies market cap: scraped live; if the scrape is blocked, export the CSV from [https://companiesmarketcap.com/] and save it as `public/data/stocks.csv` — a refresh whose scrape fails rebuilds `stocks.json` from it (a successful scrape overwrites it)
 

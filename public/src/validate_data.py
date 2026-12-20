@@ -6,6 +6,8 @@ import math
 import subprocess
 from pathlib import Path
 
+from common.manifest import write_manifest
+
 
 DATA_DIR = Path(__file__).resolve().parent.parent / 'data'
 # Failure report shared with main.py: it writes the report after the
@@ -128,6 +130,24 @@ def validate_csv(filename):
     return len(rows)
 
 
+def csv_name_for(filename):
+    return filename.replace('.json', '.csv')
+
+
+def validate_dataset(filename):
+    """Validate one LIST_FILES dataset (JSON + CSV twin); raise on failure.
+
+    Returns (json_rows, csv_rows). Also called by main.py right after the
+    job that wrote the file, so a bad upstream file (stocks.json, spy.json)
+    is restored before downstream jobs read it."""
+    csv_name = csv_name_for(filename)
+    count = validate_json(filename, LIST_FILES[filename])
+    csv_count = validate_csv(csv_name)
+    if filename not in {'spysectors.json'} and count != csv_count:
+        raise ValueError(f'{filename} has {count} rows but {csv_name} has {csv_count}')
+    return count, csv_count
+
+
 def validate_etf_groups():
     """Validate etfgrouped.json + its CSV twin.
 
@@ -181,16 +201,12 @@ def main():
     # files are restored — it never blocks the other datasets from
     # updating. This exits 0 even with failures; the failures are
     # reported by the workflow's notify step (notify_run.py).
-    for filename, ticker_field in LIST_FILES.items():
-        csv_name = 'CompaniesMarketCap.csv' if filename == 'stocks.json' else filename.replace('.json', '.csv')
+    # The manifest is rewritten at the end so restored or removed files
+    # are counted as they will ship.
+    for filename in LIST_FILES:
+        csv_name = csv_name_for(filename)
         try:
-            count = validate_json(filename, ticker_field)
-            csv_count = validate_csv(csv_name)
-            counts_match = count == csv_count
-            if filename == 'stocks.json':
-                counts_match = csv_count >= count
-            if filename not in {'spysectors.json'} and not counts_match:
-                raise ValueError(f'{filename} has {count} rows but {csv_name} has {csv_count}')
+            count, csv_count = validate_dataset(filename)
         except Exception as e:
             error = short_error(e)
             print(f'{filename}: FAILED validation: {error} (restoring previous files)')
@@ -200,6 +216,7 @@ def main():
             continue
         print(f'{filename}: {count} records (CSV: {csv_count})')
     validate_etf_groups()
+    write_manifest(DATA_DIR)
 
 
 if __name__ == '__main__':

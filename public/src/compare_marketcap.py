@@ -1,4 +1,4 @@
-"""Compare checked-in stocks.json (from manual CompaniesMarketCap.csv)
+"""Compare checked-in stocks.json (last refresh, or rebuilt from stocks.csv)
 vs live scrape of companiesmarketcap.com. Read-only — writes nothing.
 
 Usage: python3 compare_marketcap.py [--pages 3] [--delay 2]

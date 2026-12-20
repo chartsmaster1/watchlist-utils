@@ -2,23 +2,28 @@ name: Refresh market data monthly
 
 # Monthly refresh of all datasets (S&P 500, NASDAQ, DOW, Russell 1000, ETFs,
 # coins, ARKK, sectors), validation, commit of public/data back to main,
-# and Firebase Hosting deploy. Replaces the macOS launchd schedule
-# (scheduled_refresh.sh + deploy/launchd/), which failed with git exit 128
-# on push and requires the Mac to be awake.
+# and Firebase Hosting deploy. This is the only scheduler; the old macOS
+# launchd flow has been removed.
 #
 # Schedule: 1st of month, 05:30 America/Los_Angeles = 12:30 UTC
 # (13:30 UTC during PDT summer months; cron is UTC-only so we use 12:30
-# year-round and accept a 1h shift in summer).
+# year-round and accept a 1h shift in summer). notify_run.py's "Next run"
+# line assumes this cron; keep SCHEDULE_* there in sync if it changes.
 # Manual run: Actions tab -> Refresh market data monthly -> Run workflow.
 #
 # Every dataset job is optional: one failing source never stops the other
-# lists from updating (see public/src/main.py). Datasets that failed to
+# lists from updating (see public/src/main.py), and each dataset is
+# validated right after the job that writes it. Datasets that failed to
 # populate are listed in refresh-failures.json and emailed at the end of
 # the run by the final notify step, which uses the repo's own notifier
 # (public/src/notify_run.py, Brevo SMTP — see docs/brevo-smtp-email-setup.md).
+# The email reports the whole job's status, so a failed validate, commit,
+# push or deploy step is a FAILED email naming that step.
 # It needs these repo secrets: SMTP_HOST, SMTP_USER, SMTP_PASS, EMAIL_FROM,
 # EMAIL_TO. Until they exist the step reports "not configured" and the run
 # is unaffected (continue-on-error).
+#
+# Secrets are passed only to the step that uses them.
 
 'on':
   schedule:
@@ -28,12 +33,17 @@ name: Refresh market data monthly
 permissions:
   contents: write
 
+# Never run two refreshes at once (schedule + manual dispatch): both
+# would push to main and deploy.
+concurrency:
+  group: refresh-data
+  cancel-in-progress: false
+
 jobs:
   refresh_data:
     runs-on: ubuntu-latest
-    env:
-      CMC_API_KEY: ${{ secrets.CMC_API_KEY }}
-      FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+    # Runs take ~10-15 minutes.
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
         with:
@@ -50,24 +60,54 @@ jobs:
 
       - name: Refresh all datasets
         id: refresh
+        # Step-level timeout so a hung source fails this step and the
+        # email step still runs normally.
+        timeout-minutes: 45
+        env:
+          CMC_API_KEY: ${{ secrets.CMC_API_KEY }}
         run: python3 public/src/main.py
 
       - name: Validate generated datasets
+        id: validate
         run: python3 public/src/validate_data.py
 
+      # Outputs sha=<short SHA> of the pushed data commit, or sha=none
+      # when nothing changed. Rebases onto main first, so a commit pushed
+      # to main during the run does not reject the push.
       - name: Commit data changes
+        id: commit
         run: |
           git config user.name 'data-bot'
           git config user.email 'data-bot@users.noreply.github.com'
           git add public/data
-          git diff --cached --quiet && echo 'no data changes' && exit 0
+          if git diff --cached --quiet; then
+            echo 'no data changes'
+            echo 'sha=none' >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
           git commit -m 'Refresh market data'
+          git pull --rebase origin main
           git push origin HEAD:main
+          echo "sha=$(git rev-parse --short HEAD)" >> "$GITHUB_OUTPUT"
+
+      - name: Check Firebase deploy config
+        id: firebase
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+        run: |
+          if [ -n "$FIREBASE_SERVICE_ACCOUNT" ]; then
+            echo 'configured=true' >> "$GITHUB_OUTPUT"
+          else
+            echo 'FIREBASE_SERVICE_ACCOUNT not set; deploy skipped'
+            echo 'configured=false' >> "$GITHUB_OUTPUT"
+          fi
 
       - name: Deploy to Firebase Hosting
         id: deploy
-        if: ${{ env.FIREBASE_SERVICE_ACCOUNT != '' }}
-        uses: FirebaseExtended/action-hosting-deploy@v0
+        if: ${{ steps.firebase.outputs.configured == 'true' }}
+        # Pinned to the commit behind tag v0 (v0.12.0) so the action that
+        # receives the service account cannot change under us.
+        uses: FirebaseExtended/action-hosting-deploy@29553fc0f0df023a63adbadd02d89f8e4011932a # v0.12.0
         with:
           repoToken: '${{ secrets.GITHUB_TOKEN }}'
           firebaseServiceAccount: '${{ secrets.FIREBASE_SERVICE_ACCOUNT }}'
@@ -75,10 +115,10 @@ jobs:
           channelId: live
 
       # Email the run summary (success, partial failure, or hard failure)
-      # to the admin. Runs even when an earlier step failed, and a
-      # notification problem never fails the run (continue-on-error).
-      # Until the SMTP_* / EMAIL_* secrets exist this step reports
-      # "not configured" and sends nothing.
+      # to the admin. Runs even when an earlier step failed or the job was
+      # cancelled, and a notification problem never fails the run
+      # (continue-on-error). Until the SMTP_* / EMAIL_* secrets exist this
+      # step reports "not configured" and sends nothing.
       - name: Email run summary
         id: notify
         if: always()
@@ -90,5 +130,11 @@ jobs:
           EMAIL_FROM: ${{ secrets.EMAIL_FROM }}
           EMAIL_TO: ${{ secrets.EMAIL_TO }}
         run: |
-          if [ "${{ steps.refresh.outcome }}" = "success" ]; then EC=0; else EC=1; fi
-          python3 public/src/notify_run.py --exit-code "$EC" --deploy "${{ steps.deploy.outcome }}"
+          if [ "${{ job.status }}" = "success" ]; then EC=0; else EC=1; fi
+          python3 public/src/notify_run.py --exit-code "$EC" \
+            --step "refresh=${{ steps.refresh.outcome }}" \
+            --step "validate=${{ steps.validate.outcome }}" \
+            --step "commit=${{ steps.commit.outcome }}" \
+            --step "deploy=${{ steps.deploy.outcome }}" \
+            --data-commit "${{ steps.commit.outputs.sha }}" \
+            --deploy "${{ steps.deploy.outcome }}"

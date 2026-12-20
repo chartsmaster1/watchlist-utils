@@ -4,26 +4,25 @@ Audience: an agent or maintainer wiring run notifications for any project, and
 the reusable recipe for doing it on a second process.
 
 Status in this repo: implemented and working. `public/src/notify_run.py` emails a
-summary of every scheduled refresh (success or failure), and
-`/Users/tamilla/watchlist-utils/config.json` holds live Brevo credentials.
-
-In GitHub Actions the same script runs as the final step of
-`.github/workflows/refresh-data.yml`, with the settings as repo secrets
-(`SMTP_HOST`, `SMTP_USER`, `SMTP_PASS`, `EMAIL_FROM`, `EMAIL_TO`) instead of
-`config.json`; environment wins over `config.json` either way. Datasets that
-failed to populate are listed in the email from `refresh-failures.json`
-(written by `main.py`, appended by `validate_data.py`) — a failed dataset
-never fails the run, it only gets reported. A notification problem never
-fails the run either (`continue-on-error` on the workflow step).
+summary of every scheduled refresh (success or failure). It runs as the final
+step of `.github/workflows/refresh-data.yml`, with the settings as repo secrets
+(`SMTP_HOST`, `SMTP_USER`, `SMTP_PASS`, `EMAIL_FROM`, `EMAIL_TO`); a local
+gitignored `config.json` with the same keys works for testing, and environment
+wins over `config.json` either way. The email reports the whole job's status:
+a failed refresh, validate, commit/push or deploy step is a FAILED email that
+names the step. Datasets that failed to populate are listed in the email from
+`refresh-failures.json` (written by `main.py`, appended by `validate_data.py`)
+— a failed dataset never fails the run, it only gets reported. A notification
+problem never fails the run either (`continue-on-error` on the workflow step).
 
 ## 1. How it is wired here
 
 | Piece | Role |
 | --- | --- |
 | `public/src/notify_run.py` | Builds the summary and sends it over SMTP. Stdlib only. |
-| `scheduled_refresh.sh` | Captures `refresh_and_deploy.sh`'s exit status, then calls the notifier; emails on success, failure, and branch-guard refusal. |
+| `.github/workflows/refresh-data.yml` | Final `if: always()` step passes the job status, each step's outcome, the data commit and the deploy outcome to the notifier; emails on success and failure. |
 | `logs/last-run-summary.txt` | The same text, always written to disk (gitignored) even when email is off. |
-| `config.json` (repo root) | Credentials. Gitignored. |
+| Repo secrets / `config.json` (repo root) | Credentials. `config.json` is gitignored and only for local tests. |
 
 Notifier exit codes: `0` sent (or `--dry-run`), `2` not configured, `3` send
 failed. **A notification problem never changes a run's status** — email failure
@@ -169,7 +168,7 @@ python3 public/src/notify_run.py --dry-run --exit-code 1   # failure wording
 **Step 5 — live send and confirm delivery:**
 
 ```bash
-python3 public/src/notify_run.py --exit-code 0 --tail-lines 3
+python3 public/src/notify_run.py --exit-code 0
 ```
 
 Expect `Email sent to <recipient> via smtp-relay.brevo.com:587 (starttls).` Then
@@ -187,7 +186,7 @@ first time. Marking it *not spam* once is enough for future runs.
 | `421` / throttle | Too many auth attempts in a short window | Wait a few minutes; stop retrying in a loop |
 | Connection refused / timeout | Wrong host or port blocked on the network | Confirm `smtp-relay.brevo.com`, try `465` with `SMTP_TLS=ssl` |
 | Auth works, mail "sent", human sees nothing | Filtered as spam | Check Spam/Promotions; mark *not spam* once |
-| Worked before, silent now | Key revoked/rotated, or the free cap | Check `logs/scheduled-refresh.log` for `SMTP send failed`; the run itself still succeeds |
+| Worked before, silent now | Key revoked/rotated, or the free cap | Check the workflow run's *Email run summary* step log for `SMTP send failed`; the run itself still succeeds |
 
 Diagnosing: a `535` means the relay was reached and the **username/key pair** was
 rejected — it is an authentication-stage failure, not DNS, sender or content. Keep
@@ -197,14 +196,14 @@ host/port/TLS fixed while testing credentials so you change one variable at a ti
 
 Three options, cheapest first.
 
-**Option A — copy `notify_run.py`** (keeps the rich summary: run status, git
-commit, per-dataset counts, warnings, log tail). Copy the file, then:
+**Option A — copy `notify_run.py`** (keeps the rich summary: run status, step
+outcomes, git commit, per-dataset counts). Copy the file, then:
 
 ```bash
-python3 notify_run.py --exit-code "$?" --log-file /path/to/process.log
+python3 notify_run.py --exit-code "$?"
 ```
 
-Adjust `SUMMARY_PATH`, `DEFAULT_LOG` and `dataset_rows()` — the dataset table is
+Adjust `SUMMARY_PATH`, `SCHEDULE_*` and `dataset_rows()` — the dataset table is
 the only `watchlist-utils`-specific part. Everything else (settings loading,
 `--dry-run`, exit codes) is generic.
 
@@ -254,8 +253,8 @@ straight — mixing them is the most common Brevo failure.
 - The relay is for transactional mail to yourself/operators. Do not send
   marketing or bulk mail through it.
 - Rotation is invisible: if the key is revoked the job keeps succeeding while
-  summaries silently stop (`SMTP send failed` in the log). Periodically confirm a
-  real message arrives, or check `logs/last-run-summary.txt` timestamps.
+  summaries silently stop (`SMTP send failed` in the *Email run summary* step
+  log). Periodically confirm a real message arrives.
 - Never paste a key into a chat, ticket, screenshot, or commit. If a key is
   exposed, regenerate it in the dashboard — the old one dies instantly.
 

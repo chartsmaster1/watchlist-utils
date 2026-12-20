@@ -47,6 +47,36 @@ import prep_top100
 import prep_dividend_aristocrats
 import prep_spdr
 import prep_berkshire
+import validate_data
+from common.manifest import write_manifest
+
+
+def dataset_stamps():
+    """mtime of each validated dataset's JSON + CSV, to see what a job wrote."""
+    stamps = {}
+    for filename in validate_data.LIST_FILES:
+        paths = (validate_data.DATA_DIR / filename,
+                 validate_data.DATA_DIR / validate_data.csv_name_for(filename))
+        stamps[filename] = tuple(p.stat().st_mtime_ns if p.exists() else None for p in paths)
+    return stamps
+
+
+def gate_written_datasets(name, before, failures):
+    # Validate every dataset the job just wrote, before later jobs read
+    # it: a bad stocks.json or spy.json is put back to its previous good
+    # version here, so downstream jobs never build from it.
+    after = dataset_stamps()
+    for filename in validate_data.LIST_FILES:
+        if after[filename] == before[filename]:
+            continue
+        try:
+            validate_data.validate_dataset(filename)
+        except Exception as e:
+            error = short_error(e)
+            print(f'{name}: {filename} failed validation: {error} (restoring previous files)')
+            failures.append({'job': f'{name} ({filename})', 'error': error})
+            validate_data.restore_file(filename)
+            validate_data.restore_file(validate_data.csv_name_for(filename))
 
 
 def main():
@@ -63,6 +93,9 @@ def main():
     # step (notify_run.py). Downstream jobs that enrich from a failed
     # job's files build from the previous month's files; they do not
     # fail, and only the job that actually failed is listed.
+    # Every dataset a job writes is validated right after that job
+    # (gate_written_datasets); a file that fails is restored to its
+    # previous good version before any later job reads it.
     jobs = [
         ('companies', prep_companies_market_cap.read_prep_companies_market_cap),
         ('SPDR ETFs', prep_spdr.read_prep_spdr),
@@ -97,60 +130,20 @@ def main():
     ]
     failures = []
     for name, job in jobs:
+        before = dataset_stamps()
         try:
             job()
         except Exception as e:
             error = short_error(e)
             print(f'{name} failed: {error}')
             failures.append({'job': name, 'error': error})
+        gate_written_datasets(name, before, failures)
 
     write_manifest()
     write_failures(failures)
     if failures:
         print(f'{len(failures)} dataset(s) failed: '
               f'{", ".join(f["job"] for f in failures)} (see refresh-failures.json)')
-
-
-DATA_DIR = Path(__file__).resolve().parent.parent / 'data'
-MANIFEST_EXCLUDE = {'cusip_tickers.json', 'manifest.json'}
-
-
-def count_rows(data):
-    # Sector grouping file: rows are the holdings inside each sector.
-    # ETF groups file: rows are the tickers inside each group.
-    if isinstance(data, list):
-        if data and all(isinstance(row, dict) and isinstance(row.get('Comps'), list) for row in data):
-            return sum(len(row['Comps']) for row in data)
-        if data and all(isinstance(row, dict) and isinstance(row.get('Items'), list) for row in data):
-            return sum(len(row['Items']) for row in data)
-        return len(data)
-    if isinstance(data, dict):
-        return len(data)
-    return None
-
-
-def write_manifest():
-    # Row counts + refresh date for the data-site index page.
-    # Runs on every refresh, successful or partial: a failed job leaves
-    # its previous file in place, so the manifest counts that file's
-    # rows under the new date. Which datasets are stale is disclosed
-    # by the failure report (refresh-failures.json), not the manifest.
-    # Committed with the data (the workflow does `git add public/data`).
-    datasets = []
-    for path in sorted(DATA_DIR.glob('*.json')):
-        if path.name in MANIFEST_EXCLUDE:
-            continue
-        with path.open() as data_file:
-            rows = count_rows(json.load(data_file))
-        if rows is not None:
-            datasets.append({'file': path.name, 'rows': rows})
-    manifest = {
-        'generatedAt': datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'),
-        'datasets': datasets,
-    }
-    with (DATA_DIR / 'manifest.json').open('w') as manifest_file:
-        json.dump(manifest, manifest_file, indent=2)
-    print(f'manifest.json: {len(datasets)} datasets')
 
 
 if __name__ == '__main__':

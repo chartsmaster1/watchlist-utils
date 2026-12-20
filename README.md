@@ -2,13 +2,14 @@
 
 ## Routine Refresh
 
-After making and committing any code changes, run the local automation from the repository root:
+Data refreshes automatically on the 1st of every month via GitHub Actions (`.github/workflows/refresh-data.yml`): it refreshes all datasets, validates the generated files, commits only `public/data` to `main`, deploys Firebase Hosting, and emails a run summary. To refresh on demand, open **Actions → Refresh market data monthly → Run workflow**.
+
+To refresh locally without committing or deploying, run from the repository root (needs `CMC_API_KEY` in the gitignored `config.json` for coins):
 
 ```bash
-./refresh_and_deploy.sh
+python3 public/src/main.py
+python3 public/src/validate_data.py
 ```
-
-You can also double-click `refresh_and_deploy.command` in Finder. It refreshes all datasets, validates the generated files, commits only `public/data`, pushes `main`, and deploys Firebase Hosting. It never commits `config.json`, which contains the CoinMarketCap API key.
 
 ###### This repository contains a few python files to read S&P500, NASDAQ, and DOW components from Wikipedia and save them as JSON files.
 ###### It also populates a JSON file of companies market cap. This is information is downloaded and saved as csv manually.
@@ -38,13 +39,3 @@ firebase deploy --only hosting
 ```
 
 The default URL is `https://watchlist-static-files.web.app`. The deployment contains only static files under `public/`; local `config.json` is ignored and must never be deployed because it contains the CoinMarketCap API key.
-
-### One-click local refresh
-
-After installing the Firebase CLI and authenticating, double-click `refresh_and_deploy.command` in Finder, or run this from the repository root:
-
-```bash
-./refresh_and_deploy.sh
-```
-
-The script refreshes every dataset, validates the generated files, commits only `public/data`, pushes `main`, and deploys Firebase Hosting. It stops before making changes if the current branch is not `main`, the Firebase CLI is unavailable, `config.json` has no `CMC_API_KEY`, or unrelated uncommitted files are present.

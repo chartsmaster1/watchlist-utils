@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """Email a summary of a scheduled refresh run (success or failure).
 
-Recipients and SMTP credentials come from the gitignored root ``config.json``
-and/or environment variables of the same name (environment wins), so no secret
-is ever committed:
+Runs as the final step of .github/workflows/refresh-data.yml. Recipients and
+SMTP credentials come from environment variables (repo secrets in the
+workflow) or the gitignored root ``config.json`` for local tests (environment
+wins), so no secret is ever committed:
 
     SMTP_HOST             e.g. smtp.gmail.com
     SMTP_PORT             587 for starttls, 465 for ssl (defaults per SMTP_TLS)
@@ -14,16 +15,15 @@ is ever committed:
     SMTP_TLS              starttls (default) | ssl | none
     EMAIL_SUBJECT_PREFIX  defaults to [watchlist-utils]
 
-Usage (see scheduled_refresh.sh):
+The workflow passes the job's overall status as --exit-code, each step's
+outcome as --step NAME=OUTCOME, the data commit made by the commit step as
+--data-commit (a SHA, or "none" when there were no data changes) and the
+deploy outcome as --deploy:
 
-    python3 public/src/notify_run.py --exit-code 0 --log-file logs/scheduled-refresh.log
+    python3 public/src/notify_run.py --exit-code 0 --step refresh=success \\
+        --step validate=success --step commit=success --step deploy=success \\
+        --data-commit abc1234 --deploy success
     python3 public/src/notify_run.py --exit-code 1 --dry-run   # print, send nothing
-
-In GitHub Actions the workflow calls it as its final step instead, with
-the SMTP/EMAIL settings as environment variables from repo secrets and
---deploy carrying the deploy step's outcome:
-
-    python3 public/src/notify_run.py --exit-code 0 --deploy success
 
 The per-dataset failure report (refresh-failures.json, written by main.py
 and appended by validate_data.py) is read when present: datasets that
@@ -36,13 +36,12 @@ Exit codes: 0 = sent (or dry-run), 2 = not configured, 3 = send failed.
 import argparse
 import json
 import os
-import re
 import smtplib
 import socket
 import ssl
 import subprocess
 import sys
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 from email.message import EmailMessage
 from pathlib import Path
 
@@ -50,8 +49,9 @@ SRC_DIR = Path(__file__).resolve().parent
 REPO_ROOT = SRC_DIR.parent.parent
 CONFIG_PATH = REPO_ROOT / 'config.json'
 SUMMARY_PATH = REPO_ROOT / 'logs' / 'last-run-summary.txt'
-DEFAULT_LOG = REPO_ROOT / 'logs' / 'scheduled-refresh.log'
 DEFAULT_FAILURES = REPO_ROOT / 'refresh-failures.json'
+# Must match the cron in .github/workflows/refresh-data.yml ('30 12 1 * *').
+SCHEDULE_DAY, SCHEDULE_HOUR, SCHEDULE_MINUTE = 1, 12, 30
 
 SETTING_KEYS = (
     'SMTP_HOST',
@@ -101,10 +101,6 @@ def git(*args):
     return result.stdout.strip() if result.returncode == 0 else ''
 
 
-def after(line, prefix):
-    return line.split(prefix, 1)[1].strip()
-
-
 def load_failures(path):
     """Read the refresh failure report (refresh-failures.json).
 
@@ -122,59 +118,77 @@ def load_failures(path):
     return [f for f in failures if isinstance(f, dict) and f.get('job')]
 
 
-def build_subject(status, exit_code, entries, log, settings, failures):
+def parse_steps(values):
+    """--step NAME=OUTCOME pairs, in workflow order. Steps that never ran
+    (an earlier step failed) arrive with an empty outcome."""
+    steps = []
+    for value in values or []:
+        name, _, outcome = value.partition('=')
+        if name.strip():
+            steps.append((name.strip(), outcome.strip() or 'not run'))
+    return steps
+
+
+def failed_steps(steps):
+    return [name for name, outcome in steps if outcome in ('failure', 'cancelled')]
+
+
+def run_url():
+    server = os.environ.get('GITHUB_SERVER_URL')
+    repo = os.environ.get('GITHUB_REPOSITORY')
+    run_id = os.environ.get('GITHUB_RUN_ID')
+    if server and repo and run_id:
+        return f'{server}/{repo}/actions/runs/{run_id}'
+    return ''
+
+
+def build_subject(status, exit_code, entries, settings, failures, steps, data_commit):
     prefix = settings.get('EMAIL_SUBJECT_PREFIX') or DEFAULT_SUBJECT_PREFIX
-    stamp = datetime.now().astimezone().strftime('%Y-%m-%d')
+    stamp = datetime.now(timezone.utc).strftime('%Y-%m-%d')
     total = sum(e['json'] for e in entries if e['json'] is not None)
     if status == 'SUCCESS':
-        commit = log['commit'] or git('rev-parse', '--short', 'HEAD') or 'no commit'
+        commit = data_commit if data_commit not in ('', 'none') else 'no data changes'
         if failures:
             return (f'{prefix} data refresh OK with {len(failures)} failed '
                     f'dataset(s) - {total} rows, {commit} ({stamp})')
         return f'{prefix} data refresh OK - {total} rows, {commit} ({stamp})'
-    return f'{prefix} data refresh FAILED - exit {exit_code} ({stamp})'
+    failed = failed_steps(steps)
+    where = f'at {", ".join(failed)}' if failed else f'exit {exit_code}'
+    return f'{prefix} data refresh FAILED {where} ({stamp})'
 
 
-def build_body(status, exit_code, log, entries, problems, failures, deploy_status):
-    now = datetime.now().astimezone()
+def build_body(status, exit_code, entries, problems, failures, deploy_status, steps, data_commit):
+    now = datetime.now(timezone.utc)
     total_rows = sum(e['json'] for e in entries if e['json'] is not None)
-    commit = log['commit'] or git('rev-parse', '--short', 'HEAD')
-    changed = []
-    if log['commit']:
-        changed = [p for p in git('show', '--name-only', '--format=', log['commit']).splitlines() if p.strip()]
-    ahead = git('rev-list', '--count', 'origin/main..HEAD')
-    duration = duration_from_log(log)
+    url = run_url()
 
     lines = [f'watchlist-utils scheduled refresh: {status}', '']
     lines.append('Run')
     lines.append(f'  Exit code     : {exit_code}')
-    lines.append(f'  Started       : {log["started"] or "unknown"}')
-    lines.append(f'  Finished      : {log["finished"] or "not reported (run did not finish)"}')
-    if duration:
-        lines.append(f'  Duration      : {duration}')
+    if os.environ.get('GITHUB_EVENT_NAME'):
+        lines.append(f'  Trigger       : {os.environ["GITHUB_EVENT_NAME"]}')
+    if url:
+        lines.append(f'  Workflow run  : {url}')
     lines.append(f'  Host / branch : {socket.gethostname()} / {git("branch", "--show-current") or "unknown"}')
-    lines.append(f'  Reported at   : {now.strftime("%Y-%m-%d %H:%M:%S %Z")}')
-    if log['reason']:
-        lines.append(f'  Trigger       : {log["reason"]}')
-    lines.append(f'  Next run      : {next_occurrence().strftime("%Y-%m-%d %H:%M %Z")} (monthly)')
+    lines.append(f'  Reported at   : {now.strftime("%Y-%m-%d %H:%M:%S UTC")}')
+    lines.append(f'  Next run      : {next_occurrence().strftime("%Y-%m-%d %H:%M UTC")} (monthly)')
+    if steps:
+        lines.append('  Steps         : ' + ', '.join(f'{name} {outcome}' for name, outcome in steps))
 
     lines.append('')
     lines.append('Git')
-    if commit:
-        lines.append(f'  Commit        : {git("log", "-1", "--format=%h %s (%ci)", commit) or commit}')
-    if log['no_changes']:
+    if data_commit == 'none':
         lines.append('  Data changes  : none detected (no commit needed)')
-    elif changed:
-        lines.append(f'  Files changed : {len(changed)}')
-        for path in changed:
-            lines.append(f'                  {path}')
+    elif data_commit:
+        lines.append(f'  Commit        : {git("log", "-1", "--format=%h %s (%ci)", data_commit) or data_commit}')
+        changed = [p for p in git('show', '--name-only', '--format=', data_commit).splitlines() if p.strip()]
+        if changed:
+            lines.append(f'  Files changed : {len(changed)}')
+            for path in changed:
+                lines.append(f'                  {path}')
+        lines.append('  Push          : pushed to origin/main')
     else:
-        lines.append('  Data changes  : not reported in the log')
-    if log['pushed'] or (ahead == '0' and not log['no_changes']):
-        lines.append('  Push          : pushed to origin/main (in sync)' if ahead == '0'
-                     else f'  Push          : NOT in sync - {ahead} commit(s) ahead of origin/main')
-    elif ahead:
-        lines.append(f'  Push          : not pushed - {ahead} commit(s) ahead of origin/main')
+        lines.append('  Data commit   : none - the commit step did not complete, nothing was pushed')
 
     lines.append('')
     lines.append(f'Data ({total_rows} JSON rows total)')
@@ -197,12 +211,6 @@ def build_body(status, exit_code, log, entries, problems, failures, deploy_statu
         lines.append('  These datasets were left at their previous version;')
         lines.append('  every other dataset updated as usual.')
 
-    if log['warnings']:
-        lines.append('')
-        lines.append('Warnings')
-        for warning in log['warnings']:
-            lines.append(f'  {warning}')
-
     lines.append('')
     lines.append('Deploy')
     if deploy_status == 'success':
@@ -211,102 +219,28 @@ def build_body(status, exit_code, log, entries, problems, failures, deploy_statu
         lines.append('  Firebase      : FAILED (see the workflow run)')
     elif deploy_status == 'skipped':
         lines.append('  Firebase      : skipped (no release this run)')
-    elif log['deployed']:
-        lines.append('  Firebase      : released' + (f' ({log["deploy_url"]})' if log['deploy_url'] else ''))
-    elif 'firebase' in log['tail']:
-        lines.append('  Firebase      : not confirmed in the log')
     else:
-        lines.append('  Firebase      : no release recorded for this run')
+        lines.append('  Firebase      : not run (an earlier step failed)')
 
     if status != 'SUCCESS':
         lines.append('')
         lines.append('Next steps')
-        lines.append('  The success marker was left unchanged, so the hourly launchd check')
-        lines.append('  retries this refresh automatically. Inspect the log tail below;')
-        lines.append(f'  full log: {log["path"]}')
-
-    lines.append('')
-    lines.append('Log tail')
-    for line in log['tail']:
-        lines.append(f'  {line}')
+        lines.append('  Nothing retries automatically. Open the workflow run, fix the')
+        lines.append('  failing step, then re-run it: Actions -> Refresh market data')
+        lines.append('  monthly -> Run workflow.')
+        if url:
+            lines.append(f'  {url}')
     return '\n'.join(lines)
-def parse_log(path, tail_lines=14):
-    """Pull the run facts out of the wrapper's log section."""
-    info = {
-        'path': str(path),
-        'exists': False,
-        'started': '',
-        'finished': '',
-        'reason': '',
-        'commit': '',
-        'warnings': [],
-        'deploy_url': '',
-        'deployed': False,
-        'pushed': False,
-        'no_changes': False,
-        'tail': [],
-    }
-    try:
-        text = Path(path).read_text(errors='replace')
-    except OSError:
-        return info
-
-    info['exists'] = True
-    lines = text.splitlines()
-    for line in lines:
-        if line.startswith('Scheduled refresh start:'):
-            info['started'] = after(line, 'Scheduled refresh start:')
-        elif line.startswith('Scheduled refresh end:'):
-            info['finished'] = after(line, 'Scheduled refresh end:')
-        elif line.startswith('Catch-up reason:'):
-            info['reason'] = after(line, 'Catch-up reason:')
-        elif line.startswith('Warning:'):
-            info['warnings'].append(line.strip())
-        elif line.startswith('Hosting URL:'):
-            info['deploy_url'] = after(line, 'Hosting URL:')
-        elif 'release complete' in line:
-            info['deployed'] = True
-        elif 'No data changes detected' in line:
-            info['no_changes'] = True
-        elif 'main -> main' in line:
-            info['pushed'] = True
-        match = re.match(r'^\[main ([0-9a-f]{7,40})\] ', line)
-        if match:
-            info['commit'] = match.group(1)
-
-    info['tail'] = lines[-tail_lines:]
-    return info
-
-
-def duration_from_log(info):
-    """Wall-clock duration from the HH:MM:SS stamps in the wrapper's lines."""
-    stamps = []
-    for field in ('started', 'finished'):
-        match = re.search(r'(\d{2}):(\d{2}):(\d{2})', info.get(field, ''))
-        if match:
-            stamps.append(
-                int(match.group(1)) * 3600 + int(match.group(2)) * 60 + int(match.group(3))
-            )
-        else:
-            stamps.append(None)
-    if stamps[0] is None or stamps[1] is None:
-        return ''
-    seconds = stamps[1] - stamps[0]
-    if seconds < 0:
-        seconds += 24 * 3600
-    minutes, seconds = divmod(seconds, 60)
-    return f'{minutes}m {seconds}s'
 
 
 def next_occurrence():
-    """Next monthly scheduled occurrence (1st, 05:30 local)."""
-    now = datetime.now().astimezone()
-    occurrence = now.replace(day=1, hour=5, minute=30, second=0, microsecond=0)
+    """Next scheduled run (the workflow cron, in UTC)."""
+    now = datetime.now(timezone.utc)
+    occurrence = now.replace(day=SCHEDULE_DAY, hour=SCHEDULE_HOUR, minute=SCHEDULE_MINUTE,
+                             second=0, microsecond=0)
     if now < occurrence:
         return occurrence
-    return (occurrence.replace(day=28) + timedelta(days=4)).replace(
-        day=1, hour=5, minute=30, second=0, microsecond=0
-    )
+    return (occurrence.replace(day=28) + timedelta(days=4)).replace(day=SCHEDULE_DAY)
 
 
 def dataset_rows():
@@ -321,7 +255,7 @@ def dataset_rows():
         return entries, [f'could not load validate_data: {exc}']
 
     for filename, ticker_field in validate_data.LIST_FILES.items():
-        csv_name = 'CompaniesMarketCap.csv' if filename == 'stocks.json' else filename.replace('.json', '.csv')
+        csv_name = validate_data.csv_name_for(filename)
         entry = {'name': filename, 'csv_name': csv_name, 'json': None, 'csv': None}
         try:
             entry['json'] = validate_data.validate_json(filename, ticker_field)
@@ -385,19 +319,19 @@ def send_email(subject, body, settings):
 def main():
     parser = argparse.ArgumentParser(description='Email a summary of a scheduled refresh run.')
     parser.add_argument('--exit-code', type=int, default=0,
-                        help='exit status of refresh_and_deploy.sh (0 = success)')
-    parser.add_argument('--log-file', default=str(DEFAULT_LOG),
-                        help='wrapper log to summarize')
+                        help='overall job status from the workflow (0 = success)')
+    parser.add_argument('--step', action='append', default=[], metavar='NAME=OUTCOME',
+                        help='a workflow step outcome (repeatable, in run order)')
+    parser.add_argument('--data-commit', default='',
+                        help='SHA of the data commit, "none" when there were no data '
+                             'changes, empty when the commit step did not complete')
     parser.add_argument('--dry-run', action='store_true',
                         help='print the email and skip sending')
     parser.add_argument('--to', help='override EMAIL_TO recipients')
-    parser.add_argument('--tail-lines', type=int, default=14,
-                        help='log lines to include in the email')
     parser.add_argument('--failures-file', default=str(DEFAULT_FAILURES),
                         help='failure report written by main.py (refresh-failures.json)')
     parser.add_argument('--deploy', default='',
-                        help='deploy outcome from the workflow (success, failure, skipped); '
-                             'when empty the wrapper log is used instead')
+                        help='deploy outcome from the workflow (success, failure, skipped)')
     args = parser.parse_args()
 
     settings = load_settings()
@@ -405,19 +339,23 @@ def main():
         settings['EMAIL_TO'] = args.to
 
     status = 'SUCCESS' if args.exit_code == 0 else 'FAILURE'
-    log = parse_log(args.log_file, args.tail_lines)
+    steps = parse_steps(args.step)
+    data_commit = args.data_commit.strip()
     entries, problems = dataset_rows()
     failures = load_failures(args.failures_file)
     if failures is None:
         # No report: the refresh step crashed before it could write one.
-        # Only worth reporting as a failure when the run itself failed;
-        # older runs (e.g. the macOS flow before this report existed)
-        # simply have nothing to list.
-        failures = [] if args.exit_code == 0 else [
+        # Only worth reporting when the refresh step itself failed (or, with
+        # no step outcomes given, when the run failed).
+        refresh_outcome = dict(steps).get('refresh')
+        refresh_failed = (refresh_outcome in ('failure', 'cancelled') if refresh_outcome
+                          else args.exit_code != 0)
+        failures = [] if not refresh_failed else [
             {'job': 'refresh', 'error': 'the refresh step failed before it could write its failure report'}
         ]
-    subject = build_subject(status, args.exit_code, entries, log, settings, failures)
-    body = build_body(status, args.exit_code, log, entries, problems, failures, args.deploy)
+    subject = build_subject(status, args.exit_code, entries, settings, failures, steps, data_commit)
+    body = build_body(status, args.exit_code, entries, problems, failures, args.deploy,
+                      steps, data_commit)
 
     try:
         SUMMARY_PATH.parent.mkdir(parents=True, exist_ok=True)
