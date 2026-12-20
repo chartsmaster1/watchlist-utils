@@ -629,6 +629,10 @@ def refresh(bucket, script_runner, work, prefix, meta_prefix, dry_run,
         # memory-backed on Cloud Run and a copy would hold a third
         # snapshot-sized set of files), fold into the meta index.
         merged_files = []
+        # Snapshot the index so a publish failure can roll it back:
+        # otherwise a later tier's meta publish would claim this
+        # tier's files/quotes that never reached the bucket.
+        index_snapshot = (dict(index.entries), dict(index.quotes))
         for symbol, (path, entry, quote) in sorted(validated.items()):
             target = work / "build" / "data" / path.name
             os.replace(path, target)
@@ -649,6 +653,8 @@ def refresh(bucket, script_runner, work, prefix, meta_prefix, dry_run,
                 # anything whose md5 differs from the bucket copy.
                 tier_result["status"] = "failed"
                 tier_result["error"] = f"publish failed: {exc}"
+                index.entries, index.quotes = index_snapshot
+                index.write(work)
                 write_combined()
                 failed_tiers.append(name)
                 print(f"TIER {name} PUBLISH FAILED: {exc} — continuing "
