@@ -29,7 +29,7 @@ def sort_by_market_cap(df):
     """
     Sorts the DataFrame by MarketCap in descending order.
     """
-    data_dir = Path(__file__).resolve().parent.parent / 'data'
+    data_dir = Path(__file__).resolve().parent.parent / 'public' / 'data'
     mc_df = pd.read_json(data_dir / 'stocks.json')
     mc_df['Ticker'] = normalize_tickers(mc_df['Ticker'])
     mc_df['TickerKey'] = mc_df['Ticker']
@@ -55,7 +55,7 @@ def sort_by_market_cap(df):
 def read_prep_nasdaq():
     
     url = 'https://en.wikipedia.org/wiki/Nasdaq-100'
-    data_dir = Path(__file__).resolve().parent.parent / 'data'
+    data_dir = Path(__file__).resolve().parent.parent / 'public' / 'data'
     file_name = 'nasdaq'
     file_path = data_dir / (file_name + '.json')
     

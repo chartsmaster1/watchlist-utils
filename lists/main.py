@@ -11,7 +11,7 @@ logging.basicConfig(filename='error.log', filemode='w', format='%(levelname)s - 
 # an email naming the failed datasets. Written on every run, even a
 # clean one (empty list), and never committed — the workflow only
 # commits public/data. Lives at the repo root, next to error.log.
-FAILURES_PATH = Path(__file__).resolve().parent.parent.parent / 'refresh-failures.json'
+FAILURES_PATH = Path(__file__).resolve().parent.parent / 'refresh-failures.json'
 
 
 def short_error(e):

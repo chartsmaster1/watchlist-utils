@@ -30,7 +30,7 @@ SERIES_NAME = 'ProShares S&P 500 Dividend Aristocrats ETF'
 
 
 def read_prep_dividend_aristocrats():
-    data_dir = Path(__file__).resolve().parent.parent / 'data'
+    data_dir = Path(__file__).resolve().parent.parent / 'public' / 'data'
     file_name = 'divaristocrats'
     file_path = data_dir / (file_name + '.json')
 

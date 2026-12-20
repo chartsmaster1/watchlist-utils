@@ -16,8 +16,8 @@ parameters = {
   'convert':'USD'
 }
 MIN_ROWS = 900
-DATA_DIR = Path(__file__).resolve().parent.parent / 'data'
-CONFIG_PATH = Path(__file__).resolve().parent.parent.parent / 'config.json'
+DATA_DIR = Path(__file__).resolve().parent.parent / 'public' / 'data'
+CONFIG_PATH = Path(__file__).resolve().parent.parent / 'config.json'
 
 def _stable(d):
     if 'stablecoin' in d['tags']:

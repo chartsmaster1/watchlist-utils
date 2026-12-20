@@ -56,7 +56,7 @@ def _ranked(df, label):
 
 
 def read_prep_top100():
-    data_dir = Path(__file__).resolve().parent.parent / 'data'
+    data_dir = Path(__file__).resolve().parent.parent / 'public' / 'data'
     stocks_path = data_dir / 'stocks.json'
     if not stocks_path.exists():
         raise ValueError('stocks.json missing — the companies job must run first')

@@ -174,7 +174,7 @@ def build_groups(data_dir):
 
 
 def read_prep_etf_groups():
-    data_dir = Path(__file__).resolve().parent.parent / "data"
+    data_dir = Path(__file__).resolve().parent.parent / "public" / "data"
     groups = build_groups(data_dir)
     # Build everything in memory; write only on full success.
     out = [{"Name": name, "Items": items} for name, items in groups]

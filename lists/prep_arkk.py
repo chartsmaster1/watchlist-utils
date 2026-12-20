@@ -22,7 +22,7 @@ REQUIRED_COLUMNS = {'company', 'ticker', 'weight (%)'}
 def read_prep_arkk(download=True):
     
     file_name = 'arkk'
-    data_dir = Path(__file__).resolve().parent.parent / 'data'
+    data_dir = Path(__file__).resolve().parent.parent / 'public' / 'data'
     file_path = data_dir / (file_name + '.json')
     holdings_path = data_dir / 'arkk_holdings.csv'
 

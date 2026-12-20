@@ -27,7 +27,7 @@ SERIES_NAME = 'iShares Russell 2000 ETF'
 def read_prep_russell_2000():
 
     file_name = 'russell_2000'
-    data_dir = Path(__file__).resolve().parent.parent / 'data'
+    data_dir = Path(__file__).resolve().parent.parent / 'public' / 'data'
 
     accession, primary_doc, report_date = nport.find_filing(EDGAR_CIK, SERIES_NAME)
     holdings = nport.fetch_stock_holdings(EDGAR_CIK, accession, primary_doc)

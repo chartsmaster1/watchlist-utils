@@ -7,9 +7,11 @@ Data refreshes automatically on the 1st of every month via GitHub Actions (`.git
 To refresh locally without committing or deploying, run from the repository root (needs `CMC_API_KEY` in the gitignored `config.json` for coins):
 
 ```bash
-python3 public/src/main.py
-python3 public/src/validate_data.py
+python3 lists/main.py
+python3 lists/validate_data.py
 ```
+
+Repository layout: `lists/` is the monthly dataset pipeline (GitHub Actions, this README's refresh flow); `producer/` is the daily charts-data producer (Google Cloud Run); `public/` is served content only — datasets plus the static site, no code.
 
 ###### This repository contains a few python files to read S&P500, NASDAQ, and DOW components from Wikipedia and save them as JSON files.
 ###### It also populates a JSON file of companies market cap. This is information is downloaded and saved as csv manually.

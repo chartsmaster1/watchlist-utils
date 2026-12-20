@@ -32,7 +32,7 @@ FUNDS = {
 
 def _prep_global_etf(fund):
     cik, series_name, label, minimum = FUNDS[fund]
-    data_dir = Path(__file__).resolve().parent.parent / 'data'
+    data_dir = Path(__file__).resolve().parent.parent / 'public' / 'data'
 
     accession, primary_doc, report_date = nport.find_filing(cik, series_name)
     holdings = nport.fetch_stock_holdings(cik, accession, primary_doc)

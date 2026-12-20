@@ -43,7 +43,7 @@ sector_files = {v: v.lower() + '.json' for v in sector_map.values()}
 
 
 def prep_spy_sectors():
-    data_dir = Path(__file__).resolve().parent.parent / 'data'
+    data_dir = Path(__file__).resolve().parent.parent / 'public' / 'data'
     file_name = 'spysectors'
     file_path = data_dir / (file_name + '.json')
 

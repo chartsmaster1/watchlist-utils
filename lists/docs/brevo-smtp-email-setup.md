@@ -3,7 +3,7 @@
 Audience: an agent or maintainer wiring run notifications for any project, and
 the reusable recipe for doing it on a second process.
 
-Status in this repo: implemented and working. `public/src/notify_run.py` emails a
+Status in this repo: implemented and working. `lists/notify_run.py` emails a
 summary of every scheduled refresh (success or failure). It runs as the final
 step of `.github/workflows/refresh-data.yml`, with the settings as repo secrets
 (`SMTP_HOST`, `SMTP_USER`, `SMTP_PASS`, `EMAIL_FROM`, `EMAIL_TO`); a local
@@ -19,7 +19,7 @@ problem never fails the run either (`continue-on-error` on the workflow step).
 
 | Piece | Role |
 | --- | --- |
-| `public/src/notify_run.py` | Builds the summary and sends it over SMTP. Stdlib only. |
+| `lists/notify_run.py` | Builds the summary and sends it over SMTP. Stdlib only. |
 | `.github/workflows/refresh-data.yml` | Final `if: always()` step passes the job status, each step's outcome, the data commit and the deploy outcome to the notifier; emails on success and failure. |
 | `logs/last-run-summary.txt` | The same text, always written to disk (gitignored) even when email is off. |
 | Repo secrets / `config.json` (repo root) | Credentials. `config.json` is gitignored and only for local tests. |
@@ -161,14 +161,14 @@ PY
 **Step 4 — render the message without sending** (`watchlist-utils` only):
 
 ```bash
-python3 public/src/notify_run.py --dry-run --exit-code 0   # success wording
-python3 public/src/notify_run.py --dry-run --exit-code 1   # failure wording
+python3 lists/notify_run.py --dry-run --exit-code 0   # success wording
+python3 lists/notify_run.py --dry-run --exit-code 1   # failure wording
 ```
 
 **Step 5 — live send and confirm delivery:**
 
 ```bash
-python3 public/src/notify_run.py --exit-code 0
+python3 lists/notify_run.py --exit-code 0
 ```
 
 Expect `Email sent to <recipient> via smtp-relay.brevo.com:587 (starttls).` Then
