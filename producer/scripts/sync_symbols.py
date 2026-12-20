@@ -22,6 +22,19 @@ covered by precomputation; they need the on-demand fetch endpoint.
 Coin tickers arrive as BTCUSD and are normalized to the Yahoo/charts
 form BTC-USD. Dot tickers (BRK.B) keep their dot; the fetcher aliases
 them to Yahoo's hyphen form.
+
+The universe is also partitioned into priority tiers (tiers.json),
+fetched and published independently by run_producer.py so problems in
+low-market-cap names or obscure coins cannot block higher-cap data:
+
+  sp500          SPY + spy dataset constituents, dataset order
+  equities_rest  every other equity/ETF, alphabetical
+  crypto_top100  first 100 coins by dataset (market-cap) order
+  crypto_rest    remaining coins, dataset order
+
+Tiers partition the universe exactly: no overlaps, counts sum to the
+universe total. extra_symbols.txt entries land in crypto_rest when
+-USD suffixed, else equities_rest (unless already in a higher tier).
 """
 import argparse
 import json
@@ -104,15 +117,65 @@ def symbols_from_extra_file(path):
     return found
 
 
+TIER_ORDER = ["sp500", "equities_rest", "crypto_top100", "crypto_rest"]
+CRYPTO_TOP_N = 100
+
+
+def ordered_unique(items):
+    seen, out = set(), []
+    for item in items:
+        if item and item not in seen:
+            seen.add(item)
+            out.append(item)
+    return out
+
+
+def build_tiers(symbols, spy_ordered, coins_ordered, extra):
+    """Partition the universe into priority tiers (see module docstring).
+
+    Priority on overlap: sp500 > crypto > equities_rest. symbols is the
+    full universe set including extra; spy_ordered/coins_ordered are the
+    dataset-ordered constituent lists.
+    """
+    sp500 = ordered_unique(["SPY"] + list(spy_ordered))
+    sp500 = [s for s in sp500 if s in symbols]
+    claimed = set(sp500)
+    coins = [s for s in ordered_unique(coins_ordered)
+             if s in symbols and s not in claimed]
+    claimed |= set(coins)
+    crypto_top100 = coins[:CRYPTO_TOP_N]
+    crypto_rest = coins[CRYPTO_TOP_N:]
+    # Everything else: equities/ETFs, except manual -USD additions,
+    # which join crypto_rest.
+    equities_rest = []
+    for symbol in sorted(symbols - claimed):
+        if symbol in extra and symbol.endswith("-USD"):
+            crypto_rest.append(symbol)
+        else:
+            equities_rest.append(symbol)
+    tiers = {"sp500": sp500, "equities_rest": equities_rest,
+             "crypto_top100": crypto_top100, "crypto_rest": crypto_rest}
+    flat = [s for name in TIER_ORDER for s in tiers[name]]
+    assert len(flat) == len(set(flat)) == len(symbols), (
+        f"tier partition broken: {len(flat)} tiered, "
+        f"{len(set(flat))} unique, universe {len(symbols)}")
+    return tiers
+
+
 def symbols_from_watchlist101():
     symbols = set(FUND_TICKERS)
     counts = {"fund_tickers": len(FUND_TICKERS)}
+    spy_ordered, coins_ordered = [], []
     for name in FULL_DATASETS:
         rows = fetch_json(name)
         found = {s for s in (clean(r.get("Ticker")) for r in rows
                              if isinstance(r, dict)) if s}
         counts[name] = len(found)
         symbols |= found
+        if name == "spy":
+            spy_ordered = ordered_unique(
+                clean(r.get("Ticker")) for r in rows
+                if isinstance(r, dict))
     found = set()
     for sector in fetch_json("spysectors"):
         if clean(sector.get("Ticker")):
@@ -135,10 +198,12 @@ def symbols_from_watchlist101():
     symbols |= found
     rows = [r for r in fetch_json("coins")[:COIN_TOP_N]
             if not r.get("Stablecoin")]
-    found = {s for s in (coin_symbol(r.get("Ticker")) for r in rows) if s}
+    coins_ordered = ordered_unique(coin_symbol(r.get("Ticker"))
+                                   for r in rows)
+    found = set(coins_ordered)
     counts[f"coins_top{COIN_TOP_N}"] = len(found)
     symbols |= found
-    return symbols, counts
+    return symbols, counts, spy_ordered, coins_ordered
 
 
 def main():
@@ -146,9 +211,11 @@ def main():
     parser.add_argument("--extra-file", default=str(EXTRA_FILE),
                         help="manual additions, one symbol per line")
     parser.add_argument("--output", default="build/symbols.txt")
+    parser.add_argument("--tiers-output", default=None,
+                        help="default: tiers.json next to --output")
     args = parser.parse_args()
 
-    symbols, counts = symbols_from_watchlist101()
+    symbols, counts, spy_ordered, coins_ordered = symbols_from_watchlist101()
     for name, count in counts.items():
         print(f"  {name}: {count}")
     print(f"Watchlist101 lists union: {len(symbols)}")
@@ -157,13 +224,24 @@ def main():
         print(f"extra_symbols.txt: {len(extra)} "
               f"({len(extra - symbols)} new)")
         symbols |= extra
-    symbols = sorted(symbols)
     if not symbols:
         raise SystemExit("No symbols supplied; refusing to publish an empty universe.")
+    tiers = build_tiers(symbols, spy_ordered, coins_ordered, extra)
     output = Path(args.output)
     output.parent.mkdir(parents=True, exist_ok=True)
-    output.write_text("\n".join(symbols) + "\n", encoding="utf-8")
+    output.write_text("\n".join(sorted(symbols)) + "\n", encoding="utf-8")
     print(f"Wrote {len(symbols)} symbols to {output}")
+    tiers_output = (Path(args.tiers_output) if args.tiers_output
+                    else output.parent / "tiers.json")
+    tiers_output.write_text(json.dumps({
+        "schema_version": 1,
+        "total": len(symbols),
+        "counts": {name: len(tiers[name]) for name in TIER_ORDER},
+        "tiers": {name: tiers[name] for name in TIER_ORDER},
+    }, indent=2) + "\n", encoding="utf-8")
+    print("Tiers: " + ", ".join(
+        f"{name}={len(tiers[name])}" for name in TIER_ORDER)
+        + f" -> {tiers_output}")
 
 
 if __name__ == "__main__":

@@ -1,5 +1,12 @@
 #!/usr/bin/env python3
-"""Validate a generated snapshot before it is ever published."""
+"""Validate generated snapshot files before they are ever published.
+
+Standalone use validates a whole snapshot directory and writes
+manifest.json + quotes.json. run_producer.py imports validate_file()
+to validate one tier's files at a time and maintain manifest/quotes
+incrementally, instead of rescanning the whole ~4.6 GB snapshot after
+every tier.
+"""
 import argparse
 import hashlib
 import json
@@ -12,6 +19,28 @@ def valid_bar(bar, time_type):
             and all(isinstance(bar.get(k), (int, float)) and bar[k] > 0
                     for k in ("open", "high", "low", "close")))
 
+def validate_file(path):
+    """Validate one symbol file; return (manifest entry, quote pair).
+
+    Raises ValueError on any shape problem. The manifest entry matches
+    the historical manifest.json format exactly.
+    """
+    raw = path.read_bytes()
+    payload = json.loads(raw)
+    missing = REQUIRED - set(payload)
+    if missing or not payload["candles"] or not all(
+            valid_bar(x, str) for x in payload["candles"]):
+        raise ValueError(f"missing={sorted(missing)} or invalid daily bars")
+    if not all(valid_bar(x, int) for x in payload["bars5m"] + payload["bars1h"]):
+        raise ValueError("invalid intraday bars")
+    closes = [x["close"] for x in payload["candles"]]
+    quote = [closes[-1], closes[-2] if len(closes) > 1 else closes[-1]]
+    entry = {"symbol": payload["symbol"], "file": path.name,
+             "bytes": len(raw),
+             "sha256": hashlib.sha256(raw).hexdigest(),
+             "daily_bars": len(payload["candles"])}
+    return entry, quote
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--data-dir", default="build/data")
@@ -23,18 +52,9 @@ def main():
         if path.name == "quotes.json":
             continue
         try:
-            payload = json.loads(path.read_text())
-            missing = REQUIRED - set(payload)
-            if missing or not payload["candles"] or not all(valid_bar(x, str) for x in payload["candles"]):
-                raise ValueError(f"missing={sorted(missing)} or invalid daily bars")
-            if not all(valid_bar(x, int) for x in payload["bars5m"] + payload["bars1h"]):
-                raise ValueError("invalid intraday bars")
-            closes = [x["close"] for x in payload["candles"]]
-            quotes[payload["symbol"]] = [closes[-1], closes[-2] if len(closes) > 1 else closes[-1]]
-            files.append({"symbol": payload["symbol"], "file": path.name,
-                          "bytes": path.stat().st_size,
-                          "sha256": hashlib.sha256(path.read_bytes()).hexdigest(),
-                          "daily_bars": len(payload["candles"])})
+            entry, quote = validate_file(path)
+            quotes[entry["symbol"]] = quote
+            files.append(entry)
         except Exception as exc:
             errors.append(f"{path}: {exc}")
     if errors or not files:

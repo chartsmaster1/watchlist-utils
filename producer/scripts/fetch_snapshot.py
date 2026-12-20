@@ -221,12 +221,15 @@ def main():
     parser.add_argument("--previous-dir", default="previous/data")
     parser.add_argument("--daily-only", action="store_true")
     parser.add_argument("--limit", type=int)
-    # Expanded universe includes obscure coins/small caps Yahoo lacks;
-    # ~90% is a healthy run. The old 95% would block publishing.
+    # Standalone gate on published rate (fresh + carried). Tiered runs
+    # pass --min-success-rate 0 and gate per tier on fresh_success_rate
+    # in run_producer.py, so one tier's failures cannot block others.
     parser.add_argument("--min-success-rate", type=float, default=0.90)
     parser.add_argument("--retry-failed", action="store_true",
                         help="sequential fallback pass over batch misses")
     parser.add_argument("--chunk", type=int, default=CHUNK)
+    parser.add_argument("--report-file", default="build/fetch-report.json",
+                        help="per-tier runs write build/reports/<tier>.json")
     args = parser.parse_args()
     symbols = [line.strip().upper() for line in
                Path(args.symbols_file).read_text().splitlines()
@@ -300,12 +303,16 @@ def main():
             failed.append(symbol)
 
     rate = len(done) / len(symbols)
+    fresh = len(done) - len(carried)
     report = {"requested": len(symbols), "succeeded": len(done),
+              "fresh_succeeded": fresh,
               "failed": sorted(failed), "carried": sorted(carried),
               "success_rate": rate,
+              "fresh_success_rate": fresh / len(symbols),
               "elapsed_seconds": round(time.time() - started)}
-    Path("build/fetch-report.json").parent.mkdir(parents=True, exist_ok=True)
-    Path("build/fetch-report.json").write_text(json.dumps(report, indent=2) + "\n")
+    report_path = Path(args.report_file)
+    report_path.parent.mkdir(parents=True, exist_ok=True)
+    report_path.write_text(json.dumps(report, indent=2) + "\n")
     print(json.dumps({k: v for k, v in report.items() if k != "failed"}))
     print(f"failed ({len(failed)}): {sorted(failed)[:50]}")
     if rate < args.min_success_rate:
