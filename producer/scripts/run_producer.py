@@ -80,6 +80,7 @@ import os
 import shutil
 import subprocess
 import sys
+import time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
@@ -305,6 +306,21 @@ class MetaIndex:
                 sizes_match = blob_sizes is None or all(
                     entries[s].get("bytes") == blob_sizes.get(s)
                     for s in entries)
+                if not (set(entries) == bucket_symbols
+                        and set(quotes) == bucket_symbols
+                        and sizes_match):
+                    size_diffs = [s for s in entries
+                                  if blob_sizes is not None
+                                  and entries[s].get("bytes")
+                                  != blob_sizes.get(s)]
+                    print(f"meta index: previous meta mismatch: "
+                          f"manifest {len(entries)}, quotes {len(quotes)}, "
+                          f"bucket {len(bucket_symbols)}, "
+                          f"manifest-only "
+                          f"{sorted(set(entries) - bucket_symbols)[:5]}, "
+                          f"bucket-only "
+                          f"{sorted(bucket_symbols - set(entries))[:5]}, "
+                          f"size diffs {sorted(size_diffs)[:5]}")
                 if set(entries) == bucket_symbols \
                         and set(quotes) == bucket_symbols \
                         and sizes_match:
@@ -522,7 +538,23 @@ def refresh(bucket, script_runner, work, prefix, meta_prefix, dry_run,
     seeded = seed_build_data(work)
     if dry_run:
         bucket_symbols = seeded
-    index = MetaIndex(work, seeded, bucket_symbols, blob_sizes)
+    try:
+        index = MetaIndex(work, seeded, bucket_symbols, blob_sizes)
+    except SystemExit:
+        # A tier-filtered run right after a publish can see a stale
+        # bucket listing (observed 2026-12-20: crypto_rest refused,
+        # next run loaded meta fine). Re-list once after a pause
+        # before refusing.
+        if dry_run or selected == TIER_ORDER:
+            raise
+        print("meta mismatch on tier-filtered run; re-listing bucket "
+              "once after 20s", flush=True)
+        time.sleep(20)
+        (previous_count, existing_md5, bucket_symbols,
+         blob_sizes) = download_previous(
+            bucket, prefix, meta_prefix, work, wanted=wanted)
+        seeded = seed_build_data(work)
+        index = MetaIndex(work, seeded, bucket_symbols, blob_sizes)
     publisher = None if dry_run else Publisher(
         bucket, prefix, meta_prefix, existing_md5)
     max_drop = float(os.getenv("MAX_COUNT_DROP_PCT", "10"))
