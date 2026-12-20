@@ -173,15 +173,20 @@ def download_previous(bucket, prefix, meta_prefix, work, wanted=None):
     with ThreadPoolExecutor(max_workers=16) as pool:
         list(pool.map(fetch, to_fetch))
     existing_md5 = {Path(b.name).name: b.md5_hash for b in blobs}
+    blob_sizes = {Path(b.name).stem: b.size for b in blobs
+                  if Path(b.name).name != "quotes.json"}
     meta_dir = work / "previous-meta"
     meta_dir.mkdir(parents=True, exist_ok=True)
-    for name in ("manifest.json", "quotes.json"):
+    # manifest.json lives in the meta prefix; quotes.json is published
+    # to the data prefix (the backend reads it there).
+    for name, source in (("manifest.json", f"{meta_prefix}/manifest.json"),
+                         ("quotes.json", f"{prefix}/quotes.json")):
         try:
-            bucket.blob(f"{meta_prefix}/{name}").download_to_filename(
+            bucket.blob(source).download_to_filename(
                 str(meta_dir / name))
         except Exception:
-            print(f"previous meta: no {meta_prefix}/{name} (ok on pilot)")
-    return len(bucket_symbols), existing_md5, bucket_symbols
+            print(f"previous meta: no {source} (ok on pilot)")
+    return len(bucket_symbols), existing_md5, bucket_symbols, blob_sizes
 
 
 def seed_build_data(work):
@@ -209,7 +214,7 @@ class MetaIndex:
     Updated per tier with only that tier's validated files.
     """
 
-    def __init__(self, work, seeded, bucket_symbols=None):
+    def __init__(self, work, seeded, bucket_symbols=None, blob_sizes=None):
         # bucket_symbols: every symbol object in the bucket (superset
         # of seeded on tier-filtered runs, which download a subset).
         bucket_symbols = seeded if bucket_symbols is None else bucket_symbols
@@ -223,8 +228,12 @@ class MetaIndex:
                 manifest = json.loads(manifest_path.read_text())
                 quotes = json.loads(quotes_path.read_text())
                 entries = {f["symbol"]: f for f in manifest["files"]}
+                sizes_match = blob_sizes is None or all(
+                    entries[s].get("bytes") == blob_sizes.get(s)
+                    for s in entries)
                 if set(entries) == bucket_symbols \
-                        and set(quotes) == bucket_symbols:
+                        and set(quotes) == bucket_symbols \
+                        and sizes_match:
                     self.entries, self.quotes = entries, quotes
                     loaded = True
                     print(f"meta index: loaded previous manifest/quotes "
@@ -379,19 +388,22 @@ def main(bucket=None, script_runner=None):
     tiers = apply_limit({n: tiers_all[n] for n in selected}, limit)
     full_run = selected == TIER_ORDER and not limit
 
-    previous_count, existing_md5, bucket_symbols = 0, {}, set()
+    previous_count, existing_md5, bucket_symbols, blob_sizes = 0, {}, set(), {}
     if dry_run:
         print("dry run: skipping previous-snapshot download")
     else:
         bucket = bucket or bucket_client(bucket_name)
-        wanted = None if full_run else {
+        # All-tiers runs download the full previous snapshot even when
+        # SYMBOL_LIMIT caps fetching, so meta can be rebuilt by scan.
+        wanted = None if selected == TIER_ORDER else {
             s for symbols in tiers.values() for s in symbols}
-        previous_count, existing_md5, bucket_symbols = download_previous(
+        (previous_count, existing_md5, bucket_symbols,
+         blob_sizes) = download_previous(
             bucket, prefix, meta_prefix, work, wanted=wanted)
     seeded = seed_build_data(work)
     if dry_run:
         bucket_symbols = seeded
-    index = MetaIndex(work, seeded, bucket_symbols)
+    index = MetaIndex(work, seeded, bucket_symbols, blob_sizes)
     publisher = None if dry_run else Publisher(
         bucket, prefix, meta_prefix, existing_md5)
     max_drop = float(os.getenv("MAX_COUNT_DROP_PCT", "10"))
