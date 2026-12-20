@@ -16,7 +16,7 @@ from common.marketcap_live import scrape_companies
 
 logging.basicConfig(filename='error.log', filemode='w', format='%(levelname)s - %(message)s')
 
-DATA_DIR = Path(__file__).resolve().parent.parent / 'data'
+DATA_DIR = Path(__file__).resolve().parent.parent / 'public' / 'data'
 JSON_PATH = DATA_DIR / 'stocks.json'
 CSV_PATH = DATA_DIR / 'stocks.csv'
 COLUMNS = ['Rank', 'Name', 'Ticker', 'MarketCap', 'Country']

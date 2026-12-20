@@ -64,7 +64,7 @@ def read_etfs():
 def read_prep_etfs_market_cap():
 
     file_name = 'etfs_market_cap'
-    data_dir = Path(__file__).resolve().parent.parent / 'data'
+    data_dir = Path(__file__).resolve().parent.parent / 'public' / 'data'
     file_path = data_dir / (file_name + '.json')
 
     res_list = []

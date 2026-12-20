@@ -99,7 +99,7 @@ def fetch_fund_holdings(slug):
 
 def read_prep_spdr():
 
-    data_dir = Path(__file__).resolve().parent.parent / 'data'
+    data_dir = Path(__file__).resolve().parent.parent / 'public' / 'data'
     stocks, sectors = nport.load_enrichment(data_dir)
 
     failures = []

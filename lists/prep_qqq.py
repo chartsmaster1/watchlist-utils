@@ -23,7 +23,7 @@ SERIES_NAME = 'Invesco QQQ Trust, Series 1'
 def read_prep_qqq():
 
     file_name = 'qqq'
-    data_dir = Path(__file__).resolve().parent.parent / 'data'
+    data_dir = Path(__file__).resolve().parent.parent / 'public' / 'data'
 
     accession, primary_doc, report_date = nport.find_filing(EDGAR_CIK, SERIES_NAME)
     holdings = nport.fetch_stock_holdings(EDGAR_CIK, accession, primary_doc)

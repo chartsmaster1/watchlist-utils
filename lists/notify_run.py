@@ -20,10 +20,10 @@ outcome as --step NAME=OUTCOME, the data commit made by the commit step as
 --data-commit (a SHA, or "none" when there were no data changes) and the
 deploy outcome as --deploy:
 
-    python3 public/src/notify_run.py --exit-code 0 --step refresh=success \\
+    python3 lists/notify_run.py --exit-code 0 --step refresh=success \\
         --step validate=success --step commit=success --step deploy=success \\
         --data-commit abc1234 --deploy success
-    python3 public/src/notify_run.py --exit-code 1 --dry-run   # print, send nothing
+    python3 lists/notify_run.py --exit-code 1 --dry-run   # print, send nothing
 
 The per-dataset failure report (refresh-failures.json, written by main.py
 and appended by validate_data.py) is read when present: datasets that
@@ -46,7 +46,7 @@ from email.message import EmailMessage
 from pathlib import Path
 
 SRC_DIR = Path(__file__).resolve().parent
-REPO_ROOT = SRC_DIR.parent.parent
+REPO_ROOT = SRC_DIR.parent
 CONFIG_PATH = REPO_ROOT / 'config.json'
 SUMMARY_PATH = REPO_ROOT / 'logs' / 'last-run-summary.txt'
 DEFAULT_FAILURES = REPO_ROOT / 'refresh-failures.json'

@@ -9,7 +9,7 @@ from pathlib import Path
 from common.manifest import write_manifest
 
 
-DATA_DIR = Path(__file__).resolve().parent.parent / 'data'
+DATA_DIR = Path(__file__).resolve().parent.parent / 'public' / 'data'
 # Failure report shared with main.py: it writes the report after the
 # refresh jobs, validation appends its own failures here, and the
 # workflow's notify step (notify_run.py) emails the combined list.

@@ -44,7 +44,7 @@ FUNDS = {
 
 def _prep_ark(fund):
     label, source_url = FUNDS[fund]
-    data_dir = Path(__file__).resolve().parent.parent / 'data'
+    data_dir = Path(__file__).resolve().parent.parent / 'public' / 'data'
     file_path = data_dir / (fund + '.json')
     holdings_path = data_dir / (fund + '_holdings.csv')
 

@@ -86,7 +86,7 @@ def aggregate_holdings(root):
 def read_prep_berkshire():
 
     file_name = 'berkshire'
-    data_dir = Path(__file__).resolve().parent.parent / 'data'
+    data_dir = Path(__file__).resolve().parent.parent / 'public' / 'data'
 
     accession, report_date = find_latest_13f()
     root = fetch_information_table(accession)

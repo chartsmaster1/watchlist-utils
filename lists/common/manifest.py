@@ -4,7 +4,7 @@ import json
 from datetime import datetime, timezone
 from pathlib import Path
 
-DATA_DIR = Path(__file__).resolve().parent.parent.parent / 'data'
+DATA_DIR = Path(__file__).resolve().parent.parent.parent / 'public' / 'data'
 MANIFEST_EXCLUDE = {'cusip_tickers.json', 'manifest.json'}
 
 

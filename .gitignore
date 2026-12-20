@@ -196,3 +196,7 @@ node_modules/
 
 # Monthly refresh failure report (generated each run, never committed)
 refresh-failures.json
+
+# Local run logs (error.log is written by lists/ scripts, never committed)
+error.log
+*.log
