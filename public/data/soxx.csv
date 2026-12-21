@@ -1,32 +1,32 @@
 ﻿Rank,Name,Ticker,MarketCap,Sector,Weight
-1,Intel Corp.,INTC,295726579712,Information Technology,9.59
-2,"Advanced Micro Devices, Inc.",AMD,709510103040,Information Technology,9.28
-3,"Micron Technology, Inc.",MU,769621622784,Information Technology,7.93
-4,NVIDIA Corp.,NVDA,3160117608448,Information Technology,7.39
-5,"Broadcom, Inc.",AVGO,1480875442176,Information Technology,6.77
-6,"Marvell Technology, Inc.",MRVL,132035772416,Information Technology,4.46
-7,"Applied Materials, Inc.",AMAT,247650009088,Information Technology,3.98
-8,KLA Corp.,KLAC,182649257984,Information Technology,3.97
-9,"Analog Devices, Inc.",ADI,163752804352,Information Technology,3.91
-10,Lam Research Corp.,LRCX,237867122688,Information Technology,3.89
-11,"QUALCOMM, Inc.",QCOM,166845087744,Information Technology,3.85
-12,"Texas Instruments, Inc.",TXN,250656325632,Information Technology,3.83
-13,"Monolithic Power Systems, Inc.",MPWR,63753433088,Information Technology,3.15
-14,"Teradyne, Inc.",TER,34630029312,Information Technology,3.07
+1,Intel Corp.,INTC,304709468160,Information Technology,9.59
+2,"Advanced Micro Devices, Inc.",AMD,826258423808,Information Technology,9.28
+3,"Micron Technology, Inc.",MU,900368957440,Information Technology,7.93
+4,NVIDIA Corp.,NVDA,3439063203840,Information Technology,7.39
+5,"Broadcom, Inc.",AVGO,1884384919552,Information Technology,6.77
+6,"Marvell Technology, Inc.",MRVL,154866532352,Information Technology,4.46
+7,"Applied Materials, Inc.",AMAT,247221010432,Information Technology,3.98
+8,KLA Corp.,KLAC,188903489536,Information Technology,3.97
+9,"Analog Devices, Inc.",ADI,175906586624,Information Technology,3.91
+10,Lam Research Corp.,LRCX,235868471296,Information Technology,3.89
+11,"QUALCOMM, Inc.",QCOM,174442102784,Information Technology,3.85
+12,"Texas Instruments, Inc.",TXN,270599372800,Information Technology,3.83
+13,"Monolithic Power Systems, Inc.",MPWR,73512394752,Information Technology,3.15
+14,"Teradyne, Inc.",TER,37386412032,Information Technology,3.07
 15,"SK hynix, Inc.",SKHY,,,3.06
-16,Taiwan Semiconductor Manufacturing Co. Ltd.,TSM,1767549960192,,3.00
-17,NXP Semiconductors NV,NXPI,65095208960,Information Technology,2.95
-18,"Astera Labs, Inc.",ALAB,32616083456,Information Technology,2.50
-19,"Microchip Technology, Inc.",MCHP,32958183424,Information Technology,2.05
-20,Credo Technology Group Holding Ltd.,CRDO,17961844736,Information Technology,1.62
-21,ON Semiconductor Corp.,ON,24890849280,Information Technology,1.47
-22,ASML Holding NV,ASML,513981513728,Information Technology,1.46
-23,Tower Semiconductor Ltd.,TSEM,14028513280,,1.18
-24,"Entegris, Inc.",ENTG,23260778496,Information Technology,1.16
-25,"MACOM Technology Solutions Holdings, Inc.",MTSI,16892495872,Information Technology,1.00
-26,ASE Technology Holding Co. Ltd.,ASX,70995574784,,0.89
-27,"Cerebras Systems, Inc.",CBRS,23882369024,,0.84
-28,United Microelectronics Corp.,UMC,33350330368,,0.68
-29,ARM Holdings plc,ARM,164619501568,Information Technology,0.50
-30,STMicroelectronics NV,STM,36425486336,,0.42
-31,Nova Ltd.,NVMI,10186241024,,0.00
+16,Taiwan Semiconductor Manufacturing Co. Ltd.,TSM,1845865742336,,3.00
+17,NXP Semiconductors NV,NXPI,67582971904,Information Technology,2.95
+18,"Astera Labs, Inc.",ALAB,38754430976,Information Technology,2.50
+19,"Microchip Technology, Inc.",MCHP,34601738240,Information Technology,2.05
+20,Credo Technology Group Holding Ltd.,CRDO,18670940160,Information Technology,1.62
+21,ON Semiconductor Corp.,ON,27508787200,Information Technology,1.47
+22,ASML Holding NV,ASML,537661603840,Information Technology,1.46
+23,Tower Semiconductor Ltd.,TSEM,16247783424,,1.18
+24,"Entegris, Inc.",ENTG,23529672704,Information Technology,1.16
+25,"MACOM Technology Solutions Holdings, Inc.",MTSI,19837681664,Information Technology,1.00
+26,ASE Technology Holding Co. Ltd.,ASX,72209735680,,0.89
+27,"Cerebras Systems, Inc.",CBRS,33490724864,,0.84
+28,United Microelectronics Corp.,UMC,32998479872,,0.68
+29,ARM Holdings plc,ARM,207965208576,Information Technology,0.50
+30,STMicroelectronics NV,STM,41858527232,,0.42
+31,Nova Ltd.,NVMI,9970595840,,0.00

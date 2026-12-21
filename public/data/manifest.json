@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T02:15:41Z",
+  "generatedAt": "2026-12-21T16:01:06Z",
   "datasets": [
     {
       "file": "acwi.json",
@@ -7,23 +7,23 @@
     },
     {
       "file": "arkf.json",
-      "rows": 34
-    },
-    {
-      "file": "arkg.json",
-      "rows": 33
-    },
-    {
-      "file": "arkk.json",
-      "rows": 38
-    },
-    {
-      "file": "arkq.json",
       "rows": 35
     },
     {
-      "file": "arkw.json",
+      "file": "arkg.json",
+      "rows": 34
+    },
+    {
+      "file": "arkk.json",
+      "rows": 40
+    },
+    {
+      "file": "arkq.json",
       "rows": 36
+    },
+    {
+      "file": "arkw.json",
+      "rows": 37
     },
     {
       "file": "arkx.json",
@@ -79,7 +79,7 @@
     },
     {
       "file": "mdy.json",
-      "rows": 397
+      "rows": 400
     },
     {
       "file": "nasdaq.json",
@@ -91,7 +91,7 @@
     },
     {
       "file": "russell_1000.json",
-      "rows": 1027
+      "rows": 1028
     },
     {
       "file": "russell_2000.json",
@@ -111,7 +111,7 @@
     },
     {
       "file": "spsm.json",
-      "rows": 603
+      "rows": 602
     },
     {
       "file": "spy.json",
@@ -123,7 +123,7 @@
     },
     {
       "file": "stocks.json",
-      "rows": 11079
+      "rows": 11083
     },
     {
       "file": "top100_us.json",
@@ -139,7 +139,7 @@
     },
     {
       "file": "xlb.json",
-      "rows": 24
+      "rows": 23
     },
     {
       "file": "xlc.json",
@@ -147,7 +147,7 @@
     },
     {
       "file": "xle.json",
-      "rows": 21
+      "rows": 22
     },
     {
       "file": "xlf.json",
@@ -167,7 +167,7 @@
     },
     {
       "file": "xlre.json",
-      "rows": 30
+      "rows": 29
     },
     {
       "file": "xlu.json",
@@ -175,7 +175,7 @@
     },
     {
       "file": "xlv.json",
-      "rows": 59
+      "rows": 60
     },
     {
       "file": "xly.json",

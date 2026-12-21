@@ -1,26 +1,26 @@
 ﻿Rank,Name,Ticker,MarketCap,Sector,Weight
-1,NVIDIA Corp,NVDA,3160117608448,Information Technology,19.37
-2,Taiwan Semiconductor Manufacturing Co Ltd,TSM,1767549960192,,9.24
-3,Advanced Micro Devices Inc,AMD,709510103040,Information Technology,5.57
-4,Broadcom Inc,AVGO,1480875442176,Information Technology,5.20
-5,Micron Technology Inc,MU,769621622784,Information Technology,4.91
-6,Intel Corp,INTC,295726579712,Information Technology,4.82
-7,Applied Materials Inc,AMAT,247650009088,Information Technology,4.64
-8,Texas Instruments Inc,TXN,250656325632,Information Technology,4.56
-9,KLA Corp,KLAC,182649257984,Information Technology,4.54
-10,Marvell Technology Inc,MRVL,132035772416,Information Technology,4.47
-11,ASML Holding NV,ASML,513981513728,Information Technology,4.47
-12,Lam Research Corp,LRCX,237867122688,Information Technology,4.43
+1,NVIDIA Corp,NVDA,3439063203840,Information Technology,19.37
+2,Taiwan Semiconductor Manufacturing Co Ltd,TSM,1845865742336,,9.24
+3,Advanced Micro Devices Inc,AMD,826258423808,Information Technology,5.57
+4,Broadcom Inc,AVGO,1884384919552,Information Technology,5.20
+5,Micron Technology Inc,MU,900368957440,Information Technology,4.91
+6,Intel Corp,INTC,304709468160,Information Technology,4.82
+7,Applied Materials Inc,AMAT,247221010432,Information Technology,4.64
+8,Texas Instruments Inc,TXN,270599372800,Information Technology,4.56
+9,KLA Corp,KLAC,188903489536,Information Technology,4.54
+10,Marvell Technology Inc,MRVL,154866532352,Information Technology,4.47
+11,ASML Holding NV,ASML,537661603840,Information Technology,4.47
+12,Lam Research Corp,LRCX,235868471296,Information Technology,4.43
 13,SK hynix Inc,SKHY,,,4.40
-14,Analog Devices Inc,ADI,163752804352,Information Technology,4.05
-15,QUALCOMM Inc,QCOM,166845087744,Information Technology,3.72
-16,Cadence Design Systems Inc,CDNS,79608332288,Information Technology,1.92
-17,Synopsys Inc,SNPS,76635488256,Information Technology,1.78
-18,Teradyne Inc,TER,34630029312,Information Technology,1.26
-19,Monolithic Power Systems Inc,MPWR,63753433088,Information Technology,1.19
-20,ARM Holdings PLC,ARM,164619501568,Information Technology,1.13
-21,Astera Labs Inc,ALAB,32616083456,Information Technology,1.12
-22,NXP Semiconductors NV,NXPI,65095208960,Information Technology,1.01
-23,STMicroelectronics NV,STM,36425486336,,0.91
-24,Microchip Technology Inc,MCHP,32958183424,Information Technology,0.78
-25,ON Semiconductor Corp,ON,24890849280,Information Technology,0.47
+14,Analog Devices Inc,ADI,175906586624,Information Technology,4.05
+15,QUALCOMM Inc,QCOM,174442102784,Information Technology,3.72
+16,Cadence Design Systems Inc,CDNS,88446763008,Information Technology,1.92
+17,Synopsys Inc,SNPS,91399503872,Information Technology,1.78
+18,Teradyne Inc,TER,37386412032,Information Technology,1.26
+19,Monolithic Power Systems Inc,MPWR,73512394752,Information Technology,1.19
+20,ARM Holdings PLC,ARM,207965208576,Information Technology,1.13
+21,Astera Labs Inc,ALAB,38754430976,Information Technology,1.12
+22,NXP Semiconductors NV,NXPI,67582971904,Information Technology,1.01
+23,STMicroelectronics NV,STM,41858527232,,0.91
+24,Microchip Technology Inc,MCHP,34601738240,Information Technology,0.78
+25,ON Semiconductor Corp,ON,27508787200,Information Technology,0.47
