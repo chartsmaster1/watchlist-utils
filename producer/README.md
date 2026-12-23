@@ -47,8 +47,9 @@ Run steps (`scripts/run_producer.py`, the job entrypoint):
    previous meta files — verified against the bucket listing — or
    built by one scan if meta is absent/mismatched (first pilot).
 3. Per tier, in priority order: `fetch_snapshot.py --retry-failed`
-   (batched `yf.download`, daily incremental 1mo / 5m 60d / 1h 730d,
-   100 symbols/chunk, sequential fallback — daily bars below), then the tier's fresh-fetch
+   (batched `yf.download`, incremental windows: daily 1mo / 5m 5d /
+   1h 1mo, full 10y / 60d / 730d when needed,
+   100 symbols/chunk, sequential fallback — details below), then the tier's fresh-fetch
    gate, validation of the tier's files (and SPY/AAPL freshness for
    sp500). At 03:17 UTC Yahoo still has the newest session's daily
    close blank (NaN); `fetch_snapshot.py` fills it from Yahoo's spark
@@ -94,13 +95,32 @@ close differs by more than 0.5% (one rounding step for sub-dollar
 prices). The prior's newest bar is never compared (it may be a
 partial session) and is always overwritten. Every symbol is refetched
 in full weekly (`FULL_DAILY`, default Saturday UTC — the last
-all-tiers run of the week; Sunday/Monday runs are crypto-only). Each
+all-tiers run of the week; Sunday/Monday runs are crypto-only; the
+weekly refresh covers intraday too). Each
 tier's fetch log and `fetch-report.json` give the counts
 (`daily_paths`: incremental/full/fallback) and `full_reasons`.
 Measured 2026-12-23: per 100-symbol batch the window costs ~3.5 s
 (download + parse) vs ~11 s for 10y, and Yahoo returns ~100x fewer
 rows; on 161 production symbols the merged candles were identical to
 a full fetch except the live newest bar.
+
+Intraday archives are incremental the same way (since 2026-12-23):
+5m uses a 5d window instead of 60d and 1h a 1mo window instead of
+730d, merged into the prior `bars5m`/`bars1h` exactly as the full
+periods were. The window's first bar is dropped (a range can start
+mid-bar: APO's first 1h bar came back with a moved open and volume
+0). A symbol takes the full path (daily 10y + 60d/730d) for any daily
+reason above, or when an intraday window starts after the prior
+archive's last bar (gap, e.g. a symbol carried forward for days), ends
+before it, shares fewer than 3 bars with it, or changes an overlapping
+close by more than 0.5%. A symbol with no prior bars just merges the
+window: some (ANRO, ARDT, AS) get no 1h bars from Yahoo for 730d but
+do for 1mo. `intraday_paths` in the fetch report counts both paths.
+Measured 2026-12-23 (per 100 symbols): ~7 s for both windows vs ~35 s
+for the full periods. On 128 production symbols the incremental run
+took 57-65 s vs 138 s for the full one, and its files matched the
+full fetch except live bars and ~0.02% of older bars whose volume
+Yahoo aggregates differently per range (no older price differences).
 
 Semantic differences vs the Actions version: bucket I/O uses the
 `google-cloud-storage` client instead of `gcloud` CLI (same objects,
@@ -152,7 +172,7 @@ from one image if overrides prove awkward.
 | `TIERS` | `all` | `all` / `stocks` / `crypto` / comma list of tier names |
 | `GATE_SP500` / `GATE_EQUITIES_REST` / `GATE_CRYPTO_TOP100` / `GATE_CRYPTO_REST` | `0.98` / `0.95` / `0.65` / `0.60` | per-tier fresh-fetch gates (table above) |
 | `DAILY_ONLY` | `false` | full intraday refresh nightly, as scheduled Actions runs do today |
-| `FULL_DAILY` | `sat` | full 10y daily refetch: `true` every run, `false` never, or a UTC weekday (weekly); other runs are incremental |
+| `FULL_DAILY` | `sat` | full history refetch (daily 10y, 5m 60d, 1h 730d): `true` every run, `false` never, or a UTC weekday (weekly); other runs are incremental |
 | `SYMBOL_LIMIT` | — | pilot only, caps selected tiers in priority order; blocked from prod prefix |
 | `MIN_SUCCESS_RATE` | — | legacy: if set, overrides every tier gate |
 | `MAX_COUNT_DROP_PCT` | `10` | full runs: skip deletions if the final file count would drop more than this |

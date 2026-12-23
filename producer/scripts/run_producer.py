@@ -58,8 +58,9 @@ Environment:
   DAILY_ONLY           "true" preserves intraday archives (default
                        false = full refresh, matching the scheduled
                        Actions runs today)
-  FULL_DAILY           daily bars are incremental (1mo window merged
-                       into the previous file); "true" refetches 10y
+  FULL_DAILY           daily and intraday bars are incremental (short
+                       windows merged into the previous file); "true"
+                       refetches the full history (10y / 60d / 730d)
                        for every symbol, "false" never, a weekday
                        (default sat, UTC) does it weekly
   SYMBOL_LIMIT         optional pilot limit across selected tiers in
@@ -651,6 +652,7 @@ def refresh(bucket, script_runner, work, prefix, meta_prefix, dry_run,
             "fresh_success_rate": fresh_rate,
             "failed": report["failed"], "carried": report["carried"],
             "daily_paths": report.get("daily_paths"),
+            "intraday_paths": report.get("intraday_paths"),
             "full_reasons": report.get("full_reasons"),
             "elapsed_seconds": report.get("elapsed_seconds"),
         }
