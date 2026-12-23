@@ -20,6 +20,13 @@ has a stock split, is empty or ends before the prior file, or an
 overlapping close differs by more than CLOSE_TOLERANCE; --full-daily
 (run_producer.py: FULL_DAILY, weekly by default) sends every symbol.
 
+Intraday archives are incremental the same way (5m: 5d instead of
+60d, 1h: 1mo instead of 730d, first bar dropped as a range can start
+mid-bar), merged into the prior bars as before. A window that does
+not overlap the prior archive or changes an overlapping close sends
+the symbol to the full path, which refetches 60d/730d; so do the
+daily reasons above (a split adjusts intraday history too).
+
 Yahoo leaves the newest session's daily close blank (NaN) for hours
 after the close, which covers the 03:17 UTC run: that row was dropped,
 so files (and quotes.json, built from them) ended a session early.
@@ -48,6 +55,8 @@ MIN_BARS = 10
 MIN_PRIOR_CANDLES = 30  # fewer: refetch fully, the short history is cheap
 MIN_OVERLAP = 3  # comparable closes the window must share with the prior
 CLOSE_TOLERANCE = 0.005
+# (payload key, interval, full period, incremental window)
+INTRADAY = (("bars5m", "5m", "60d", "5d"), ("bars1h", "1h", "730d", "1mo"))
 SPARK_URL = "https://query1.finance.yahoo.com/v7/finance/spark"
 SPARK_BATCH = 20  # Yahoo's limit per call
 SPARK_TIMEOUT = 15
@@ -375,20 +384,54 @@ def daily_frames(symbols, period, actions=False):
     return frames
 
 
-def intraday(symbols):
-    """{symbol: (bars5m, bars1h)}. Downloaded only for intraday symbols:
-    all symbols on a full run, or just the ones with no prior snapshot
-    on a daily-only run (new universe members get their intraday
-    archive immediately instead of waiting for a manual full refresh).
+def intraday(symbols, short=False):
+    """{symbol: {"bars5m": [...], "bars1h": [...]}}, the incremental
+    windows when short, else the full periods. Downloaded only for
+    intraday symbols: all symbols on a full run, or just the ones with
+    no prior snapshot on a daily-only run (new universe members get
+    their intraday archive immediately instead of waiting for a manual
+    full refresh).
     """
     if not symbols:
         return {}
     yahoo = [yahoo_symbol(s) for s in symbols]
-    five = download_chunk(yahoo, "60d", "5m")
-    hourly = download_chunk(yahoo, "730d", "1h")
-    return {s: (intraday_bars(five.get(yahoo_symbol(s))),
-                intraday_bars(hourly.get(yahoo_symbol(s))))
-            for s in symbols}
+    out = {s: {} for s in symbols}
+    for key, interval, full, window in INTRADAY:
+        frames = download_chunk(yahoo, window if short else full, interval)
+        for s in symbols:
+            out[s][key] = intraday_bars(frames.get(yahoo_symbol(s)))
+    return out
+
+
+def incremental_intraday(prior_bars, bars):
+    """None when the window's bars can be merged into prior_bars as a
+    full-period fetch would be, else the reason to refetch in full."""
+    prior_bars = prior_bars if isinstance(prior_bars, list) else []
+    if not bars or not prior_bars:
+        # Nothing new, or no archive to line up with: merge as is. Some
+        # symbols (ANRO, ARDT, AS) get no 1h bars from Yahoo for 730d
+        # but do for 1mo; the weekly full refresh backfills the rest.
+        return None
+    last_old = prior_bars[-1]["time"]
+    if bars[0]["time"] > last_old:
+        return "gap"
+    if bars[-1]["time"] < last_old:
+        return "window ends before prior"
+    old_close = {}
+    for b in reversed(prior_bars):  # merge() keeps bars sorted
+        if b["time"] < bars[0]["time"]:
+            break
+        if b["time"] < last_old:
+            old_close[b["time"]] = b["close"]
+    compared = 0
+    for b in bars:
+        old = old_close.get(b["time"])
+        if old is None:
+            continue
+        if abs(b["close"] - old) > max(CLOSE_TOLERANCE * old, price_step(old)) + 1e-12:
+            return "close changed"
+        compared += 1
+    return None if compared >= MIN_OVERLAP else "no overlap"
 
 
 def fetch_single(symbol, include_intraday):
@@ -443,8 +486,9 @@ def main():
                         help="sequential fallback pass over batch misses")
     parser.add_argument("--chunk", type=int, default=CHUNK)
     parser.add_argument("--full-daily", action="store_true",
-                        help=f"fetch {FULL_PERIOD} daily history for every "
-                             f"symbol instead of a {WINDOW} incremental window")
+                        help=f"fetch the full history ({FULL_PERIOD} daily, "
+                             "60d 5m, 730d 1h) for every symbol instead of "
+                             "incremental windows")
     parser.add_argument("--report-file", default="build/fetch-report.json",
                         help="per-tier runs write build/reports/<tier>.json")
     args = parser.parse_args()
@@ -469,8 +513,8 @@ def main():
                   "also get intraday archives")
     started = time.time()
     done, carried, missing = set(), [], []
-    paths, full_reasons = Counter(), Counter()
-    full_queue, early_intraday = {}, {}
+    paths, intraday_paths, full_reasons = Counter(), Counter(), Counter()
+    full_queue = {}
     start = full_history_start()
 
     def queue_full(symbol, reason):
@@ -487,7 +531,7 @@ def main():
         time.sleep(2)
 
     if args.full_daily:
-        print(f"Full daily refresh: {FULL_PERIOD} for all {len(symbols)} symbols")
+        print(f"Full refresh: full history for all {len(symbols)} symbols")
     candidates = []
     for symbol in symbols:
         if args.full_daily:
@@ -497,12 +541,14 @@ def main():
         else:
             queue_full(symbol, "no prior file")
 
-    # Incremental pass: a WINDOW of daily bars merged into the prior file.
+    # Incremental pass: a WINDOW of daily bars (and the short intraday
+    # windows) merged into the prior file.
     chunks = chunked(candidates)
     for number, chunk in enumerate(chunks, 1):
         try:
             frames = daily_frames(chunk, WINDOW, actions=True)
-            intra = intraday([s for s in chunk if s in intraday_symbols])
+            intra = intraday([s for s in chunk if s in intraday_symbols],
+                             short=True)
         except Exception as exc:  # noqa: BLE001 - whole chunk to full pass
             print(f"window chunk {number}/{len(chunks)} batch failed: {exc}")
             for symbol in chunk:
@@ -519,31 +565,36 @@ def main():
             else:
                 daily, reason = incremental_daily(
                     prior, frames[yahoo_symbol(symbol)], start)
+            # A short window's first intraday bar can be cut off at the
+            # range start (APO 1h: open moved, volume 0); the prior has it.
+            bars = {key: b[1:] for key, b in intra.get(symbol, {}).items()}
+            for key in bars:
+                if not reason:
+                    why = incremental_intraday(prior.get(key), bars[key])
+                    reason = f"{key} {why}" if why else None
             if reason:
                 queue_full(symbol, reason)
-                if symbol in intra:
-                    early_intraday[symbol] = intra[symbol]
                 continue
-            five, hourly = intra.get(symbol, ([], []))
-            write_payload(output_dir, symbol, *daily, five, hourly, prior)
+            write_payload(output_dir, symbol, *daily, bars.get("bars5m", []),
+                          bars.get("bars1h", []), prior)
             done.add(symbol)
             paths["incremental"] += 1
+            intraday_paths["incremental"] += bool(bars)
             ok += 1
         progress("window", number, len(chunks), ok, len(chunk))
 
-    # Full pass: FULL_PERIOD for everything the window could not update,
-    # still batched.
+    # Full pass: FULL_PERIOD (and full intraday periods) for everything
+    # the windows could not update, still batched.
     queued = [s for s in symbols if s in full_queue]
     for reason, count in full_reasons.most_common():
         names = [s for s in queued if full_queue[s] == reason]
-        print(f"full {FULL_PERIOD} daily: {count} {reason}: "
+        print(f"full fetch: {count} {reason}: "
               + " ".join(names[:10]) + (" ..." if count > 10 else ""))
     chunks = chunked(queued)
     for number, chunk in enumerate(chunks, 1):
         try:
             frames = daily_frames(chunk, FULL_PERIOD)
-            intra = intraday([s for s in chunk if s in intraday_symbols
-                              and s not in early_intraday])
+            intra = intraday([s for s in chunk if s in intraday_symbols])
         except Exception as exc:  # noqa: BLE001 - whole chunk to fallback
             print(f"full chunk {number}/{len(chunks)} batch failed: {exc}")
             frames, intra = {}, {}
@@ -553,15 +604,15 @@ def main():
             if len(candles) < MIN_BARS:
                 missing.append(symbol)
                 continue
-            five, hourly = (early_intraday.pop(symbol, None)
-                            or intra.get(symbol, ([], [])))
+            bars = intra.get(symbol, {})
             prior = previous(previous_dir / f"{symbol}.json")
-            write_payload(output_dir, symbol, candles, vols, five, hourly, prior)
+            write_payload(output_dir, symbol, candles, vols,
+                          bars.get("bars5m", []), bars.get("bars1h", []), prior)
             done.add(symbol)
             paths["full"] += 1
+            intraday_paths["full"] += bool(bars)
             ok += 1
         progress("full", number, len(chunks), ok, len(chunk))
-    early_intraday.clear()
 
     if missing and args.retry_failed:
         print(f"Sequential fallback for {len(missing)} batch misses...")
@@ -575,6 +626,7 @@ def main():
                               five, hourly, prior)
                 done.add(symbol)
                 paths["fallback"] += 1
+                intraday_paths["full"] += symbol in intraday_symbols
             except Exception as exc:  # noqa: BLE001 - record and continue
                 print(f"  {symbol} FAILED: {exc}")
                 still_missing.append(symbol)
@@ -603,6 +655,8 @@ def main():
               "fresh_success_rate": fresh / len(symbols),
               "daily_paths": {key: paths[key] for key in
                               ("incremental", "full", "fallback")},
+              "intraday_paths": {key: intraday_paths[key] for key in
+                                 ("incremental", "full")},
               "full_reasons": dict(full_reasons.most_common()),
               "elapsed_seconds": round(time.time() - started)}
     report_path = Path(args.report_file)
@@ -610,7 +664,9 @@ def main():
     report_path.write_text(json.dumps(report, indent=2) + "\n")
     print(f"daily paths: {paths['incremental']} incremental ({WINDOW}), "
           f"{paths['full']} full ({FULL_PERIOD}), "
-          f"{paths['fallback']} sequential fallback")
+          f"{paths['fallback']} sequential fallback; intraday paths: "
+          f"{intraday_paths['incremental']} incremental, "
+          f"{intraday_paths['full']} full")
     print(json.dumps({k: v for k, v in report.items() if k != "failed"}))
     print(f"failed ({len(failed)}): {sorted(failed)[:50]}")
     if rate < args.min_success_rate:
