@@ -58,6 +58,10 @@ Environment:
   DAILY_ONLY           "true" preserves intraday archives (default
                        false = full refresh, matching the scheduled
                        Actions runs today)
+  FULL_DAILY           daily bars are incremental (1mo window merged
+                       into the previous file); "true" refetches 10y
+                       for every symbol, "false" never, a weekday
+                       (default sat, UTC) does it weekly
   SYMBOL_LIMIT         optional pilot limit across selected tiers in
                        priority order; publishing a limited run to
                        the production prefix is refused unless
@@ -110,6 +114,11 @@ DEFAULT_GATES = {
     "crypto_top100": 0.65,
     "crypto_rest": 0.60,
 }
+# Weekly full daily refetch (see fetch_snapshot.py): Saturday 03:17 UTC
+# is the last all-tiers run of the week; Sunday/Monday runs are
+# crypto-only, so a Sunday default would never refresh equities.
+DEFAULT_FULL_DAILY = "sat"
+WEEKDAYS = ["mon", "tue", "wed", "thu", "fri", "sat", "sun"]
 
 
 def env_bool(name, default=False):
@@ -206,6 +215,23 @@ def tier_gate(name):
     if legacy:
         return float(legacy)
     return float(os.getenv(f"GATE_{name.upper()}", DEFAULT_GATES[name]))
+
+
+def full_daily_due(raw=None, today=None):
+    """Whether this run refetches FULL_PERIOD daily history for every
+    symbol (FULL_DAILY: true / false / a UTC weekday, default sat)."""
+    raw = (os.getenv("FULL_DAILY") if raw is None else raw) or DEFAULT_FULL_DAILY
+    raw = raw.strip().lower()
+    if raw in ("1", "true", "yes"):
+        return True
+    if raw in ("0", "false", "no", "never"):
+        return False
+    if raw[:3] not in WEEKDAYS:
+        print(f"FULL_DAILY={raw!r} invalid (true, false or a weekday); "
+              f"using {DEFAULT_FULL_DAILY}")
+        raw = DEFAULT_FULL_DAILY
+    today = today or datetime.now(timezone.utc).date()
+    return WEEKDAYS.index(raw[:3]) == today.weekday()
 
 
 def apply_limit(tiers, limit):
@@ -486,13 +512,15 @@ def main(bucket=None, script_runner=None):
     dry_run = env_bool("PRODUCER_DRY_RUN")
     limit = os.getenv("SYMBOL_LIMIT") or None
     selected = select_tiers(os.getenv("TIERS"))
+    full_daily = full_daily_due()
     if limit and prefix == PROD_PREFIX and not dry_run \
             and not env_bool("ALLOW_LIMITED_PUBLISH"):
         raise SystemExit(
             "Refusing to publish a SYMBOL_LIMIT run to the production "
             "prefix; use PREFIX=charts-data-test for pilots")
     print(f"bucket=gs://{bucket_name} prefix={prefix} meta={meta_prefix} "
-          f"tiers={selected} dry_run={dry_run} limit={limit}")
+          f"tiers={selected} dry_run={dry_run} limit={limit} "
+          f"full_daily={full_daily}")
     for sub in ("build/data", "build/tier-data", "build/reports",
                 "build/tier-symbols", "previous/data", "previous-meta"):
         path = work / sub
@@ -507,14 +535,14 @@ def main(bucket=None, script_runner=None):
         lock.acquire()
     try:
         return refresh(bucket, script_runner, work, prefix, meta_prefix,
-                       dry_run, limit, selected)
+                       dry_run, limit, selected, full_daily)
     finally:
         if lock is not None:
             lock.release()
 
 
 def refresh(bucket, script_runner, work, prefix, meta_prefix, dry_run,
-            limit, selected):
+            limit, selected, full_daily=False):
     universe_note = load_universe(script_runner, work, bucket, meta_prefix)
     universe = [line.strip() for line in
                 (work / "build" / "symbols.txt").read_text().splitlines()
@@ -562,7 +590,7 @@ def refresh(bucket, script_runner, work, prefix, meta_prefix, dry_run,
     combined = {
         "generated": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "scope": {"tiers": selected, "limit": int(limit) if limit else None,
-                  "prefix": prefix},
+                  "prefix": prefix, "full_daily": full_daily},
         "requested": 0, "succeeded": 0, "fresh_succeeded": 0,
         "failed": [], "carried": [], "tiers": {},
     }
@@ -599,6 +627,8 @@ def refresh(bucket, script_runner, work, prefix, meta_prefix, dry_run,
                       "--report-file", f"build/reports/{name}.json"]
         if env_bool("DAILY_ONLY"):
             fetch_args.append("--daily-only")
+        if full_daily:
+            fetch_args.append("--full-daily")
         error = None
         try:
             script_runner("fetch_snapshot.py", *fetch_args, cwd=work)
@@ -620,6 +650,8 @@ def refresh(bucket, script_runner, work, prefix, meta_prefix, dry_run,
             "fresh_succeeded": report.get("fresh_succeeded", 0),
             "fresh_success_rate": fresh_rate,
             "failed": report["failed"], "carried": report["carried"],
+            "daily_paths": report.get("daily_paths"),
+            "full_reasons": report.get("full_reasons"),
             "elapsed_seconds": report.get("elapsed_seconds"),
         }
         if error is None and fresh_rate < gate:
