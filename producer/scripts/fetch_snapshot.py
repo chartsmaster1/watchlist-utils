@@ -8,6 +8,12 @@ the old one-ticker-at-a-time loop would take hours and invite Yahoo
 scheduled daily-only refresh to ~10 minutes. Symbols missing from a
 batch get one sequential fallback attempt, then carry forward their
 last good snapshot if one exists.
+
+Yahoo leaves the newest session's daily close blank (NaN) for hours
+after the close, which covers the 03:17 UTC run: that row was dropped,
+so files (and quotes.json, built from them) ended a session early.
+Such a close is filled from Yahoo's spark metadata (regularMarketPrice,
+the official close), see fill_blank_closes().
 """
 import argparse
 import json
@@ -17,11 +23,17 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 import pandas as pd
+import requests
 import yfinance as yf
 
 ALIASES = {"BF.B": "BF-B", "BRK.B": "BRK-B", "SQ": "XYZ"}
 UP, DOWN = "rgba(38,166,154,0.5)", "rgba(239,83,80,0.5)"
 CHUNK = 100
+SPARK_URL = "https://query1.finance.yahoo.com/v7/finance/spark"
+SPARK_BATCH = 20  # Yahoo's limit per call
+SPARK_TIMEOUT = 15
+USER_AGENT = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+              "(KHTML, like Gecko) Chrome/131.0 Safari/537.36")
 
 
 def yahoo_symbol(symbol):
@@ -133,6 +145,108 @@ def previous(path):
         return {}
 
 
+def positive(value):
+    try:
+        value = float(value)
+    except (TypeError, ValueError):
+        return None
+    return value if 0 < value < float("inf") else None  # NaN fails both
+
+
+def blank_last_close(frame):
+    """Position of the newest traded row when its Close is blank, else
+    None. A batch's index is the union of its symbols' sessions, so rows
+    after a symbol's newest session are all NaN: skipped."""
+    if frame is None or frame.empty:
+        return None
+    try:
+        columns = [c[0] if isinstance(c, tuple) else c for c in frame.columns]
+        values = {name: frame.iloc[:, columns.index(name)].to_numpy(dtype=float)
+                  for name in ("Open", "High", "Low", "Close")}
+    except Exception:
+        return None
+    for pos in range(len(frame) - 1, -1, -1):
+        if any(positive(values[name][pos]) for name in values):
+            return None if positive(values["Close"][pos]) else pos
+    return None
+
+
+def spark_meta(yahoo_symbols):
+    """{yahoo_symbol: meta} from Yahoo's spark endpoint, 20 symbols a
+    call. A failed call only leaves its symbols out (their blank row is
+    dropped, as before)."""
+    metas = {}
+    for start in range(0, len(yahoo_symbols), SPARK_BATCH):
+        chunk = yahoo_symbols[start:start + SPARK_BATCH]
+        try:
+            resp = requests.get(
+                SPARK_URL,
+                params={"symbols": ",".join(chunk), "range": "1d", "interval": "1d"},
+                headers={"User-Agent": USER_AGENT, "Accept": "application/json"},
+                timeout=SPARK_TIMEOUT)
+            resp.raise_for_status()
+            results = (resp.json().get("spark") or {}).get("result") or []
+        except Exception as exc:  # noqa: BLE001 - these symbols keep the old behaviour
+            print(f"spark meta failed for {chunk[0]}.. ({len(chunk)}): {exc}")
+            continue
+        for item in results:
+            response = (item.get("response") or [None])[0] or {}
+            if isinstance(response.get("meta"), dict):
+                metas[item.get("symbol")] = response["meta"]
+    return metas
+
+
+def fill_last_close(frame, pos, meta):
+    """A copy of frame with row pos's blank close filled from spark meta
+    when meta's regularMarketTime falls on that row's date (exchange
+    time); else frame itself."""
+    if not isinstance(meta, dict):
+        return frame
+    price = positive(meta.get("regularMarketPrice"))
+    at = meta.get("regularMarketTime")
+    if not price or not isinstance(at, (int, float)):
+        return frame
+    offset = meta.get("gmtoffset") if isinstance(meta.get("gmtoffset"), (int, float)) else 0
+    session = datetime.fromtimestamp(at + offset, timezone.utc).strftime("%Y-%m-%d")
+    if pd.Timestamp(frame.index[pos]).strftime("%Y-%m-%d") != session:
+        return frame
+    frame = frame.copy()
+    frame.columns = [c[0] if isinstance(c, tuple) else c for c in frame.columns]
+    row = frame.iloc[pos]
+    pick = lambda fn, *values: fn(v for v in map(positive, values) if v)
+    fills = {
+        "Close": price,
+        "Open": positive(row.get("Open")) or price,
+        "High": pick(max, row.get("High"), meta.get("regularMarketDayHigh"), price),
+        "Low": pick(min, row.get("Low"), meta.get("regularMarketDayLow"), price),
+    }
+    for name, value in fills.items():
+        if name in frame.columns:
+            frame.iat[pos, frame.columns.get_loc(name)] = value
+    return frame
+
+
+def fill_blank_closes(frames):
+    """Fill blank newest daily closes in {yahoo_symbol: frame} in place;
+    returns how many were filled."""
+    blanks = {}
+    for key, frame in frames.items():
+        pos = blank_last_close(frame)
+        if pos is not None:
+            blanks[key] = pos
+    if not blanks:
+        return 0
+    metas = spark_meta(sorted(blanks))
+    filled = 0
+    for key, pos in blanks.items():
+        frame = fill_last_close(frames[key], pos, metas.get(key))
+        if frame is not frames[key]:
+            frames[key] = frame
+            filled += 1
+    print(f"blank newest daily close: {filled}/{len(blanks)} filled from spark meta")
+    return filled
+
+
 def download_chunk(yahoo_symbols, period, interval):
     """One batched download; returns {yahoo_symbol: frame}. Retries once."""
     last_exc = None
@@ -164,6 +278,7 @@ def fetch_chunk(symbols, intraday_symbols):
     """
     yahoo = [yahoo_symbol(s) for s in symbols]
     daily = download_chunk(yahoo, "10y", "1d")
+    fill_blank_closes(daily)
     intra = [yahoo_symbol(s) for s in symbols if s in intraday_symbols]
     five = download_chunk(intra, "60d", "5m") if intra else {}
     hourly = download_chunk(intra, "730d", "1h") if intra else {}
@@ -182,8 +297,10 @@ def fetch_chunk(symbols, intraday_symbols):
 def fetch_single(symbol, include_intraday):
     """Sequential fallback for symbols a batch missed."""
     ticker = yf.Ticker(yahoo_symbol(symbol))
-    candles, vols = daily_bars(ticker.history(
-        period="10y", interval="1d", auto_adjust=False))
+    frames = {yahoo_symbol(symbol): ticker.history(
+        period="10y", interval="1d", auto_adjust=False)}
+    fill_blank_closes(frames)
+    candles, vols = daily_bars(frames[yahoo_symbol(symbol)])
     if len(candles) < 10:
         raise RuntimeError(f"too few daily bars ({len(candles)})")
     five = hourly = []

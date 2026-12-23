@@ -50,7 +50,11 @@ Run steps (`scripts/run_producer.py`, the job entrypoint):
    (batched `yf.download`, daily 10y / 5m 60d / 1h 730d, 100
    symbols/chunk, sequential fallback), then the tier's fresh-fetch
    gate, validation of the tier's files (and SPY/AAPL freshness for
-   sp500). Pass → move the tier's files into the snapshot (moved,
+   sp500). At 03:17 UTC Yahoo still has the newest session's daily
+   close blank (NaN); `fetch_snapshot.py` fills it from Yahoo's spark
+   metadata (`regularMarketPrice`, the official close; one call per
+   20 such symbols), else that day was dropped and the files and
+   `quotes.json` ended a session early. Pass → move the tier's files into the snapshot (moved,
    not copied, so `/tmp` holds ~2 snapshots, not 3), fold into the
    meta index, publish the tier's changed files + regenerated
    `quotes.json`, then meta (`manifest.json`, combined
