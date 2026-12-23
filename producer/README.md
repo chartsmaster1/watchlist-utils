@@ -14,8 +14,8 @@ runs it**: no GitHub Actions, no secrets or Google identity in GitHub.
 ## Architecture
 
 ```
-merge to main (producer/**)     weekday 03:17 UTC: TIERS=all
-        │                       weekend 03:17 UTC: TIERS=crypto
+merge to main (producer/**)     Tue-Sat 03:17 UTC: TIERS=all
+        │                       Sun-Mon 03:17 UTC: TIERS=crypto
         ▼                                    │
 Cloud Build trigger ──► image ──► Cloud Run Job ◄── Cloud Scheduler x2
  (build SA)            Artifact    (runtime SA:      (scheduler SA:
@@ -47,8 +47,8 @@ Run steps (`scripts/run_producer.py`, the job entrypoint):
    previous meta files — verified against the bucket listing — or
    built by one scan if meta is absent/mismatched (first pilot).
 3. Per tier, in priority order: `fetch_snapshot.py --retry-failed`
-   (batched `yf.download`, daily 10y / 5m 60d / 1h 730d, 100
-   symbols/chunk, sequential fallback), then the tier's fresh-fetch
+   (batched `yf.download`, daily incremental 1mo / 5m 60d / 1h 730d,
+   100 symbols/chunk, sequential fallback — daily bars below), then the tier's fresh-fetch
    gate, validation of the tier's files (and SPY/AAPL freshness for
    sp500). At 03:17 UTC Yahoo still has the newest session's daily
    close blank (NaN); `fetch_snapshot.py` fills it from Yahoo's spark
@@ -77,6 +77,30 @@ by rescanning the whole ~4.6 GB snapshot per tier — the old
 times a night. It remains as a standalone checker; the entrypoint
 imports its per-file validator. After each tier publish, bucket
 `manifest.json`/`quotes.json` match bucket contents exactly.
+
+Daily bars are fetched incrementally (since 2026-12-23; before that
+every run downloaded 10 years for every symbol). A symbol with a
+usable previous file (≥ 30 candles) gets a batched 1mo window
+(`actions=True`, which only keeps the split/dividend columns Yahoo
+already sends) that replaces its candles/vols from the window's first
+date on; older candles are kept, trimmed to the same 10-year start a
+full fetch returns. Yahoo's daily history is split-adjusted even with
+`auto_adjust=False`, so appending across a split or a revision would
+leave a price cliff. A symbol is queued for the full 10y fetch
+(batched after the incremental pass) when it has no or too few prior
+candles, its window has a stock split, is empty or ends before the
+prior file, shares fewer than 3 closes with it, or an overlapping
+close differs by more than 0.5% (one rounding step for sub-dollar
+prices). The prior's newest bar is never compared (it may be a
+partial session) and is always overwritten. Every symbol is refetched
+in full weekly (`FULL_DAILY`, default Saturday UTC — the last
+all-tiers run of the week; Sunday/Monday runs are crypto-only). Each
+tier's fetch log and `fetch-report.json` give the counts
+(`daily_paths`: incremental/full/fallback) and `full_reasons`.
+Measured 2026-12-23: per 100-symbol batch the window costs ~3.5 s
+(download + parse) vs ~11 s for 10y, and Yahoo returns ~100x fewer
+rows; on 161 production symbols the merged candles were identical to
+a full fetch except the live newest bar.
 
 Semantic differences vs the Actions version: bucket I/O uses the
 `google-cloud-storage` client instead of `gcloud` CLI (same objects,
@@ -112,8 +136,8 @@ recalibrate after the pilot's Google-IP run gives a second data
 point, and revisit if the known-no-data set shrinks (second source).
 
 Scheduler design: two Cloud Scheduler jobs against the same Cloud
-Run Job — weekdays 03:17 UTC `TIERS=all`, weekends 03:17 UTC
-`TIERS=crypto` (crypto trades 24/7; before this its stored history
+Run Job — Tue–Sat 03:17 UTC `TIERS=all` (after the Mon–Fri sessions),
+Sun–Mon 03:17 UTC `TIERS=crypto` (crypto trades 24/7; before this its stored history
 aged from Friday night to Monday night). The job's env is set per
 execution via scheduler job overrides, or run two job definitions
 from one image if overrides prove awkward.
@@ -128,6 +152,7 @@ from one image if overrides prove awkward.
 | `TIERS` | `all` | `all` / `stocks` / `crypto` / comma list of tier names |
 | `GATE_SP500` / `GATE_EQUITIES_REST` / `GATE_CRYPTO_TOP100` / `GATE_CRYPTO_REST` | `0.98` / `0.95` / `0.65` / `0.60` | per-tier fresh-fetch gates (table above) |
 | `DAILY_ONLY` | `false` | full intraday refresh nightly, as scheduled Actions runs do today |
+| `FULL_DAILY` | `sat` | full 10y daily refetch: `true` every run, `false` never, or a UTC weekday (weekly); other runs are incremental |
 | `SYMBOL_LIMIT` | — | pilot only, caps selected tiers in priority order; blocked from prod prefix |
 | `MIN_SUCCESS_RATE` | — | legacy: if set, overrides every tier gate |
 | `MAX_COUNT_DROP_PCT` | `10` | full runs: skip deletions if the final file count would drop more than this |
@@ -142,8 +167,8 @@ memory-backed unless an ephemeral disk volume is attached; previous
 snapshot ~4.6 GB + new snapshot ~4.6 GB + pandas; task timeout 2 h,
 max retries 0 (a failed night should alert — the alert policy is not
 set up yet, see ../docs/github-and-gcp-settings.md; retrying doubles Yahoo load),
-parallelism 1. Schedulers: `17 3 * * 1-5` UTC `TIERS=all` plus
-`17 3 * * 0,6` UTC `TIERS=crypto`.
+parallelism 1. Schedulers: `17 3 * * 2-6` UTC `TIERS=all` plus
+`17 3 * * 0,1` UTC `TIERS=crypto`.
 
 ## Identities (least privilege, all in GCP)
 
