@@ -205,7 +205,9 @@ parallelism 1. Schedulers: `17 3 * * 2-6` UTC `TIERS=all` plus
   if possible, else `roles/run.developer`); `iam.serviceAccounts.actAs`
   on the runtime SA only; `logging.logWriter`.
 - Bucket: enable **versioning** with a lifecycle rule deleting
-  noncurrent versions after ~30 days, so a bad publish is recoverable.
+  noncurrent versions after 7 days, so a bad publish is recoverable for a
+  week. (Was ~30 days until 2026-12-29; each nightly run rewrites ~3,600
+  files, so 30 days kept ~36 GiB of old versions.)
 
 ## Pilot procedure (before cutover)
 

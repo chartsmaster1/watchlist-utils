@@ -131,7 +131,8 @@ deliberately failing setting (for example `TIERS=crypto` with
 These are documented in the README but not yet confirmed as configured:
 
 - Bucket versioning plus a lifecycle rule deleting noncurrent versions
-  after about 30 days.
+  after 7 days. **Confirmed configured 2026-12-29** (shortened from 30
+  days).
 - Job sizing: 4 vCPU and 16 GiB. The work directory holds about 2
   snapshots (~9 GB) now that tier files are moved, not copied.
 - Least-privilege service accounts for runtime, scheduler and Cloud
