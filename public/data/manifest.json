@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-21T16:01:06Z",
+  "generatedAt": "2027-01-01T15:10:42Z",
   "datasets": [
     {
       "file": "acwi.json",
-      "rows": 2181
+      "rows": 2141
     },
     {
       "file": "arkf.json",
@@ -51,11 +51,11 @@
     },
     {
       "file": "efa.json",
-      "rows": 658
+      "rows": 643
     },
     {
       "file": "etfgrouped.json",
-      "rows": 194
+      "rows": 195
     },
     {
       "file": "etfs_market_cap.json",
@@ -67,7 +67,7 @@
     },
     {
       "file": "icln.json",
-      "rows": 100
+      "rows": 98
     },
     {
       "file": "iyr.json",
@@ -111,7 +111,7 @@
     },
     {
       "file": "spsm.json",
-      "rows": 602
+      "rows": 603
     },
     {
       "file": "spy.json",
@@ -123,7 +123,7 @@
     },
     {
       "file": "stocks.json",
-      "rows": 11083
+      "rows": 11084
     },
     {
       "file": "top100_us.json",

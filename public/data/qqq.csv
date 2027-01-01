@@ -1,102 +1,102 @@
 ﻿Rank,Name,Ticker,MarketCap,Sector,Weight
-1,NVIDIA Corp.,NVDA,3439063203840,Information Technology,8.35
-2,Apple Inc.,AAPL,4946754797568,Information Technology,7.37
-3,Microsoft Corp.,MSFT,3443340607488,Information Technology,5.78
-4,"Micron Technology, Inc.",MU,900368957440,Information Technology,5.04
-5,"Advanced Micro Devices, Inc.",AMD,826258423808,Information Technology,4.18
-6,"Amazon.com, Inc.",AMZN,2901272952832,Consumer Discretionary,4.08
-7,"Meta Platforms, Inc.",META,1866797285376,Communication Services,3.27
-8,Alphabet Inc.,GOOGL,3591446200320,Communication Services,3.06
-9,Alphabet Inc.,GOOG,3591446200320,Communication Services,2.86
-10,"Tesla, Inc.",TSLA,1565766451200,Consumer Discretionary,2.83
-11,Space Exploration Technologies Corp.,SPCX,2062284619776,Communication Services,2.71
-12,Intel Corp.,INTC,304709468160,Information Technology,2.64
-13,Broadcom Inc.,AVGO,1884384919552,Information Technology,2.53
-14,Walmart Inc.,WMT,953858916352,Consumer Staples,2.12
-15,Palantir Technologies Inc.,PLTR,496187834368,Information Technology,1.80
-16,"Cisco Systems, Inc.",CSCO,515593371648,Information Technology,1.78
-17,Lam Research Corp.,LRCX,235868471296,Information Technology,1.72
-18,"Applied Materials, Inc.",AMAT,247221010432,Information Technology,1.70
-19,Costco Wholesale Corp.,COST,456245477376,Consumer Staples,1.69
-20,"Palo Alto Networks, Inc.",PANW,397429669888,Information Technology,1.36
-21,"Netflix, Inc.",NFLX,259581394944,Communication Services,1.21
-22,"CrowdStrike Holdings, Inc.",CRWD,261750898688,Information Technology,1.13
-23,Texas Instruments Inc.,TXN,270599372800,Information Technology,1.07
-24,Sandisk Corp.,SNDK,101026693120,Information Technology,1.07
-25,KLA Corp.,KLAC,188903489536,Information Technology,1.07
-26,"Marvell Technology, Inc.",MRVL,154866532352,Information Technology,0.97
-27,Amgen Inc.,AMGN,255402180608,Health Care,0.95
-28,Linde PLC,LIN,228098080768,Materials,0.92
-29,Seagate Technology Holdings PLC,STX,138934960128,Information Technology,0.88
-30,QUALCOMM Inc.,QCOM,174442102784,Information Technology,0.81
-31,"Analog Devices, Inc.",ADI,175906586624,Information Technology,0.80
-32,"Gilead Sciences, Inc.",GILD,193492811776,Health Care,0.77
-33,Shopify Inc.,SHOP,216766103552,Information Technology,0.75
-34,"T-Mobile US, Inc.",TMUS,178932318208,Communication Services,0.73
-35,"PepsiCo, Inc.",PEP,186770472960,Consumer Staples,0.72
-36,ASML Holding N.V.,ASML,537661603840,Information Technology,0.71
-37,Western Digital Corp.,WDC,136118870016,Information Technology,0.69
-38,"Intuitive Surgical, Inc.",ISRG,148117389312,Health Care,0.60
-39,Vertex Pharmaceuticals Inc.,VRTX,134022545408,Health Care,0.55
-40,"Fortinet, Inc.",FTNT,141152436224,Information Technology,0.55
-41,ARM Holdings PLC,ARM,207965208576,Information Technology,0.53
-42,Booking Holdings Inc.,BKNG,113035157504,Consumer Discretionary,0.51
-43,Starbucks Corp.,SBUX,118524788736,Consumer Discretionary,0.45
-44,"Automatic Data Processing, Inc.",ADP,121378660352,Industrials,0.43
-45,Adobe Inc.,ADBE,79544696832,Information Technology,0.40
-46,"Marriott International, Inc.",MAR,104091009024,Consumer Discretionary,0.39
-47,"Datadog, Inc.",DDOG,73699622912,Information Technology,0.38
-48,"Cadence Design Systems, Inc.",CDNS,88446763008,Information Technology,0.38
-49,Constellation Energy Corp.,CEG,99392692224,Utilities,0.38
-50,AppLovin Corp.,APP,164467032064,Communication Services,0.37
-51,"MercadoLibre, Inc.",MELI,74422902784,Consumer Discretionary,0.37
-52,CSX Corp.,CSX,88390950912,Industrials,0.36
-53,Lumentum Holdings Inc.,LITE,61809803264,Information Technology,0.36
-54,"Synopsys, Inc.",SNPS,91399503872,Information Technology,0.35
-55,Monster Beverage Corp.,MNST,85699870720,Consumer Staples,0.34
+1,NVIDIA Corp.,NVDA,3236400201728,Information Technology,8.35
+2,Apple Inc.,AAPL,4902140510208,Information Technology,7.37
+3,Microsoft Corp.,MSFT,3396072898560,Information Technology,5.78
+4,"Micron Technology, Inc.",MU,768879427584,Information Technology,5.04
+5,"Advanced Micro Devices, Inc.",AMD,771872915456,Information Technology,4.18
+6,"Amazon.com, Inc.",AMZN,2919763279872,Consumer Discretionary,4.08
+7,"Meta Platforms, Inc.",META,1797369888768,Communication Services,3.27
+8,Alphabet Inc.,GOOGL,3413797765120,Communication Services,3.06
+9,Alphabet Inc.,GOOG,3413797765120,Communication Services,2.86
+10,"Tesla, Inc.",TSLA,1541536088064,Consumer Discretionary,2.83
+11,Space Exploration Technologies Corp.,SPCX,2068939276288,Communication Services,2.71
+12,Intel Corp.,INTC,295088783360,Information Technology,2.64
+13,Broadcom Inc.,AVGO,1850681327616,Information Technology,2.53
+14,Walmart Inc.,WMT,975634694144,Consumer Staples,2.12
+15,Palantir Technologies Inc.,PLTR,507295596544,Information Technology,1.80
+16,"Cisco Systems, Inc.",CSCO,529510203392,Information Technology,1.78
+17,Lam Research Corp.,LRCX,215219650560,Information Technology,1.72
+18,"Applied Materials, Inc.",AMAT,225307377664,Information Technology,1.70
+19,Costco Wholesale Corp.,COST,466569887744,Consumer Staples,1.69
+20,"Palo Alto Networks, Inc.",PANW,422133563392,Information Technology,1.36
+21,"Netflix, Inc.",NFLX,255988367360,Communication Services,1.21
+22,"CrowdStrike Holdings, Inc.",CRWD,277817917440,Information Technology,1.13
+23,Texas Instruments Inc.,TXN,259163521024,Information Technology,1.07
+24,Sandisk Corp.,SNDK,95356633088,Information Technology,1.07
+25,KLA Corp.,KLAC,174909685760,Information Technology,1.07
+26,"Marvell Technology, Inc.",MRVL,139875368960,Information Technology,0.97
+27,Amgen Inc.,AMGN,254406885376,Health Care,0.95
+28,Linde PLC,LIN,229137891328,Materials,0.92
+29,Seagate Technology Holdings PLC,STX,137720594432,Information Technology,0.88
+30,QUALCOMM Inc.,QCOM,169359605760,Information Technology,0.81
+31,"Analog Devices, Inc.",ADI,169187737600,Information Technology,0.80
+32,"Gilead Sciences, Inc.",GILD,203217059840,Health Care,0.77
+33,Shopify Inc.,SHOP,221423304704,Information Technology,0.75
+34,"T-Mobile US, Inc.",TMUS,178821103616,Communication Services,0.73
+35,"PepsiCo, Inc.",PEP,189775314944,Consumer Staples,0.72
+36,ASML Holding N.V.,ASML,521967403008,Information Technology,0.71
+37,Western Digital Corp.,WDC,129534558208,Information Technology,0.69
+38,"Intuitive Surgical, Inc.",ISRG,149209317376,Health Care,0.60
+39,Vertex Pharmaceuticals Inc.,VRTX,129940602880,Health Care,0.55
+40,"Fortinet, Inc.",FTNT,156985425920,Information Technology,0.55
+41,ARM Holdings PLC,ARM,183569203200,Information Technology,0.53
+42,Booking Holdings Inc.,BKNG,108082102272,Consumer Discretionary,0.51
+43,Starbucks Corp.,SBUX,120519966720,Consumer Discretionary,0.45
+44,"Automatic Data Processing, Inc.",ADP,125438754816,Industrials,0.43
+45,Adobe Inc.,ADBE,78696235008,Information Technology,0.40
+46,"Marriott International, Inc.",MAR,102952837120,Consumer Discretionary,0.39
+47,"Datadog, Inc.",DDOG,72472068096,Information Technology,0.38
+48,"Cadence Design Systems, Inc.",CDNS,73585704960,Information Technology,0.38
+49,Constellation Energy Corp.,CEG,93949796352,Utilities,0.38
+50,AppLovin Corp.,APP,163421306880,Communication Services,0.37
+51,"MercadoLibre, Inc.",MELI,74972962816,Consumer Discretionary,0.37
+52,CSX Corp.,CSX,90603028480,Industrials,0.36
+53,Lumentum Holdings Inc.,LITE,54904274944,Information Technology,0.36
+54,"Synopsys, Inc.",SNPS,77118324736,Information Technology,0.35
+55,Monster Beverage Corp.,MNST,85836898304,Consumer Staples,0.34
 56,"Warner Bros. Discovery, Inc.",WBD,,,0.33
-57,Cintas Corp.,CTAS,89287753728,Industrials,0.33
-58,Comcast Corp.,CMCSA,94136819712,Communication Services,0.32
-59,Intuit Inc.,INTU,73932136448,Information Technology,0.32
-60,"Regeneron Pharmaceuticals, Inc.",REGN,106845077504,Health Care,0.32
-61,"DoorDash, Inc.",DASH,76644720640,Consumer Discretionary,0.31
-62,"Mondelez International, Inc.",MDLZ,79279456256,Consumer Staples,0.31
-63,"Ross Stores, Inc.",ROST,62736928768,Consumer Discretionary,0.31
-64,"O'Reilly Automotive, Inc.",ORLY,69196750848,Consumer Discretionary,0.29
-65,"Monolithic Power Systems, Inc.",MPWR,73512394752,Information Technology,0.28
-66,"Airbnb, Inc.",ABNB,110782210048,Consumer Discretionary,0.28
-67,Honeywell International Inc.,HON,72729083904,Industrials,0.28
-68,"American Electric Power Co., Inc.",AEP,67395751936,Utilities,0.27
-69,"Teradyne, Inc.",TER,37386412032,Information Technology,0.26
-70,"Astera Labs, Inc.",ALAB,38754430976,Information Technology,0.26
-71,NXP Semiconductors N.V.,NXPI,67582971904,Information Technology,0.25
-72,Fastenal Co.,FAST,58982768640,Industrials,0.24
-73,PACCAR Inc.,PCAR,54477508608,Industrials,0.24
-74,Nebius Group N.V.,NBIS,29392754688,Information Technology,0.24
-75,Baker Hughes Co.,BKR,47916036096,Energy,0.23
-76,Strategy Inc.,MSTR,25937573888,Information Technology,0.23
-77,PDD Holdings Inc.,PDD,125422575616,Information Technology,0.22
-78,"Diamondback Energy, Inc.",FANG,48067117056,Energy,0.22
-79,Honeywell Aerospace Inc.,HONA,54589079552,Industrials,0.21
-80,Coca-Cola Europacific Partners PLC,CCEP,49845088256,Consumer Staples,0.19
-81,"PayPal Holdings, Inc.",PYPL,45939556352,Financials,0.19
-82,Microchip Technology Inc.,MCHP,34601738240,Information Technology,0.18
-83,"Autodesk, Inc.",ADSK,46920638464,Information Technology,0.18
-84,Xcel Energy Inc.,XEL,49963503616,Utilities,0.18
-85,Keurig Dr Pepper Inc.,KDP,46982807552,Consumer Staples,0.17
-86,Exelon Corp.,EXC,44743757824,Utilities,0.17
-87,"IDEXX Laboratories, Inc.",IDXX,56763936768,Health Care,0.17
+57,Cintas Corp.,CTAS,89631342592,Industrials,0.33
+58,Comcast Corp.,CMCSA,96853696512,Communication Services,0.32
+59,Intuit Inc.,INTU,72451440640,Information Technology,0.32
+60,"Regeneron Pharmaceuticals, Inc.",REGN,106213015552,Health Care,0.32
+61,"DoorDash, Inc.",DASH,75546058752,Consumer Discretionary,0.31
+62,"Mondelez International, Inc.",MDLZ,79481987072,Consumer Staples,0.31
+63,"Ross Stores, Inc.",ROST,62173999104,Consumer Discretionary,0.31
+64,"O'Reilly Automotive, Inc.",ORLY,71117660160,Consumer Discretionary,0.29
+65,"Monolithic Power Systems, Inc.",MPWR,67469062144,Information Technology,0.28
+66,"Airbnb, Inc.",ABNB,106279788544,Consumer Discretionary,0.28
+67,Honeywell International Inc.,HON,72126070784,Industrials,0.28
+68,"American Electric Power Co., Inc.",AEP,67396022272,Utilities,0.27
+69,"Teradyne, Inc.",TER,33605853184,Information Technology,0.26
+70,"Astera Labs, Inc.",ALAB,33739931648,Information Technology,0.26
+71,NXP Semiconductors N.V.,NXPI,65982431232,Information Technology,0.25
+72,Fastenal Co.,FAST,58317336576,Industrials,0.24
+73,PACCAR Inc.,PCAR,55304122368,Industrials,0.24
+74,Nebius Group N.V.,NBIS,25172033536,Information Technology,0.24
+75,Baker Hughes Co.,BKR,47498944512,Energy,0.23
+76,Strategy Inc.,MSTR,28236273664,Information Technology,0.23
+77,PDD Holdings Inc.,PDD,123095334912,Information Technology,0.22
+78,"Diamondback Energy, Inc.",FANG,51409375232,Energy,0.22
+79,Honeywell Aerospace Inc.,HONA,52880912384,Industrials,0.21
+80,Coca-Cola Europacific Partners PLC,CCEP,50019516416,Consumer Staples,0.19
+81,"PayPal Holdings, Inc.",PYPL,45254262784,Financials,0.19
+82,Microchip Technology Inc.,MCHP,35396304896,Information Technology,0.18
+83,"Autodesk, Inc.",ADSK,45437599744,Information Technology,0.18
+84,Xcel Energy Inc.,XEL,50425655296,Utilities,0.18
+85,Keurig Dr Pepper Inc.,KDP,47125569536,Consumer Staples,0.17
+86,Exelon Corp.,EXC,44676489216,Utilities,0.17
+87,"IDEXX Laboratories, Inc.",IDXX,56869502976,Health Care,0.17
 88,Ferrovial N.V.,FER,,Industrials,0.17
-89,"CoreWeave, Inc.",CRWV,30459469824,Information Technology,0.17
-90,Rocket Lab Corp.,RKLB,41535844352,Industrials,0.17
-91,"Take-Two Interactive Software, Inc.",TTWO,40460578816,Communication Services,0.16
-92,"Workday, Inc.",WDAY,39755517952,Information Technology,0.16
-93,"Paychex, Inc.",PAYX,38153986048,Industrials,0.15
-94,Thomson Reuters Corp.,TRI,43055472640,Information Technology,0.15
-95,"Old Dominion Freight Line, Inc.",ODFL,34810437632,Industrials,0.15
-96,"Axon Enterprise, Inc.",AXON,36778676224,Industrials,0.14
-97,"Roper Technologies, Inc.",ROP,45176459264,Information Technology,0.14
-98,"Alnylam Pharmaceuticals, Inc.",ALNY,23569666048,Health Care,0.14
-99,"DexCom, Inc.",DXCM,30313449472,Health Care,0.14
-100,GE HealthCare Technologies Inc.,GEHC,35510906880,Health Care,0.12
-101,"Copart, Inc.",CPRT,28719241216,Industrials,0.11
+89,"CoreWeave, Inc.",CRWV,29040392192,Information Technology,0.17
+90,Rocket Lab Corp.,RKLB,34960904192,Industrials,0.17
+91,"Take-Two Interactive Software, Inc.",TTWO,38350684160,Communication Services,0.16
+92,"Workday, Inc.",WDAY,39850721280,Information Technology,0.16
+93,"Paychex, Inc.",PAYX,40539054080,Industrials,0.15
+94,Thomson Reuters Corp.,TRI,43844366336,Information Technology,0.15
+95,"Old Dominion Freight Line, Inc.",ODFL,34738327552,Industrials,0.15
+96,"Axon Enterprise, Inc.",AXON,34452549632,Industrials,0.14
+97,"Roper Technologies, Inc.",ROP,44800118784,Information Technology,0.14
+98,"Alnylam Pharmaceuticals, Inc.",ALNY,22847072256,Health Care,0.14
+99,"DexCom, Inc.",DXCM,30544680960,Health Care,0.14
+100,GE HealthCare Technologies Inc.,GEHC,35750539264,Health Care,0.12
+101,"Copart, Inc.",CPRT,29595865088,Industrials,0.11

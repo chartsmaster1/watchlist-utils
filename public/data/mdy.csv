@@ -1,401 +1,401 @@
 ﻿Rank,Name,Ticker,MarketCap,Sector,Weight
-1,ATI Inc,ATI,29250777088,Industrials,0.86
-2,Lattice Semiconductor Corporation,LSCC,26103394304,Information Technology,0.79
-3,Entegris Inc.,ENTG,23529672704,Information Technology,0.73
-4,United Therapeutics Corporation,UTHR,24216375296,Health Care,0.72
-5,Tenet Healthcare Corporation,THC,23768557568,Health Care,0.72
-6,TechnipFMC plc,FTI,23773270016,Energy,0.72
-7,US Foods Holding Corp.,USFD,23588184064,Consumer Staples,0.71
-8,Roivant Sciences Ltd.,ROIV,30123642880,Health Care,0.68
-9,XPO Inc.,XPO,21890856960,Industrials,0.65
-10,Royal Gold Inc.,RGLD,21572352000,Materials,0.65
-11,Woodward Inc.,WWD,21692377088,Industrials,0.64
-12,Reliance Inc.,RS,20541816832,Materials,0.62
-13,ITT Inc.,ITT,20381308928,Industrials,0.61
-14,TD SYNNEX Corporation,SNX,19510388736,Information Technology,0.59
-15,nVent Electric plc,NVT,19643860992,Industrials,0.58
-16,MACOM Technology Solutions Holdings Inc.,MTSI,19837681664,Information Technology,0.57
-17,Talen Energy Corp,TLN,18257874944,Utilities,0.55
-18,Curtiss-Wright Corporation,CW,18615648256,Industrials,0.54
-19,Performance Food Group Co,PFGC,17562994688,Consumer Staples,0.53
-20,APi Group Corporation,APG,19413049344,Industrials,0.52
-21,Toast Inc. Class A,TOST,19602941952,Information Technology,0.51
-22,Exelixis Inc.,EXEL,16645201920,Health Care,0.51
-23,RB Global Inc.,RBA,16458414080,Industrials,0.50
-24,RBC Bearings Incorporated,RBC,16789983232,Industrials,0.50
-25,Permian Resources Corporation Class A,PR,16816452608,Energy,0.49
-26,Neurocrine Biosciences Inc.,NBIX,16659575808,Health Care,0.49
-27,Reinsurance Group of America Incorporated,RGA,15992448000,Financials,0.48
-28,CACI International Inc Class A,CACI,16044275712,Industrials,0.48
-29,Jones Lang LaSalle Incorporated,JLL,15843186688,Real Estate,0.47
-30,Carlisle Companies Incorporated,CSL,15304084480,Industrials,0.47
-31,Glaukos Corp,GKOS,16133516288,,0.47
-32,Aramark,ARMK,15897757696,Consumer Discretionary,0.47
-33,WESCO International Inc.,WCC,15653189632,Industrials,0.47
-34,East West Bancorp Inc.,EWBC,15592793088,Financials,0.47
-35,Jazz Pharmaceuticals Public Limited Company,JAZZ,15525085184,Health Care,0.46
-36,Carpenter Technology Corporation,CRS,15986794496,Materials,0.46
-37,DocuSign Inc.,DOCU,14793479168,Information Technology,0.46
-38,Ovintiv Inc,OVV,15147073536,Energy,0.46
-39,Dynatrace Inc.,DT,14756101120,Information Technology,0.45
-40,W. P. Carey Inc.,WPC,14598717440,Real Estate,0.43
-41,Omega Healthcare Investors Inc.,OHI,15281483776,Real Estate,0.43
-42,MKS Inc.,MKSI,13875720192,Information Technology,0.43
-43,Sun Communities Inc.,SUI,14689442816,Real Estate,0.43
-44,Clean Harbors Inc.,CLH,15055950848,Industrials,0.43
-45,Burlington Stores Inc.,BURL,13784909824,Consumer Discretionary,0.42
-46,Medpace Holdings Inc.,MEDP,17995864064,Health Care,0.42
-47,Manhattan Associates Inc.,MANH,13861114880,Information Technology,0.42
-48,James Hardie Industries PLC,JHX,14049860608,Materials,0.42
-49,Lincoln Electric Holdings Inc.,LECO,13999982592,Industrials,0.42
-50,Fabrinet,FN,13424607232,Information Technology,0.42
-51,American Healthcare REIT Inc.,AHR,14766514176,Real Estate,0.41
-52,Somnigroup International Inc.,SGI,13854138368,Consumer Discretionary,0.41
-53,Elanco Animal Health Inc.,ELAN,13677767680,Health Care,0.40
-54,Nutanix Inc. Class A,NTNX,13510955008,Information Technology,0.40
-55,TransUnion,TRU,13541607424,Industrials,0.40
-56,HF Sinclair Corporation,DINO,14689351680,Energy,0.40
-57,RenaissanceRe Holdings Ltd.,RNR,12843668480,Financials,0.40
-58,Annaly Capital Management Inc.,NLY,13941234688,Financials,0.39
-59,Essential Utilities Inc.,WTRG,13199071232,Utilities,0.39
-60,Lamar Advertising Company Class A,LAMR,15270573056,Real Estate,0.39
-61,Coeur Mining Inc.,CDE,12911751168,Materials,0.39
-62,Booz Allen Hamilton Holding Corporation Class A,BAH,12798411776,Industrials,0.39
-63,RPM International Inc.,RPM,12793542656,Materials,0.38
-64,Penumbra Inc.,PEN,12861702144,Health Care,0.38
-65,Crown Holdings Inc.,CCK,12808421376,Materials,0.38
-66,Pinnacle Financial Partners Inc.,PNFP,12748612608,Financials,0.38
-67,Coca-Cola Consolidated Inc.,COKE,14801569792,Consumer Staples,0.38
-68,BioMarin Pharmaceutical Inc.,BMRN,12644391936,Health Care,0.38
-69,Encompass Health Corporation,EHC,12572579840,Health Care,0.38
-70,Equitable Holdings Inc.,EQH,13221861376,Financials,0.37
-71,BWX Technologies Inc.,BWXT,12738651136,Industrials,0.37
-72,DT Midstream Inc.,DTM,12675400704,Energy,0.37
-73,SiTime Corporation,SITM,15275550720,Information Technology,0.36
-74,Toll Brothers Inc.,TOL,11754574848,Consumer Discretionary,0.36
-75,BJ's Wholesale Club Holdings Inc.,BJ,11671448576,Consumer Staples,0.36
-76,Texas Roadhouse Inc.,TXRH,11870973952,Consumer Discretionary,0.36
-77,Equity LifeStyle Properties Inc.,ELS,12313380864,Real Estate,0.36
-78,BrightSpring Health Services Inc.,BTSG,13855297536,,0.35
-79,Solstice Advanced Materials Inc.,SOLS,11624970240,Materials,0.35
-80,Semtech Corporation,SMTC,11172785152,Information Technology,0.35
-81,MasTec Inc.,MTZ,15374381056,Industrials,0.35
-82,Halozyme Therapeutics Inc.,HALO,11572584448,Health Care,0.35
-83,Mueller Industries Inc.,MLI,11465452544,Industrials,0.35
-84,Nextpower Inc.,NXT,11592624128,Industrials,0.35
-85,Ensign Group Inc.,ENSG,11571870720,Health Care,0.34
-86,Molina Healthcare Inc.,MOH,11406221312,Health Care,0.34
-87,Regal Rexnord Corporation,RRX,11450726400,Industrials,0.34
-88,Graco Inc.,GGG,11194184704,Industrials,0.33
-89,Crane Company,CR,13091113984,Industrials,0.33
-90,Repligen Corporation,RGEN,11650740224,Health Care,0.33
-91,Guidewire Software Inc.,GWRE,11269260288,Information Technology,0.33
-92,Gaming and Leisure Properties Inc.,GLPI,11146528768,Real Estate,0.32
-93,Five Below Inc.,FIVE,9698305024,Consumer Discretionary,0.32
-94,Range Resources Corporation,RRC,10852600832,Energy,0.32
-95,New York Times Company Class A,NYT,12221565952,Communication Services,0.32
-96,Evercore Inc. Class A,EVR,10702978048,Financials,0.32
-97,Unum Group,UNM,11550035968,Financials,0.32
-98,Applied Industrial Technologies Inc.,AIT,10614358016,Industrials,0.32
-99,Fidelity National Financial Inc. - FNF Group,FNF,11355284480,Financials,0.32
-100,SEI Investments Company,SEIC,11963737088,Financials,0.32
-101,AECOM,ACM,10610084864,Industrials,0.32
-102,Rambus Inc.,RMBS,10269433856,Information Technology,0.32
-103,Flowserve Corporation,FLS,10462770176,Industrials,0.32
-104,EastGroup Properties Inc.,EGP,10561339392,Real Estate,0.31
-105,Bright Horizon Energy Corporation,HZN,,,0.31
-106,American Homes 4 Rent Class A,AMH,13370360832,Real Estate,0.31
-107,Ryder System Inc.,R,10341985280,Industrials,0.31
-108,Owens Corning,OC,9923277824,Industrials,0.31
-109,OGE Energy Corp.,OGE,10228800512,Utilities,0.31
-110,Allison Transmission Holdings Inc.,ALSN,10139845632,Industrials,0.30
-111,Littelfuse Inc.,LFUS,10072634368,Information Technology,0.30
-112,Antero Resources Corporation,AR,10110916608,Energy,0.30
-113,BorgWarner Inc.,BWA,9978450944,Consumer Discretionary,0.30
-114,Service Corporation International,SCI,10182177792,Consumer Discretionary,0.30
-115,Donaldson Company Inc.,DCI,9986138112,Industrials,0.30
-116,CNH Industrial NV,CNH,18860666880,Industrials,0.30
-117,Ally Financial Inc,ALLY,11007648768,Financials,0.30
-118,Affiliated Managers Group Inc.,AMG,9485220864,Financials,0.30
-119,American Financial Group Inc.,AFG,11912954880,Financials,0.30
-120,Sanmina Corporation,SANM,9663721472,Information Technology,0.29
-121,Transocean Ltd.,RIG,10766144512,,0.29
-122,Carlyle Group Inc,CG,13285959680,Financials,0.29
-123,Watsco Inc.,WSO,11391122432,Industrials,0.29
-124,Sterling Infrastructure Inc.,STRL,9668998144,Industrials,0.29
-125,Stifel Financial Corp,SF,9604880384,Financials,0.29
-126,Watts Water Technologies Inc. Class A,WTS,11570734080,Industrials,0.29
-127,First Horizon Corporation,FHN,9478487040,Financials,0.29
-128,Alcoa Corporation,AA,9685054464,Materials,0.29
-129,Knight-Swift Transportation Holdings Inc. Class A,KNX,9585937408,Industrials,0.28
-130,Moog Inc. Class A,MOG.A,,,0.28
-131,AGNC Investment Corp.,AGNC,10153250816,Financials,0.28
-132,Paycom Software Inc.,PAYC,10876351488,Information Technology,0.28
-133,Advanced Energy Industries Inc.,AEIS,9194675200,Information Technology,0.28
-134,Acuity Inc.,AYI,9364758528,Industrials,0.28
-135,Avantor Inc.,AVTR,9445962752,Health Care,0.28
-136,Onto Innovation Inc.,ONTO,8976051200,Information Technology,0.28
-137,Krystal Biotech Inc.,KRYS,10315855872,,0.28
-138,CubeSmart,CUBE,9684539392,Real Estate,0.27
-139,CareTrust REIT Inc.,CTRE,10052525056,,0.27
-140,Brinker International Inc.,EAT,8998767616,,0.27
-141,Toro Company,TTC,8614778880,Industrials,0.27
-142,Pinterest Inc. Class A,PINS,11822864384,Communication Services,0.27
-143,Brixmor Property Group Inc.,BRX,9000564736,Real Estate,0.27
-144,Maplebear Inc.,CART,13303344128,Consumer Staples,0.27
-145,Arrow Electronics Inc.,ARW,8850344960,Information Technology,0.27
-146,Tetra Tech Inc.,TTEK,8768696320,Industrials,0.27
-147,Viavi Solutions Inc,VIAV,9042556928,Information Technology,0.27
-148,Agree Realty Corporation,ADC,9324470272,Real Estate,0.26
-149,Wintrust Financial Corporation,WTFC,8752716800,Financials,0.26
-150,Kinsale Capital Group Inc.,KNSL,9099195392,Financials,0.26
-151,GameStop Corp. Class A,GME,10471317504,Consumer Discretionary,0.26
-152,Globus Medical Inc Class A,GMED,10557993984,Health Care,0.26
-153,Dick's Sporting Goods Inc.,DKS,10833775616,Consumer Discretionary,0.26
-154,DigitalOcean Holdings Inc.,DOCN,10066308096,Information Technology,0.25
-155,AptarGroup Inc.,ATR,8454504960,Materials,0.25
-156,SouthState Bank Corporation,SSB,8382220288,Financials,0.25
-157,HealthEquity Inc,HQY,8140874240,,0.25
-158,Saia Inc.,SAIA,8253572096,Industrials,0.25
-159,Qualys Inc.,QLYS,8209298432,,0.25
-160,Corebridge Financial Inc.,CRBG,13969842176,Financials,0.25
-161,Old Republic International Corporation,ORI,9009589248,Financials,0.25
-162,Cognex Corporation,CGNX,8452578816,Information Technology,0.25
-163,UMB Financial Corporation,UMBF,8676402176,,0.25
-164,Murphy USA Inc.,MUSA,8923075584,Consumer Discretionary,0.25
-165,Oshkosh Corp,OSK,8199212032,Industrials,0.25
-166,American Airlines Group Inc.,AAL,8127015424,Industrials,0.24
-167,Zions Bancorporation NA,ZION,8082186752,Financials,0.24
-168,Cullen/Frost Bankers Inc.,CFR,7969677824,Financials,0.24
-169,Advanced Drainage Systems Inc.,WMS,8466778624,Industrials,0.24
-170,HubSpot Inc.,HUBS,7874391040,Information Technology,0.24
-171,Primerica Inc.,PRI,7954454016,Financials,0.24
-172,Voya Financial Inc.,VOYA,7903470592,Financials,0.24
-173,Rexford Industrial Realty Inc.,REXR,7819804672,Real Estate,0.24
-174,Abercrombie & Fitch Co. Class A,ANF,7426562560,,0.24
-175,TTM Technologies Inc.,TTMI,7972712448,Information Technology,0.24
-176,Axalta Coating Systems Ltd.,AXTA,7974036480,Materials,0.24
-177,Hecla Mining Company,HL,7840044544,Materials,0.24
-178,Hanover Insurance Group Inc.,THG,7720950272,Financials,0.23
-179,Valmont Industries Inc.,VMI,7775496704,Industrials,0.23
-180,IDACORP Inc.,IDA,7883253248,Utilities,0.23
-181,Autoliv Inc.,ALV,8377258496,,0.23
-182,Hyatt Hotels Corporation Class A,H,17022212096,Consumer Discretionary,0.23
-183,NNN REIT Inc.,NNN,7797757440,Real Estate,0.23
-184,Chime Financial Inc. Class A,CHYM,13010202624,Financials,0.23
-185,Darling Ingredients Inc,DAR,7379557888,Consumer Staples,0.23
-186,SPX Technologies Inc.,SPXC,8012814848,Industrials,0.23
-187,Corcept Therapeutics Incorporated.,CORT,8971598848,Health Care,0.23
-188,Viper Energy Inc.,VNOM,20469121024,Energy,0.23
-189,Silicon Laboratories Inc.,SLAB,7526813184,,0.23
-190,Simpson Manufacturing Co. Inc.,SSD,7361518592,Industrials,0.22
-191,Prosperity Bancshares Inc.(R),PB,7389655552,Financials,0.22
-192,Paylocity Holding Corp.,PCTY,9007840256,Information Technology,0.22
-193,Commvault Systems Inc.,CVLT,7325194752,,0.22
-194,First Industrial Realty Trust Inc.,FR,7622633472,Real Estate,0.22
-195,Columbia Banking System Inc.,COLB,7204106240,Financials,0.22
-196,Duolingo Inc. Class A,DUOL,8393484288,Consumer Discretionary,0.21
-197,Old National Bancorp,ONB,7962330112,,0.21
-198,FirstCash Holdings Inc.,FCFS,7621135360,,0.21
-199,Cytokinetics Incorporated,CYTK,7030640128,,0.21
-200,STAG Industrial Inc.,STAG,7166163968,Real Estate,0.21
-201,Core & Main Inc. Class A,CNM,7118925312,Industrials,0.21
-202,Antero Midstream Corp.,AM,9942882304,Energy,0.21
-203,Houlihan Lokey Inc. Class A,HLI,8884244480,Financials,0.21
-204,Crocs Inc.,CROX,6596294144,Consumer Discretionary,0.21
-205,InterDigital Inc.,IDCC,6967925760,,0.21
-206,Healthcare Realty Trust Incorporated Class A,HR,6993672192,Real Estate,0.21
-207,Fluor Corporation,FLR,6730314752,,0.21
-208,UGI Corporation,UGI,6814389760,Utilities,0.20
-209,Cleveland-Cliffs Inc,CLF,6955430400,Materials,0.20
-210,ExlService Holdings Inc.,EXLS,6749303808,Industrials,0.20
-211,Timken Company,TKR,7329071104,Industrials,0.20
-212,Chemed Corporation,CHE,6564995072,Health Care,0.20
-213,Lantheus Holdings Inc,LNTH,6697758720,,0.20
-214,Bruker Corporation,BRKR,9251158016,Health Care,0.20
-215,Genpact Limited,G,7148954112,Industrials,0.20
-216,Terex Corporation,TEX,6556292096,,0.20
-217,MSA Safety Inc.,MSA,7079110144,Industrials,0.20
-218,e.l.f. Beauty Inc.,ELF,6199263744,Consumer Staples,0.20
-219,Kirby Corporation,KEX,6525479936,Industrials,0.20
-220,FormFactor Inc.,FORM,6308115456,Information Technology,0.20
-221,Chord Energy Corporation,CHRD,6438623232,Energy,0.20
-222,Celsius Holdings Inc.,CELH,8471308800,Consumer Staples,0.20
-223,Avnet Inc.,AVT,6430357504,Information Technology,0.19
-224,National Fuel Gas Company,NFG,6467620352,Utilities,0.19
-225,Science Applications International Corp.,SAIC,6386274304,Industrials,0.19
-226,Bio-Rad Laboratories Inc. Class A,BIO,9627673600,Health Care,0.19
-227,GXO Logistics Inc,GXO,6307593216,Industrials,0.19
-228,Commerce Bancshares Inc.,CBSH,6676661248,Financials,0.19
-229,Western Alliance Bancorp,WAL,6653585920,Financials,0.19
-230,StandardAero Inc.,SARO,9613898752,Industrials,0.19
-231,Arrowhead Pharmaceuticals Inc.,ARWR,6378524160,Health Care,0.19
-232,Lithia Motors Inc.,LAD,6295938048,Consumer Discretionary,0.19
-233,Commercial Metals Company,CMC,6300633600,,0.19
-234,Kratos Defense & Security Solutions Inc.,KTOS,6583924736,Industrials,0.19
-235,UL Solutions Inc. Class A,ULS,16305682432,Industrials,0.19
-236,NOV Inc.,NOV,6192622080,Energy,0.19
-237,GATX Corporation,GATX,6205079040,,0.19
-238,Jefferies Financial Group Inc.,JEF,9630460928,Financials,0.19
-239,Bentley Systems Incorporated Class B,BSY,11746700288,Information Technology,0.19
-240,AAON Inc.,AAON,7291337216,Industrials,0.18
-241,Chewy Inc. Class A,CHWY,10989387776,Consumer Discretionary,0.18
-242,Churchill Downs Incorporated,CHDN,6439774208,Consumer Discretionary,0.18
-243,V.F. Corporation,VFC,7040235008,Consumer Discretionary,0.18
-244,Haemonetics Corporation,HAE,6103847936,,0.18
-245,Selective Insurance Group Inc.,SIGI,5930300416,,0.18
-246,Ollie's Bargain Outlet Holdings Inc,OLLI,5807154176,Consumer Discretionary,0.18
-247,Vornado Realty Trust,VNO,7615876608,Real Estate,0.18
-248,Weatherford International Corp,WFRD,5954521088,Energy,0.18
-249,First American Financial Corporation,FAF,6009606144,Financials,0.18
-250,Nexstar Media Group Inc.,NXST,6387350016,Communication Services,0.18
-251,PBF Energy Inc. Class A,PBF,7278295040,,0.18
-252,TXNM Energy Inc.,TXNM,6495217152,,0.18
-253,Hexcel Corporation,HXL,6057667584,Industrials,0.18
-254,Southwest Gas Holdings Inc.,SWX,5850874880,,0.18
-255,CAVA Group Inc.,CAVA,6554918400,Consumer Discretionary,0.18
-256,SiriusXM Holdings Inc.,SIRI,10828142592,Communication Services,0.18
-257,Vontier Corp,VNT,5752231936,Information Technology,0.18
-258,H&R Block Inc.,HRB,5945769984,Consumer Discretionary,0.18
-259,Valley National Bancorp,VLY,6605435904,,0.17
-260,Wyndham Hotels & Resorts Inc.,WH,5522964992,Consumer Discretionary,0.17
-261,WEX Inc.,WEX,5775363584,Financials,0.17
-262,United Bankshares Inc.,UBSI,5501364736,,0.17
-263,Sabra Health Care REIT Inc.,SBRA,5781489152,,0.17
-264,FTI Consulting Inc.,FCN,5611637248,Industrials,0.17
-265,RLI Corp.,RLI,5582123520,Financials,0.17
-266,Essent Group Ltd.,ESNT,5526401024,,0.17
-267,Cirrus Logic Inc.,CRUS,5475352064,Information Technology,0.17
-268,AGCO Corporation,AGCO,6655823872,Industrials,0.17
-269,Dycom Industries Inc.,DY,5458792960,Industrials,0.16
-270,Sensata Technologies Holding PLC,ST,5550294528,Industrials,0.16
-271,Ormat Technologies Inc.,ORA,6301106176,,0.16
-272,Middleby Corporation,MIDD,5688782848,Industrials,0.16
-273,Fortune Brands Innovations Inc.,FBIN,5330220032,Industrials,0.16
-274,LivaNova Plc,LIVN,5289986048,,0.16
-275,Ingredion Incorporated,INGR,5232776192,Consumer Staples,0.16
-276,F.N.B. Corporation,FNB,5250336256,Financials,0.16
-277,Brink's Company,BCO,5137533952,,0.16
-278,NewMarket Corporation,NEU,6339246592,Materials,0.16
-279,MGIC Investment Corporation,MTG,5130902016,Financials,0.16
-280,MP Materials Corp Class A,MP,6448843776,Materials,0.16
-281,Portland General Electric Company,POR,5231559680,,0.16
-282,AeroVironment Inc.,AVAV,7277082624,Industrials,0.16
-283,ONE Gas Inc.,OGS,5219029504,,0.16
-284,Eagle Materials Inc.,EXP,5139957248,Materials,0.15
-285,Corteva Inc,CTVA,51807772672,Materials,0.15
-286,New Jersey Resources Corporation,NJR,5147971584,,0.15
-287,Rayonier Inc.,RYN,5472665600,Real Estate,0.15
-288,AppFolio Inc Class A,APPF,7379056128,Information Technology,0.15
-289,Matador Resources Company,MTDR,5436239872,Energy,0.15
-290,Glacier Bancorp Inc.,GBCI,5052669440,,0.15
-291,Dropbox Inc. Class A,DBX,7623430144,Information Technology,0.15
-292,Macy's Inc.,M,4715119616,Consumer Discretionary,0.15
-293,Trex Company Inc.,TREX,4874921472,Industrials,0.15
-294,BILL Holdings Inc.,BILL,5299678720,Information Technology,0.15
-295,Novanta Inc,NOVT,5306406912,,0.15
-296,Ryan Specialty Holdings Inc. Class A,RYAN,11617286144,Financials,0.15
-297,Landstar System Inc.,LSTR,4930944512,Industrials,0.15
-298,MSC Industrial Direct Co. Inc. Class A,MSM,6624796160,Industrials,0.15
-299,EnerSys,ENS,4825916416,,0.15
-300,CNX Resources Corporation,CNX,4795848192,,0.15
-301,Travel + Leisure Co.,TNL,4764638720,Consumer Discretionary,0.15
-302,Sotera Health Company,SHC,4904281600,Health Care,0.14
-303,Kite Realty Group Trust,KRG,4866370048,,0.14
-304,Warner Music Group Corp. Class A,WMG,17484789760,,0.14
-305,Home BancShares Inc.,HOMB,5040729600,,0.14
-306,Cousins Properties Incorporated,CUZ,4795545088,Real Estate,0.14
-307,Lear Corporation,LEA,4728120832,Consumer Discretionary,0.14
-308,Option Care Health Inc,OPCH,4713447936,,0.14
-309,CNO Financial Group Inc.,CNO,4670692864,,0.14
-310,Valvoline Inc.,VVV,4729236992,Materials,0.14
-311,Floor & Decor Holdings Inc. Class A,FND,4535230464,Consumer Discretionary,0.14
-312,Spire Inc.,SR,4633009152,,0.14
-313,Synaptics Incorporated,SYNA,4662538752,,0.14
-314,Vail Resorts Inc.,MTN,4485981184,Consumer Discretionary,0.14
-315,KBR Inc.,KBR,4502721536,Industrials,0.13
-316,AutoNation Inc.,AN,5642214912,Consumer Discretionary,0.13
-317,EPR Properties,EPR,4433839616,Real Estate,0.13
-318,Exponent Inc.,EXPO,4446391808,,0.13
-319,Brunswick Corporation,BC,4438895104,Consumer Discretionary,0.13
-320,Louisiana-Pacific Corporation,LPX,4773928448,Materials,0.13
-321,Sprouts Farmers Market Inc.,SFM,4362603520,Consumer Staples,0.13
-322,Gap Inc.,GAP,6835586048,Consumer Discretionary,0.13
-323,ESAB Corporation,ESAB,4713579520,Industrials,0.13
-324,Bank OZK,OZK,4640990208,Financials,0.13
-325,Allegro MicroSystems Inc.,ALGM,6293813248,Information Technology,0.13
-326,Dutch Bros Inc. Class A,BROS,4589617664,Consumer Discretionary,0.13
-327,PVH Corp.,PVH,3934313472,Consumer Discretionary,0.13
-328,Sonoco Products Company,SON,4308015616,Materials,0.13
-329,Wingstop Inc.,WING,4259380480,Consumer Discretionary,0.13
-330,Morningstar Inc.,MORN,8245134336,Financials,0.13
-331,Federated Hermes Inc. Class B,FHI,4397027328,,0.13
-332,Gentex Corporation,GNTX,4046985472,Consumer Discretionary,0.12
+1,ATI Inc,ATI,29224970240,Industrials,0.89
+2,Lattice Semiconductor Corporation,LSCC,25008965632,Information Technology,0.76
+3,Tenet Healthcare Corporation,THC,24229771264,Health Care,0.74
+4,TechnipFMC plc,FTI,24072673280,Energy,0.73
+5,United Therapeutics Corporation,UTHR,23532826624,Health Care,0.71
+6,US Foods Holding Corp.,USFD,23163092992,Consumer Staples,0.70
+7,XPO Inc.,XPO,21747550208,Industrials,0.66
+8,Royal Gold Inc.,RGLD,21429471232,Materials,0.65
+9,Entegris Inc.,ENTG,21307959296,Information Technology,0.65
+10,Woodward Inc.,WWD,20943319040,Industrials,0.64
+11,Reliance Inc.,RS,20733868032,Materials,0.63
+12,ITT Inc.,ITT,19881787392,Industrials,0.60
+13,TD SYNNEX Corporation,SNX,19351631872,Information Technology,0.59
+14,nVent Electric plc,NVT,18737295360,Industrials,0.57
+15,Curtiss-Wright Corporation,CW,17906888704,Industrials,0.54
+16,Talen Energy Corp,TLN,18826924032,Utilities,0.53
+17,Toast Inc. Class A,TOST,19422830592,Information Technology,0.53
+18,Permian Resources Corporation Class A,PR,17336463360,Energy,0.53
+19,Performance Food Group Co,PFGC,17285296128,Consumer Staples,0.52
+20,APi Group Corporation,APG,19315238912,Industrials,0.52
+21,RBC Bearings Incorporated,RBC,16487294976,Industrials,0.50
+22,Exelixis Inc.,EXEL,16390211584,Health Care,0.50
+23,SS&C Technologies Holdings Inc.,SSNC,19001305088,Information Technology,0.50
+24,Neurocrine Biosciences Inc.,NBIX,16260773888,Health Care,0.49
+25,RB Global Inc.,RBA,16258983936,Industrials,0.49
+26,Reinsurance Group of America Incorporated,RGA,16231904256,Financials,0.49
+27,Glaukos Corp,GKOS,16171401216,,0.49
+28,Jones Lang LaSalle Incorporated,JLL,16099219456,Real Estate,0.49
+29,CACI International Inc Class A,CACI,15980305408,Industrials,0.49
+30,MACOM Technology Solutions Holdings Inc.,MTSI,17371650048,Information Technology,0.48
+31,Carpenter Technology Corporation,CRS,15780705280,Materials,0.48
+32,Dynatrace Inc.,DT,15744623616,Information Technology,0.48
+33,Aramark,ARMK,15663308800,Consumer Discretionary,0.48
+34,Ovintiv Inc,OVV,15657619456,Energy,0.48
+35,WESCO International Inc.,WCC,15596732416,Industrials,0.47
+36,East West Bancorp Inc.,EWBC,15449587712,Financials,0.47
+37,DocuSign Inc.,DOCU,15309035520,Information Technology,0.47
+38,Carlisle Companies Incorporated,CSL,15158383616,Industrials,0.46
+39,Jazz Pharmaceuticals Public Limited Company,JAZZ,14918819840,Health Care,0.45
+40,American Healthcare REIT Inc.,AHR,14766514176,Real Estate,0.45
+41,Medpace Holdings Inc.,MEDP,18078660608,Health Care,0.44
+42,Nutanix Inc. Class A,NTNX,14471837696,Information Technology,0.44
+43,Omega Healthcare Investors Inc.,OHI,15065085952,Real Estate,0.44
+44,Clean Harbors Inc.,CLH,15118699520,Industrials,0.44
+45,W. P. Carey Inc.,WPC,14315671552,Real Estate,0.43
+46,Sun Communities Inc.,SUI,14816034816,Real Estate,0.43
+47,Manhattan Associates Inc.,MANH,13870985216,Information Technology,0.42
+48,Lincoln Electric Holdings Inc.,LECO,13782407168,Industrials,0.42
+49,James Hardie Industries PLC,JHX,13581629440,Materials,0.41
+50,Burlington Stores Inc.,BURL,13466003456,Consumer Discretionary,0.41
+51,Annaly Capital Management Inc.,NLY,13472456704,Financials,0.41
+52,HF Sinclair Corporation,DINO,15193780224,Energy,0.41
+53,RenaissanceRe Holdings Ltd.,RNR,13377474560,Financials,0.41
+54,TransUnion,TRU,13303232512,Industrials,0.40
+55,Essential Utilities Inc.,WTRG,13156114432,Utilities,0.40
+56,Coca-Cola Consolidated Inc.,COKE,15436925952,Consumer Staples,0.40
+57,Lamar Advertising Company Class A,LAMR,15230956544,Real Estate,0.40
+58,Booz Allen Hamilton Holding Corporation Class A,BAH,13036802048,Industrials,0.40
+59,Somnigroup International Inc.,SGI,12969978880,Consumer Discretionary,0.39
+60,Penumbra Inc.,PEN,12855790592,Health Care,0.39
+61,Pinnacle Financial Partners Inc.,PNFP,12858931200,Financials,0.39
+62,Elanco Animal Health Inc.,ELAN,12795573248,Health Care,0.39
+63,Crown Holdings Inc.,CCK,12937003008,Materials,0.39
+64,DT Midstream Inc.,DTM,12765173760,Energy,0.39
+65,BWX Technologies Inc.,BWXT,12607628288,Industrials,0.38
+66,RPM International Inc.,RPM,12503402496,Materials,0.38
+67,MKS Inc.,MKSI,12475300864,Information Technology,0.38
+68,BioMarin Pharmaceutical Inc.,BMRN,12355787776,Health Care,0.38
+69,Equitable Holdings Inc.,EQH,13253862400,Financials,0.37
+70,Encompass Health Corporation,EHC,12289982464,Health Care,0.37
+71,Molina Healthcare Inc.,MOH,12034710528,Health Care,0.37
+72,Texas Roadhouse Inc.,TXRH,11975974912,Consumer Discretionary,0.36
+73,Equity LifeStyle Properties Inc.,ELS,12333504512,Real Estate,0.36
+74,BJ's Wholesale Club Holdings Inc.,BJ,11916445696,Consumer Staples,0.36
+75,Coeur Mining Inc.,CDE,11823423488,Materials,0.36
+76,Fabrinet,FN,11812497408,Information Technology,0.36
+77,Halozyme Therapeutics Inc.,HALO,11744169984,Health Care,0.36
+78,MasTec Inc.,MTZ,14931901440,Industrials,0.35
+79,Toll Brothers Inc.,TOL,11438486528,Consumer Discretionary,0.35
+80,BrightSpring Health Services Inc.,BTSG,13322018816,,0.35
+81,Ensign Group Inc.,ENSG,11471524864,Health Care,0.35
+82,Nextpower Inc.,NXT,11491222528,Industrials,0.34
+83,New York Times Company Class A,NYT,12514192384,Communication Services,0.34
+84,Repligen Corporation,RGEN,11313222656,Health Care,0.34
+85,Crane Company,CR,13000315904,Industrials,0.34
+86,Mueller Industries Inc.,MLI,11129772032,Industrials,0.34
+87,Graco Inc.,GGG,11113997312,Industrials,0.34
+88,Regal Rexnord Corporation,RRX,10879987712,Industrials,0.33
+89,Guidewire Software Inc.,GWRE,10864365568,Information Technology,0.33
+90,Range Resources Corporation,RRC,10815210496,Energy,0.33
+91,Unum Group,UNM,11803431936,Financials,0.33
+92,Solstice Advanced Materials Inc.,SOLS,10702927872,Materials,0.33
+93,Fidelity National Financial Inc. - FNF Group,FNF,11258734592,Financials,0.32
+94,Gaming and Leisure Properties Inc.,GLPI,10892042240,Real Estate,0.32
+95,EastGroup Properties Inc.,EGP,10527462400,Real Estate,0.32
+96,Applied Industrial Technologies Inc.,AIT,10412978176,Industrials,0.32
+97,Ryder System Inc.,R,10335486976,Industrials,0.31
+98,SiTime Corporation,SITM,13408588800,Information Technology,0.31
+99,Evercore Inc. Class A,EVR,10307978240,Financials,0.31
+100,American Homes 4 Rent Class A,AMH,13378513920,Real Estate,0.31
+101,Bright Horizon Energy Corporation,HZN,,,0.31
+102,Flowserve Corporation,FLS,10286510080,Industrials,0.31
+103,Antero Resources Corporation,AR,10261413888,Energy,0.31
+104,OGE Energy Corp.,OGE,10208129024,Utilities,0.31
+105,AECOM,ACM,10175994880,Industrials,0.31
+106,SEI Investments Company,SEIC,11683275776,Financials,0.31
+107,American Financial Group Inc.,AFG,12195159040,Financials,0.31
+108,Service Corporation International,SCI,10100633600,Consumer Discretionary,0.31
+109,Allison Transmission Holdings Inc.,ALSN,10072905728,Industrials,0.31
+110,AGNC Investment Corp.,AGNC,10050326528,Financials,0.31
+111,CNH Industrial NV,CNH,14293735424,Industrials,0.30
+112,Rambus Inc.,RMBS,9958855680,Information Technology,0.30
+113,Ally Financial Inc,ALLY,11049652224,Financials,0.30
+114,Donaldson Company Inc.,DCI,9919576064,Industrials,0.30
+115,Semtech Corporation,SMTC,9957516288,Information Technology,0.30
+116,BorgWarner Inc.,BWA,9837881344,Consumer Discretionary,0.30
+117,CareTrust REIT Inc.,CTRE,9778119680,,0.30
+118,Littelfuse Inc.,LFUS,9771220992,Information Technology,0.30
+119,Watsco Inc.,WSO,11221173248,Industrials,0.30
+120,Owens Corning,OC,9718888448,Industrials,0.30
+121,Paycom Software Inc.,PAYC,11312288768,Information Technology,0.29
+122,GameStop Corp. Class A,GME,10542001152,Consumer Discretionary,0.29
+123,Transocean Ltd.,RIG,10306613248,,0.29
+124,Knight-Swift Transportation Holdings Inc. Class A,KNX,9517571072,Industrials,0.29
+125,First Horizon Corporation,FHN,9436110848,Financials,0.29
+126,Avantor Inc.,AVTR,9418858496,Health Care,0.29
+127,Moog Inc. Class A,MOG.A,,,0.29
+128,Watts Water Technologies Inc. Class A,WTS,11436732416,Industrials,0.29
+129,Stifel Financial Corp,SF,9333269504,Financials,0.28
+130,Carlyle Group Inc,CG,12606443520,Financials,0.28
+131,Agree Realty Corporation,ADC,9321860096,Real Estate,0.28
+132,Krystal Biotech Inc.,KRYS,10292889600,,0.28
+133,Alcoa Corporation,AA,9260063744,Materials,0.28
+134,Affiliated Managers Group Inc.,AMG,9149945856,Financials,0.28
+135,Pinterest Inc. Class A,PINS,11229283328,Communication Services,0.28
+136,Maplebear Inc.,CART,13202776064,Consumer Staples,0.28
+137,TG Therapeutics Inc.,TGTX,9826120704,,0.28
+138,Five Below Inc.,FIVE,8808249344,Consumer Discretionary,0.28
+139,CubeSmart,CUBE,9662100480,Real Estate,0.27
+140,Acuity Inc.,AYI,9074154496,Industrials,0.27
+141,Sanmina Corporation,SANM,8778819584,Information Technology,0.27
+142,Brixmor Property Group Inc.,BRX,8911571968,Real Estate,0.27
+143,Brinker International Inc.,EAT,8852333568,,0.27
+144,Tetra Tech Inc.,TTEK,8811755520,Industrials,0.27
+145,Qualys Inc.,QLYS,8760866816,,0.27
+146,Arrow Electronics Inc.,ARW,8751505408,Information Technology,0.27
+147,Wintrust Financial Corporation,WTFC,8708852736,Financials,0.26
+148,Advanced Energy Industries Inc.,AEIS,8696745984,Information Technology,0.26
+149,Kinsale Capital Group Inc.,KNSL,9121704960,Financials,0.26
+150,Globus Medical Inc Class A,GMED,10422873088,Health Care,0.26
+151,Sterling Infrastructure Inc.,STRL,8618186752,Industrials,0.26
+152,HealthEquity Inc,HQY,8457572864,,0.26
+153,Old Republic International Corporation,ORI,9244601344,Financials,0.26
+154,Toro Company,TTC,8317266432,Industrials,0.26
+155,AptarGroup Inc.,ATR,8400307712,Materials,0.26
+156,Saia Inc.,SAIA,8397913088,Industrials,0.26
+157,Oshkosh Corp,OSK,8370847744,Industrials,0.25
+158,SouthState Bank Corporation,SSB,8327112192,Financials,0.25
+159,Corebridge Financial Inc.,CRBG,13978611712,Financials,0.25
+160,Murphy USA Inc.,MUSA,9048688640,Consumer Discretionary,0.25
+161,Commvault Systems Inc.,CVLT,8187427840,,0.25
+162,Life Time Group Holdings Inc.,LTH,9972167680,,0.25
+163,UMB Financial Corporation,UMBF,8561709056,,0.25
+164,Onto Innovation Inc.,ONTO,8073881600,Information Technology,0.25
+165,Cognex Corporation,CGNX,8043420160,Information Technology,0.24
+166,Zions Bancorporation NA,ZION,8006815744,Financials,0.24
+167,Dick's Sporting Goods Inc.,DKS,10155102208,Consumer Discretionary,0.24
+168,IDACORP Inc.,IDA,7968640512,Utilities,0.24
+169,Cullen/Frost Bankers Inc.,CFR,7887599616,Financials,0.24
+170,American Airlines Group Inc.,AAL,7891785216,Industrials,0.24
+171,Voya Financial Inc.,VOYA,7873548288,Financials,0.24
+172,Primerica Inc.,PRI,7859165696,Financials,0.24
+173,Abercrombie & Fitch Co. Class A,ANF,7724025856,,0.24
+174,Axalta Coating Systems Ltd.,AXTA,7855455232,Materials,0.24
+175,Viavi Solutions Inc,VIAV,7830160384,Information Technology,0.24
+176,NNN REIT Inc.,NNN,7808423936,Real Estate,0.24
+177,Hanover Insurance Group Inc.,THG,7804133888,Financials,0.24
+178,Viper Energy Inc.,VNOM,21170442240,Energy,0.24
+179,HubSpot Inc.,HUBS,7780625408,Information Technology,0.24
+180,Valmont Industries Inc.,VMI,7715684352,Industrials,0.23
+181,Autoliv Inc.,ALV,8457906688,,0.23
+182,Hecla Mining Company,HL,7624673280,Materials,0.23
+183,Paylocity Holding Corp.,PCTY,9512924160,Information Technology,0.23
+184,DigitalOcean Holdings Inc.,DOCN,9165992960,Information Technology,0.23
+185,Rexford Industrial Realty Inc.,REXR,7800206336,Real Estate,0.23
+186,SPX Technologies Inc.,SPXC,7595465728,Industrials,0.23
+187,Corcept Therapeutics Incorporated.,CORT,8572679168,Health Care,0.23
+188,Darling Ingredients Inc,DAR,7543788544,Consumer Staples,0.23
+189,Cleveland-Cliffs Inc,CLF,7537427456,Materials,0.23
+190,Advanced Drainage Systems Inc.,WMS,8092462592,Industrials,0.23
+191,Chime Financial Inc. Class A,CHYM,12568852480,Financials,0.23
+192,Silicon Laboratories Inc.,SLAB,7434672128,,0.23
+193,Prosperity Bancshares Inc.(R),PB,7350152192,Financials,0.22
+194,First Industrial Realty Trust Inc.,FR,7523976192,Real Estate,0.22
+195,Hyatt Hotels Corporation Class A,H,16539384832,Consumer Discretionary,0.22
+196,Simpson Manufacturing Co. Inc.,SSD,7184757760,Industrials,0.22
+197,Duolingo Inc. Class A,DUOL,8198638080,Consumer Discretionary,0.22
+198,STAG Industrial Inc.,STAG,7116972544,Real Estate,0.21
+199,Old National Bancorp,ONB,7924505088,,0.21
+200,Columbia Banking System Inc.,COLB,6971488768,Financials,0.21
+201,TTM Technologies Inc.,TTMI,6969537024,Information Technology,0.21
+202,Antero Midstream Corp.,AM,9952329728,Energy,0.21
+203,Healthcare Realty Trust Incorporated Class A,HR,7083913216,Real Estate,0.21
+204,ExlService Holdings Inc.,EXLS,6903108096,Industrials,0.21
+205,UGI Corporation,UGI,6868028928,Utilities,0.21
+206,FirstCash Holdings Inc.,FCFS,7416136192,,0.21
+207,InterDigital Inc.,IDCC,6819458048,,0.21
+208,Chord Energy Corporation,CHRD,6790961664,Energy,0.21
+209,Cytokinetics Incorporated,CYTK,6788251648,,0.21
+210,Core & Main Inc. Class A,CNM,6881565696,Industrials,0.21
+211,Timken Company,TKR,7343142400,Industrials,0.21
+212,MSA Safety Inc.,MSA,7164627968,Industrials,0.20
+213,Houlihan Lokey Inc. Class A,HLI,8620810240,Financials,0.20
+214,Lantheus Holdings Inc,LNTH,6693834240,,0.20
+215,Genpact Limited,G,7249289728,Industrials,0.20
+216,Kirby Corporation,KEX,6638839808,Industrials,0.20
+217,National Fuel Gas Company,NFG,6555084288,Utilities,0.20
+218,PBF Energy Inc. Class A,PBF,7894626816,,0.20
+219,Chemed Corporation,CHE,6504472576,Health Care,0.20
+220,Terex Corporation,TEX,6509084160,,0.20
+221,GXO Logistics Inc,GXO,6483353600,Industrials,0.20
+222,Fluor Corporation,FLR,6454076928,,0.20
+223,Commercial Metals Company,CMC,6380917760,,0.19
+224,Bio-Rad Laboratories Inc. Class A,BIO,9305496576,Health Care,0.19
+225,MP Materials Corp Class A,MP,7512211968,Materials,0.19
+226,Science Applications International Corp.,SAIC,6304856064,Industrials,0.19
+227,Avnet Inc.,AVT,6281923584,Information Technology,0.19
+228,NOV Inc.,NOV,6278184960,Energy,0.19
+229,Bruker Corporation,BRKR,8535653888,Health Care,0.19
+230,Crocs Inc.,CROX,6226149888,Consumer Discretionary,0.19
+231,UL Solutions Inc. Class A,ULS,16065417216,Industrials,0.19
+232,Western Alliance Bancorp,WAL,6619707392,Financials,0.19
+233,GATX Corporation,GATX,6189723648,,0.19
+234,Commerce Bancshares Inc.,CBSH,6559240704,Financials,0.19
+235,Nexstar Media Group Inc.,NXST,6540838400,Communication Services,0.19
+236,Arrowhead Pharmaceuticals Inc.,ARWR,6132544000,Health Care,0.19
+237,Haemonetics Corporation,HAE,6130715648,,0.19
+238,SiriusXM Holdings Inc.,SIRI,11137710080,Communication Services,0.19
+239,Hexcel Corporation,HXL,6116715520,Industrials,0.19
+240,StandardAero Inc.,SARO,9085446144,Industrials,0.18
+241,Churchill Downs Incorporated,CHDN,6435318272,Consumer Discretionary,0.18
+242,Selective Insurance Group Inc.,SIGI,6043573760,,0.18
+243,Weatherford International Corp,WFRD,6059965440,Energy,0.18
+244,Kratos Defense & Security Solutions Inc.,KTOS,5987097088,Industrials,0.18
+245,Lithia Motors Inc.,LAD,5970012672,Consumer Discretionary,0.18
+246,Jefferies Financial Group Inc.,JEF,9159225344,Financials,0.18
+247,TXNM Energy Inc.,TXNM,6519444992,,0.18
+248,First American Financial Corporation,FAF,5895254016,Financials,0.18
+249,Southwest Gas Holdings Inc.,SWX,5864650752,,0.18
+250,Ollie's Bargain Outlet Holdings Inc,OLLI,5746167808,Consumer Discretionary,0.18
+251,Vornado Realty Trust,VNO,7295111680,Real Estate,0.17
+252,Celsius Holdings Inc.,CELH,7996504576,Consumer Staples,0.17
+253,Vontier Corp,VNT,5756879872,Information Technology,0.17
+254,Chewy Inc. Class A,CHWY,10021064704,Consumer Discretionary,0.17
+255,Bentley Systems Incorporated Class B,BSY,10866605056,Information Technology,0.17
+256,V.F. Corporation,VFC,6743036928,Consumer Discretionary,0.17
+257,RLI Corp.,RLI,5704815104,Financials,0.17
+258,Ormat Technologies Inc.,ORA,5733052928,,0.17
+259,H&R Block Inc.,HRB,5685038592,Consumer Discretionary,0.17
+260,AAON Inc.,AAON,6764401664,Industrials,0.17
+261,Sabra Health Care REIT Inc.,SBRA,5679324672,,0.17
+262,e.l.f. Beauty Inc.,ELF,5675215360,Consumer Staples,0.17
+263,Valley National Bancorp,VLY,6586193408,,0.17
+264,Essent Group Ltd.,ESNT,5636365824,,0.17
+265,CAVA Group Inc.,CAVA,6195040768,Consumer Discretionary,0.17
+266,WEX Inc.,WEX,5826138624,Financials,0.17
+267,United Bankshares Inc.,UBSI,5486568960,,0.17
+268,AGCO Corporation,AGCO,6594457600,Industrials,0.17
+269,FormFactor Inc.,FORM,5445179904,Information Technology,0.17
+270,FTI Consulting Inc.,FCN,5557673984,Industrials,0.17
+271,Matador Resources Company,MTDR,5723334656,Energy,0.17
+272,Wyndham Hotels & Resorts Inc.,WH,5388098560,Consumer Discretionary,0.16
+273,Ingredion Incorporated,INGR,5371677184,Consumer Staples,0.16
+274,Novanta Inc,NOVT,5318888448,,0.16
+275,Sensata Technologies Holding PLC,ST,5310116352,Industrials,0.16
+276,Dycom Industries Inc.,DY,5178173952,Industrials,0.16
+277,ONE Gas Inc.,OGS,5232858112,,0.16
+278,Brink's Company,BCO,5230853632,,0.16
+279,LivaNova Plc,LIVN,5227738112,,0.16
+280,Cirrus Logic Inc.,CRUS,5213077504,Information Technology,0.16
+281,F.N.B. Corporation,FNB,5209989632,Financials,0.16
+282,MGIC Investment Corporation,MTG,5184617984,Financials,0.16
+283,Portland General Electric Company,POR,5172603904,,0.16
+284,Fortune Brands Innovations Inc.,FBIN,5166723584,Industrials,0.16
+285,NewMarket Corporation,NEU,6199820800,Materials,0.16
+286,New Jersey Resources Corporation,NJR,5143392256,,0.16
+287,Rayonier Inc.,RYN,5483049984,Real Estate,0.15
+288,Landstar System Inc.,LSTR,5047577600,Industrials,0.15
+289,Middleby Corporation,MIDD,5542000640,Industrials,0.15
+290,Eagle Materials Inc.,EXP,5042529792,Materials,0.15
+291,Dropbox Inc. Class A,DBX,7657876480,Information Technology,0.15
+292,Glacier Bancorp Inc.,GBCI,5013602304,,0.15
+293,Corteva Inc,CTVA,51807772672,Materials,0.15
+294,Warner Music Group Corp. Class A,WMG,17716236288,,0.15
+295,Ryan Specialty Holdings Inc. Class A,RYAN,11896059904,Financials,0.15
+296,AppFolio Inc Class A,APPF,7263115776,Information Technology,0.15
+297,Sotera Health Company,SHC,4932845056,Health Care,0.15
+298,Trex Company Inc.,TREX,4910899200,Industrials,0.15
+299,MSC Industrial Direct Co. Inc. Class A,MSM,6622563328,Industrials,0.15
+300,AeroVironment Inc.,AVAV,6472649216,Industrials,0.15
+301,CNX Resources Corporation,CNX,4832992256,,0.15
+302,Cousins Properties Incorporated,CUZ,4813654016,Real Estate,0.15
+303,Lear Corporation,LEA,4792216576,Consumer Discretionary,0.15
+304,Option Care Health Inc,OPCH,4723185152,,0.14
+305,Home BancShares Inc.,HOMB,5020852736,,0.14
+306,Kite Realty Group Trust,KRG,4844030464,,0.14
+307,Travel + Leisure Co.,TNL,4696852480,Consumer Discretionary,0.14
+308,CNO Financial Group Inc.,CNO,4665211904,,0.14
+309,Synaptics Incorporated,SYNA,4634728960,,0.14
+310,Spire Inc.,SR,4612297216,,0.14
+311,Valvoline Inc.,VVV,4454017024,Materials,0.14
+312,EPR Properties,EPR,4432323584,Real Estate,0.14
+313,Macy's Inc.,M,4441722880,Consumer Discretionary,0.14
+314,Sprouts Farmers Market Inc.,SFM,4468670976,Consumer Staples,0.14
+315,Brunswick Corporation,BC,4436968448,Consumer Discretionary,0.13
+316,EnerSys,ENS,4417736192,,0.13
+317,AutoNation Inc.,AN,5613753344,Consumer Discretionary,0.13
+318,Wingstop Inc.,WING,4365834752,Consumer Discretionary,0.13
+319,Exponent Inc.,EXPO,4361510912,,0.13
+320,Vail Resorts Inc.,MTN,4333456384,Consumer Discretionary,0.13
+321,Bank OZK,OZK,4659247616,Financials,0.13
+322,Sonoco Products Company,SON,4329768448,Materials,0.13
+323,Floor & Decor Holdings Inc. Class A,FND,4295491584,Consumer Discretionary,0.13
+324,BILL Holdings Inc.,BILL,5345307136,Information Technology,0.13
+325,Louisiana-Pacific Corporation,LPX,4653654528,Materials,0.13
+326,ESAB Corporation,ESAB,4513994240,Industrials,0.13
+327,Morningstar Inc.,MORN,8261274624,Financials,0.13
+328,Federated Hermes Inc. Class B,FHI,4337512960,,0.13
+329,Murphy Oil Corporation,MUR,4367861248,,0.12
+330,PVH Corp.,PVH,3878814464,Consumer Discretionary,0.12
+331,Dutch Bros Inc. Class A,BROS,4356481024,Consumer Discretionary,0.12
+332,Gentex Corporation,GNTX,4054172160,Consumer Discretionary,0.12
 333,Associated Banc-Corp,ASB,4702069760,,0.12
-334,Alaska Air Group Inc.,ALK,4144532736,Industrials,0.12
-335,Amkor Technology Inc.,AMKR,7999312896,Information Technology,0.12
-336,Belden Inc.,BDC,4074222336,,0.12
-337,Mattel Inc.,MAT,3952747520,Consumer Discretionary,0.12
-338,Hancock Whitney Corporation,HWC,4000869632,,0.12
-339,Planet Fitness Inc. Class A,PLNT,3956610816,Consumer Discretionary,0.12
-340,UFP Industries Inc.,UFPI,3895377408,,0.12
-341,Kilroy Realty Corporation,KRC,3964567040,Real Estate,0.12
-342,Boyd Gaming Corporation,BYD,5497140736,Consumer Discretionary,0.11
-343,Kyndryl Holdings Incorporation,KD,3883876352,Information Technology,0.11
-344,Starwood Property Trust Inc.,STWD,4062954240,Financials,0.11
-345,UiPath Inc. Class A,PATH,4800889856,Information Technology,0.11
-346,Penske Automotive Group Inc.,PAG,13953117184,Consumer Discretionary,0.11
-347,Murphy Oil Corporation,MUR,4003753472,,0.11
-348,Avient Corporation,AVNT,3768919296,,0.11
-349,Doximity Inc. Class A,DOCS,5332658688,Health Care,0.11
-350,Envista Holdings Corp.,NVST,3824227072,Health Care,0.11
-351,Graham Holdings Co. Class B,GHC,4625226240,,0.11
-352,Texas Capital Bancshares Inc.,TXCP,3503907072,,0.11
-353,Independence Realty Trust Inc.,IRT,3699714048,,0.11
-354,Vicor Corporation,VICR,6436806656,Industrials,0.11
-355,Albertsons Companies Inc. Class A,ACI,4914188800,Consumer Staples,0.11
-356,COPT Defense Properties,CDP,3597228544,,0.10
-357,IES Holdings Inc.,IESC,7391290880,Industrials,0.10
-358,Silgan Holdings Inc.,SLGN,3927143680,Materials,0.10
-359,First Financial Bankshares Inc,FFIN,3589043712,,0.10
-360,Ashland Inc.,ASH,3283728384,,0.10
-361,Thor Industries Inc.,THO,3345922560,Consumer Discretionary,0.10
-362,Parsons Corporation,PSN,6118616576,Industrials,0.10
-363,Park Hotels & Resorts Inc.,PK,3236345088,,0.10
-364,Cabot Corporation,CBT,3186836480,,0.10
-365,MAXIMUS Inc.,MMS,3216285696,,0.10
-366,International Bancshares Corporation,IBOC,3661160192,,0.10
-367,Universal Display Corporation,OLED,3341667072,Information Technology,0.09
-368,Polaris Inc.,PII,3292028928,,0.09
-369,Harley-Davidson Inc.,HOG,2959075840,,0.09
-370,Bath & Body Works Inc.,BBWI,2814057216,Consumer Discretionary,0.09
-371,Dolby Laboratories Inc. Class A,DLB,4778576896,Information Technology,0.09
-372,Hamilton Lane Incorporated Class A,HLNE,5129539584,Financials,0.09
-373,Graphic Packaging Holding Company,GPK,2943134976,Materials,0.09
-374,Knife River Corporation,KNF,2928424960,,0.09
-375,Grand Canyon Education Inc.,LOPE,2849269504,Consumer Discretionary,0.09
-376,Flagstar Bank National Association,FLG,3743325952,,0.09
-377,Post Holdings Inc.,POST,3202750976,Consumer Staples,0.08
-378,Hims & Hers Health Inc. Class A,HIMS,3164567552,,0.08
-379,SLM Corp,SLM,2771568896,Financials,0.08
-380,Crane NXT Co.,CXT,3030371584,,0.08
-381,Euronet Worldwide Inc.,EEFT,2567968768,Financials,0.07
-382,Choice Hotels International Inc.,CHH,5119150080,Consumer Discretionary,0.07
-383,KB Home,KBH,2337542656,,0.07
-384,YETI Holdings Inc.,YETI,2387769088,Consumer Discretionary,0.07
-385,Avis Budget Group Inc.,CAR,5015320576,Industrials,0.07
-386,Pegasystems Inc.,PEGA,4512204288,Information Technology,0.07
-387,Scotts Miracle-Gro Company Class A,SMG,3077433600,Materials,0.07
-388,Shift4 Payments Inc. Class A,FOUR,3047595520,Information Technology,0.07
-389,Hilton Grand Vacations Inc.,HGV,2852451072,,0.07
-390,Visteon Corporation,VC,2071575040,,0.07
-391,Marzetti Company,MZTI,3028629504,,0.06
-392,Westlake Corporation,WLK,7327921664,Materials,0.06
-393,IPG Photonics Corporation,IPGP,2925410304,Information Technology,0.05
-394,Brighthouse Financial Inc.,BHF,1567784064,Financials,0.05
-395,DENTSPLY SIRONA Inc.,XRAY,1537672576,,0.05
-396,Greif Inc Class A,GEF,3242788608,,0.04
-397,Whirlpool Corporation,WHR,1486964480,Consumer Discretionary,0.04
-398,Columbia Sportswear Company,COLM,3352022528,Consumer Discretionary,0.04
-399,Pilgrim's Pride Corporation,PPC,6919535104,Consumer Staples,0.04
-400,RH,RH,1109595904,,0.03
+334,Planet Fitness Inc. Class A,PLNT,4043856128,Consumer Discretionary,0.12
+335,Mattel Inc.,MAT,3991289856,Consumer Discretionary,0.12
+336,Allegro MicroSystems Inc.,ALGM,5835064320,Information Technology,0.12
+337,Gap Inc.,GAP,6497504768,Consumer Discretionary,0.12
+338,Belden Inc.,BDC,3920950272,,0.12
+339,Hancock Whitney Corporation,HWC,3992123392,,0.12
+340,Doximity Inc. Class A,DOCS,5441488384,Health Care,0.12
+341,UFP Industries Inc.,UFPI,3863166464,,0.12
+342,Alaska Air Group Inc.,ALK,3862591744,Industrials,0.12
+343,Penske Automotive Group Inc.,PAG,13966799872,Consumer Discretionary,0.11
+344,Kyndryl Holdings Incorporation,KD,3768427264,Information Technology,0.11
+345,Kilroy Realty Corporation,KRC,3796918016,Real Estate,0.11
+346,UiPath Inc. Class A,PATH,4745828352,Information Technology,0.11
+347,Boyd Gaming Corporation,BYD,5379127808,Consumer Discretionary,0.11
+348,Envista Holdings Corp.,NVST,3681519872,Health Care,0.11
+349,Graham Holdings Co. Class B,GHC,4742577664,,0.11
+350,Amkor Technology Inc.,AMKR,7268273152,Information Technology,0.11
+351,Starwood Property Trust Inc.,STWD,3967684864,Financials,0.11
+352,Avient Corporation,AVNT,3591849728,,0.11
+353,Independence Realty Trust Inc.,IRT,3648933632,,0.11
+354,Texas Capital Bancshares Inc.,TXCP,3441110016,,0.11
+355,COPT Defense Properties,CDP,3568265472,,0.11
+356,Albertsons Companies Inc. Class A,ACI,5038866944,Consumer Staples,0.10
+357,Thor Industries Inc.,THO,3330906880,Consumer Discretionary,0.10
+358,Silgan Holdings Inc.,SLGN,3946166528,Materials,0.10
+359,Ashland Inc.,ASH,3293600768,,0.10
+360,Park Hotels & Resorts Inc.,PK,3253522432,,0.10
+361,First Financial Bankshares Inc,FFIN,3564706304,,0.10
+362,IES Holdings Inc.,IESC,6705204736,Industrials,0.10
+363,Cabot Corporation,CBT,3164224000,,0.10
+364,International Bancshares Corporation,IBOC,3601808640,,0.10
+365,MAXIMUS Inc.,MMS,3153231616,,0.10
+366,Parsons Corporation,PSN,5844743168,Industrials,0.09
+367,Polaris Inc.,PII,3238518272,,0.09
+368,Graphic Packaging Holding Company,GPK,3067492864,Materials,0.09
+369,Vicor Corporation,VICR,5649973248,Industrials,0.09
+370,Universal Display Corporation,OLED,3283136000,Information Technology,0.09
+371,Harley-Davidson Inc.,HOG,2942917120,,0.09
+372,Hamilton Lane Incorporated Class A,HLNE,4896348672,Financials,0.09
+373,Knife River Corporation,KNF,2866552832,,0.09
+374,Dolby Laboratories Inc. Class A,DLB,4397066752,Information Technology,0.09
+375,Grand Canyon Education Inc.,LOPE,2763299072,Consumer Discretionary,0.08
+376,Post Holdings Inc.,POST,3106986240,Consumer Staples,0.08
+377,Flagstar Bank National Association,FLG,3663680768,,0.08
+378,SLM Corp,SLM,2649078784,Financials,0.08
+379,Crane NXT Co.,CXT,3058004224,,0.08
+380,Bath & Body Works Inc.,BBWI,2559852288,Consumer Discretionary,0.08
+381,Hims & Hers Health Inc. Class A,HIMS,2812948992,,0.08
+382,Pegasystems Inc.,PEGA,4630042112,Information Technology,0.07
+383,KB Home,KBH,2387367936,,0.07
+384,Avis Budget Group Inc.,CAR,4839868416,Industrials,0.07
+385,Choice Hotels International Inc.,CHH,5065072640,Consumer Discretionary,0.07
+386,Euronet Worldwide Inc.,EEFT,2508820736,Financials,0.07
+387,YETI Holdings Inc.,YETI,2249579520,Consumer Discretionary,0.07
+388,Marzetti Company,MZTI,3112125952,,0.07
+389,Scotts Miracle-Gro Company Class A,SMG,2865897472,Materials,0.07
+390,Shift4 Payments Inc. Class A,FOUR,3052466688,Information Technology,0.07
+391,Visteon Corporation,VC,2052982272,,0.06
+392,Hilton Grand Vacations Inc.,HGV,2867615488,,0.06
+393,Westlake Corporation,WLK,7215380992,Materials,0.06
+394,Brighthouse Financial Inc.,BHF,1657503232,Financials,0.05
+395,IPG Photonics Corporation,IPGP,2618501376,Information Technology,0.05
+396,DENTSPLY SIRONA Inc.,XRAY,1488134144,,0.05
+397,Greif Inc Class A,GEF,3163845120,,0.04
+398,Columbia Sportswear Company,COLM,3312231424,Consumer Discretionary,0.04
+399,Pilgrim's Pride Corporation,PPC,7424332800,Consumer Staples,0.04
+400,RH,RH,978119680,,0.02
